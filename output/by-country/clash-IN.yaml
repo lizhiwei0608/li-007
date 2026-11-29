@@ -13,6 +13,8 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
+    headers:
+      Host: 13.140.56.100
 - name: 🇮🇳 印度 (India) 02 - li007
   server: in.smrtai.top
   port: 443
@@ -24,48 +26,29 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
     short-id: 6bdc8320
   servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇳 印度 (India) 03 - li007
-  server: 147.93.171.8
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 591e7de6-f2dd-4ff9-ae21-8e00d5affa2a
-  tls: true
-  servername: 147-93-171-8.sslip.io
-  skip-cert-verify: false
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vpn-live
-    headers:
-      Host: 147-93-171-8.sslip.io
-- name: 🇮🇳 印度 (India) 04 - li007
-  server: 13.140.74.242
+- name: 🇮🇳 印度 (India) 03 - li007
+  server: kuruish.org
   port: 443
   udp: true
   type: vless
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   tls: true
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+  servername: kuruish.org
   skip-cert-verify: false
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /0175469f14317d82
-    headers:
-      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
-- name: 🇮🇳 印度 (India) 05 - li007
-  server: 152.67.8.205
-  port: 80
+- name: 🇮🇳 印度 (India) 04 - li007
+  server: xray-ikmqcro3-rapid-river-6.cloady.io
+  port: 443
   udp: true
-  type: vmess
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
+  tls: true
+  servername: xray-ikmqcro3-rapid-river-6.cloady.io
+  skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /
+    path: /c54a815e676d9acc
 proxy-groups:
 - name: PROXIES
   type: select
@@ -75,7 +58,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 02 - li007
   - 🇮🇳 印度 (India) 03 - li007
   - 🇮🇳 印度 (India) 04 - li007
-  - 🇮🇳 印度 (India) 05 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -85,6 +67,5 @@ proxy-groups:
   - 🇮🇳 印度 (India) 02 - li007
   - 🇮🇳 印度 (India) 03 - li007
   - 🇮🇳 印度 (India) 04 - li007
-  - 🇮🇳 印度 (India) 05 - li007
 rules:
 - MATCH,PROXIES
