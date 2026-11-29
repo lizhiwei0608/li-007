@@ -4,26 +4,29 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇨🇳 CN 01 - li007",
-      "server": "150.242.244.116",
-      "server_port": 2648,
-      "uuid": "aeff933f-0ae6-4465-85bf-12f1394f35af",
-      "security": "auto"
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - li007",
+      "server": "188.132.174.62",
+      "server_port": 42238,
+      "uuid": "d63b4d0c-dbec-403a-8597-8b4ab557337d",
+      "transport": {
+        "type": "ws",
+        "path": "/websocket"
+      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇳 CN 01 - li007"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - li007"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇳 CN 01 - li007"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
