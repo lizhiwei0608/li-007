@@ -26,12 +26,21 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇹🇭 泰国 (Thailand) 03 - li007",
+      "server": "th-xi.giize.com",
+      "server_port": 1081,
+      "method": "chacha20-ietf-poly1305",
+      "password": "7y5p39w3q87ndmj8"
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇹🇭 泰国 (Thailand) 01 - li007",
-        "🇹🇭 泰国 (Thailand) 02 - li007"
+        "🇹🇭 泰国 (Thailand) 02 - li007",
+        "🇹🇭 泰国 (Thailand) 03 - li007"
       ]
     },
     {
@@ -39,7 +48,8 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇭 泰国 (Thailand) 01 - li007",
-        "🇹🇭 泰国 (Thailand) 02 - li007"
+        "🇹🇭 泰国 (Thailand) 02 - li007",
+        "🇹🇭 泰国 (Thailand) 03 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

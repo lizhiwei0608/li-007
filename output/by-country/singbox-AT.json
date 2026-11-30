@@ -25,12 +25,63 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇦🇹 奥地利 (Austria) 03 - li007",
+      "server": "ancient-haze-d203.vpnetwork3567.workers.dev",
+      "server_port": 443,
+      "uuid": "963A4918-A630-29DA-A873-093CDF8AD784",
+      "tls": {
+        "enabled": true,
+        "server_name": "ancient-haze-d203.vpnetwork3567.workers.dev",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "ancient-haze-d203.vpnetwork3567.workers.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇹 奥地利 (Austria) 04 - li007",
+      "server": "194.163.138.137",
+      "server_port": 443,
+      "uuid": "179b1898-1662-4085-907c-8717de536f2b",
+      "tls": {
+        "enabled": true,
+        "server_name": "xray-vless-179b-farham4377.xhostd.app",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "xray-vless-179b-farham4377.xhostd.app"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇦🇹 奥地利 (Austria) 01 - li007",
-        "🇦🇹 奥地利 (Austria) 02 - li007"
+        "🇦🇹 奥地利 (Austria) 02 - li007",
+        "🇦🇹 奥地利 (Austria) 03 - li007",
+        "🇦🇹 奥地利 (Austria) 04 - li007"
       ]
     },
     {
@@ -38,7 +89,9 @@
       "tag": "auto",
       "outbounds": [
         "🇦🇹 奥地利 (Austria) 01 - li007",
-        "🇦🇹 奥地利 (Austria) 02 - li007"
+        "🇦🇹 奥地利 (Austria) 02 - li007",
+        "🇦🇹 奥地利 (Austria) 03 - li007",
+        "🇦🇹 奥地利 (Austria) 04 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
