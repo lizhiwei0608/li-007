@@ -5,25 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - li007
-  server: game.celvixo.ir
-  port: 2087
+  server: 37.221.76.117
+  port: 2092
   udp: true
   type: vless
-  uuid: 356b0b35-7309-4a67-0328-852971eaf316
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: cp.xelzano.ir
+  uuid: ca21222b-caf1-4418-b404-345ea713daa4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI
+    short-id: 716b7eba38125f3a
+  servername: www.apple.com
+  client-fingerprint: firefox
 - name: 🇹🇷 土耳其 (Turkey) 02 - li007
-  server: 188.132.174.62
-  port: 42238
+  server: 37.221.76.117
+  port: 2093
   udp: true
   type: vless
-  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
-  network: ws
-  ws-opts:
-    path: /websocket
+  uuid: 8b7a8f61-74c0-491f-bbba-ea153edb1a4b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM
+    short-id: 8a9725533854a7e8
+  servername: www.apple.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select

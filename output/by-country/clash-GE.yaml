@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇪 爱尔兰 (Ireland) 01 - li007
-  server: 83.141.74.58
+- name: 🇬🇪 格鲁吉亚 (Georgia) 01 - li007
+  server: 185.104.192.15
   port: 443
   udp: true
   type: vless
-  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
+  uuid: cc7e05d4-33de-4fc5-862b-391484e5ae28
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: OPqpiPHg4PwPwe4au_D_CtON_mhEbih5ccYcAjY-Zz4
-    short-id: c4e18b88
-  servername: addons.mozilla.org
+    public-key: xqehLZqTiz95Kl9cwjKj3B4YHfDUYPM0f3HCgDhD3TM
+    short-id: 83c407fc48bbc706
+  servername: 6583f4t.ge2.h1clayd.shop
   client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇪 爱尔兰 (Ireland) 01 - li007
+  - 🇬🇪 格鲁吉亚 (Georgia) 01 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇪 爱尔兰 (Ireland) 01 - li007
+  - 🇬🇪 格鲁吉亚 (Georgia) 01 - li007
 rules:
 - MATCH,PROXIES

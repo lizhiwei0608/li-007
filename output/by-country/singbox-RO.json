@@ -15,7 +15,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -25,8 +25,46 @@
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "trojan",
       "tag": "🇷🇴 罗马尼亚 (Romania) 02 - li007",
+      "server": "195.137.226.81",
+      "server_port": 2087,
+      "password": "QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ",
+      "tls": {
+        "enabled": true,
+        "server_name": "gtavi.xelviro.ir",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wss",
+        "headers": {
+          "Host": "gtavi.xelviro.ir"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 03 - li007",
+      "server": "185.156.44.99",
+      "server_port": 443,
+      "password": "gf1:gfhysteria2024",
+      "tls": {
+        "enabled": true,
+        "server_name": "speedtest.tinkoff.ru",
+        "insecure": true
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 04 - li007",
       "server": "82.152.132.211",
       "server_port": 8044,
       "method": "chacha20-ietf-poly1305",
@@ -38,7 +76,9 @@
       "outbounds": [
         "auto",
         "🇷🇴 罗马尼亚 (Romania) 01 - li007",
-        "🇷🇴 罗马尼亚 (Romania) 02 - li007"
+        "🇷🇴 罗马尼亚 (Romania) 02 - li007",
+        "🇷🇴 罗马尼亚 (Romania) 03 - li007",
+        "🇷🇴 罗马尼亚 (Romania) 04 - li007"
       ]
     },
     {
@@ -46,7 +86,9 @@
       "tag": "auto",
       "outbounds": [
         "🇷🇴 罗马尼亚 (Romania) 01 - li007",
-        "🇷🇴 罗马尼亚 (Romania) 02 - li007"
+        "🇷🇴 罗马尼亚 (Romania) 02 - li007",
+        "🇷🇴 罗马尼亚 (Romania) 03 - li007",
+        "🇷🇴 罗马尼亚 (Romania) 04 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

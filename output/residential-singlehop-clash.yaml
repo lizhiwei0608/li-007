@@ -4,46 +4,64 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽·单跳) - li007
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
+- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽·单跳) - li007
+  server: 919d571e-tpneo0-tu0ezx-1m7l4.hk3.hyhuawei.com
   port: 443
   udp: true
-  type: anytls
-  password: 0324fbc29561
-  sni: px.ads.linkedin.com
+  type: hysteria2
+  password: bd515574-3b10-11ee-ac14-f23c9164ca5d
+  sni: 919d571e-tpneo0-tu0ezx-1m7l4.hk3.hyhuawei.com
   skip-cert-verify: true
-- name: 🇹🇷 土耳其 (Turkey) 02 (移动家宽·单跳) - li007
-  server: 188.132.174.62
-  port: 42238
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽·单跳) - li007
+  server: 64cb7a5b-tpneo0-tqrm5y-1rnrp.nw4.hyhuawei.com
+  port: 443
   udp: true
-  type: vless
-  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
-  network: ws
-  ws-opts:
-    path: /websocket
-- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽·单跳) - li007
-  server: dog-tw.kunlun01dns.com
-  port: 21037
+  type: hysteria2
+  password: 989aa406-ea9b-11ef-97da-f23c91cfbbc9
+  sni: 64cb7a5b-tpneo0-tqrm5y-1rnrp.nw4.hyhuawei.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽·单跳) - li007
+  server: quick.634570.xyz
+  port: 34567
   udp: true
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-  alterId: 0
-  cipher: auto
+  type: hysteria2
+  password: alvin9999.com
+  sni: quick.634570.xyz
+  skip-cert-verify: false
+- name: 🇰🇷 韩国 (South Korea) 04 (家宽·单跳) - li007
+  server: 49.254.204.133
+  port: 1774
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 1234!@#$
+- name: 🇸🇬 新加坡 (Singapore) 05 (移动家宽·单跳) - li007
+  server: 217.116.172.94
+  port: 39003
+  udp: true
+  type: hysteria2
+  password: 94262efe-135e-4b79-ba5a-bd8ba221e47c
+  sni: www.bing.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽·单跳) - li007
-  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽·单跳) - li007
-  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽·单跳) - li007
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽·单跳) - li007
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽·单跳) - li007
+  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽·单跳) - li007
+  - 🇰🇷 韩国 (South Korea) 04 (家宽·单跳) - li007
+  - 🇸🇬 新加坡 (Singapore) 05 (移动家宽·单跳) - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽·单跳) - li007
-  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽·单跳) - li007
-  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽·单跳) - li007
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽·单跳) - li007
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽·单跳) - li007
+  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽·单跳) - li007
+  - 🇰🇷 韩国 (South Korea) 04 (家宽·单跳) - li007
+  - 🇸🇬 新加坡 (Singapore) 05 (移动家宽·单跳) - li007
 rules:
 - MATCH,PROXIES

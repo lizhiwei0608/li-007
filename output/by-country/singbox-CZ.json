@@ -24,36 +24,18 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇨🇿 捷克 (Czech) 02 - li007",
-      "server": "153.76.190.31",
-      "server_port": 2083,
-      "uuid": "351a6c8f-82cd-4f0e-a91b-d94a03878d3e",
-      "tls": {
-        "enabled": true,
-        "server_name": "speedtestmark.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless-ws"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 捷克 (Czech) 01 - li007",
-        "🇨🇿 捷克 (Czech) 02 - li007"
+        "🇨🇿 捷克 (Czech) 01 - li007"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 捷克 (Czech) 01 - li007",
-        "🇨🇿 捷克 (Czech) 02 - li007"
+        "🇨🇿 捷克 (Czech) 01 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

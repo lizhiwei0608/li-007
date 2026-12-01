@@ -16,8 +16,27 @@ proxies:
     public-key: i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU
     short-id: d06d78e974491b6e
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇷🇴 罗马尼亚 (Romania) 02 - li007
+  server: 195.137.226.81
+  port: 2087
+  udp: true
+  type: trojan
+  password: QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ
+  sni: gtavi.xelviro.ir
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /wss
+- name: 🇷🇴 罗马尼亚 (Romania) 03 - li007
+  server: 185.156.44.99
+  port: 443
+  udp: true
+  type: hysteria2
+  password: gf1:gfhysteria2024
+  sni: speedtest.tinkoff.ru
+  skip-cert-verify: true
+- name: 🇷🇴 罗马尼亚 (Romania) 04 - li007
   server: 82.152.132.211
   port: 8044
   udp: true
@@ -31,6 +50,8 @@ proxy-groups:
   - AUTO
   - 🇷🇴 罗马尼亚 (Romania) 01 - li007
   - 🇷🇴 罗马尼亚 (Romania) 02 - li007
+  - 🇷🇴 罗马尼亚 (Romania) 03 - li007
+  - 🇷🇴 罗马尼亚 (Romania) 04 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -38,5 +59,7 @@ proxy-groups:
   proxies:
   - 🇷🇴 罗马尼亚 (Romania) 01 - li007
   - 🇷🇴 罗马尼亚 (Romania) 02 - li007
+  - 🇷🇴 罗马尼亚 (Romania) 03 - li007
+  - 🇷🇴 罗马尼亚 (Romania) 04 - li007
 rules:
 - MATCH,PROXIES

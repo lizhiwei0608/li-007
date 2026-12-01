@@ -14,15 +14,25 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 02 - li007",
-      "server": "13.140.56.100",
-      "server_port": 14430,
-      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "13.140.56.100"
+      "server": "187.127.191.9",
+      "server_port": 8443,
+      "uuid": "e3b4183a-a631-4afa-ba34-e092ed662b6c",
+      "tls": {
+        "enabled": true,
+        "server_name": "ftp.debian.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM",
+          "short_id": ""
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "ftp.debian.org"
       }
     },
     {
@@ -40,26 +50,6 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 04 - li007",
-      "server": "in.smrtai.top",
-      "server_port": 443,
-      "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
-          "short_id": "6bdc8320"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 05 - li007",
       "server": "194.61.31.126",
       "server_port": 2053,
       "uuid": "5417d0d9-ba23-42a1-9425-bba5567a85e3",
@@ -79,22 +69,36 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 06 - li007",
-      "server": "xray-dmr3b3hy-calm-maple-7.cloady.io",
-      "server_port": 443,
-      "uuid": "06a5afa1-2bbc-a5d1-1770-becd1089c636",
-      "tls": {
-        "enabled": true,
-        "server_name": "xray-dmr3b3hy-calm-maple-7.cloady.io",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
+      "tag": "🇮🇳 印度 (India) 05 - li007",
+      "server": "13.140.56.100",
+      "server_port": 14430,
+      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
       "transport": {
         "type": "ws",
-        "path": "/0175469f14317d82"
+        "path": "/vless",
+        "headers": {
+          "Host": "13.140.56.100"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 06 - li007",
+      "server": "178.212.35.198",
+      "server_port": 443,
+      "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
+          "short_id": "6bdc8320"
+        }
       }
     },
     {
@@ -109,6 +113,29 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 08 - li007",
+      "server": "13.140.74.242",
+      "server_port": 443,
+      "uuid": "06a5afa1-2bbc-a5d1-1770-becd1089c636",
+      "tls": {
+        "enabled": true,
+        "server_name": "xray-dmr3b3hy-calm-maple-7.cloady.io",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/0175469f14317d82",
+        "headers": {
+          "Host": "xray-dmr3b3hy-calm-maple-7.cloady.io"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -119,7 +146,8 @@
         "🇮🇳 印度 (India) 04 - li007",
         "🇮🇳 印度 (India) 05 - li007",
         "🇮🇳 印度 (India) 06 - li007",
-        "🇮🇳 印度 (India) 07 - li007"
+        "🇮🇳 印度 (India) 07 - li007",
+        "🇮🇳 印度 (India) 08 - li007"
       ]
     },
     {
@@ -132,7 +160,8 @@
         "🇮🇳 印度 (India) 04 - li007",
         "🇮🇳 印度 (India) 05 - li007",
         "🇮🇳 印度 (India) 06 - li007",
-        "🇮🇳 印度 (India) 07 - li007"
+        "🇮🇳 印度 (India) 07 - li007",
+        "🇮🇳 印度 (India) 08 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
