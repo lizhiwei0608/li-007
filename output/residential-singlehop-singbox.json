@@ -6,56 +6,12 @@
     {
       "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽·单跳) - li007",
-      "server": "919d571e-tpneo0-tu0ezx-1m7l4.hk3.hyhuawei.com",
+      "server": "fb1a8921-tpneo0-tqdv24-19xg1.nw4.hyhuawei.com",
       "server_port": 443,
-      "password": "bd515574-3b10-11ee-ac14-f23c9164ca5d",
+      "password": "e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9",
       "tls": {
         "enabled": true,
-        "server_name": "919d571e-tpneo0-tu0ezx-1m7l4.hk3.hyhuawei.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽·单跳) - li007",
-      "server": "64cb7a5b-tpneo0-tqrm5y-1rnrp.nw4.hyhuawei.com",
-      "server_port": 443,
-      "password": "989aa406-ea9b-11ef-97da-f23c91cfbbc9",
-      "tls": {
-        "enabled": true,
-        "server_name": "64cb7a5b-tpneo0-tqrm5y-1rnrp.nw4.hyhuawei.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽·单跳) - li007",
-      "server": "quick.634570.xyz",
-      "server_port": 34567,
-      "password": "alvin9999.com",
-      "tls": {
-        "enabled": true,
-        "server_name": "quick.634570.xyz",
-        "insecure": false
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇰🇷 韩国 (South Korea) 04 (家宽·单跳) - li007",
-      "server": "49.254.204.133",
-      "server_port": 1774,
-      "method": "aes-256-cfb",
-      "password": "1234!@#$"
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇸🇬 新加坡 (Singapore) 05 (移动家宽·单跳) - li007",
-      "server": "217.116.172.94",
-      "server_port": 39003,
-      "password": "94262efe-135e-4b79-ba5a-bd8ba221e47c",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.bing.com",
+        "server_name": "fb1a8921-tpneo0-tqdv24-19xg1.nw4.hyhuawei.com",
         "insecure": true
       }
     },
@@ -64,22 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽·单跳) - li007",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽·单跳) - li007",
-        "🇭🇰 中国香港 (Hong Kong) 03 (家宽·单跳) - li007",
-        "🇰🇷 韩国 (South Korea) 04 (家宽·单跳) - li007",
-        "🇸🇬 新加坡 (Singapore) 05 (移动家宽·单跳) - li007"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽·单跳) - li007"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽·单跳) - li007",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽·单跳) - li007",
-        "🇭🇰 中国香港 (Hong Kong) 03 (家宽·单跳) - li007",
-        "🇰🇷 韩国 (South Korea) 04 (家宽·单跳) - li007",
-        "🇸🇬 新加坡 (Singapore) 05 (移动家宽·单跳) - li007"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽·单跳) - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

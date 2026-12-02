@@ -6,37 +6,24 @@
     {
       "type": "vmess",
       "tag": "🇨🇳 CN 01 - li007",
-      "server": "150.242.244.116",
-      "server_port": 2648,
-      "uuid": "ad298d1d-2ae9-46fa-895c-f0401f38b02c",
+      "server": "dog-hk.kunlun01dns.com",
+      "server_port": 21021,
+      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
       "security": "auto"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇨🇳 CN 02 - li007",
-      "server": "39.108.113.127",
-      "server_port": 10086,
-      "uuid": "a625d148-e988-4008-b957-e9051a6371d2",
-      "security": "auto",
-      "transport": {
-        "type": "ws"
-      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇳 CN 01 - li007",
-        "🇨🇳 CN 02 - li007"
+        "🇨🇳 CN 01 - li007"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇳 CN 01 - li007",
-        "🇨🇳 CN 02 - li007"
+        "🇨🇳 CN 01 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

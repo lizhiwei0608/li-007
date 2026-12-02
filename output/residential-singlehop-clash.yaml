@@ -5,43 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽·单跳) - li007
-  server: 919d571e-tpneo0-tu0ezx-1m7l4.hk3.hyhuawei.com
+  server: fb1a8921-tpneo0-tqdv24-19xg1.nw4.hyhuawei.com
   port: 443
   udp: true
   type: hysteria2
-  password: bd515574-3b10-11ee-ac14-f23c9164ca5d
-  sni: 919d571e-tpneo0-tu0ezx-1m7l4.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽·单跳) - li007
-  server: 64cb7a5b-tpneo0-tqrm5y-1rnrp.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 989aa406-ea9b-11ef-97da-f23c91cfbbc9
-  sni: 64cb7a5b-tpneo0-tqrm5y-1rnrp.nw4.hyhuawei.com
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽·单跳) - li007
-  server: quick.634570.xyz
-  port: 34567
-  udp: true
-  type: hysteria2
-  password: alvin9999.com
-  sni: quick.634570.xyz
-  skip-cert-verify: false
-- name: 🇰🇷 韩国 (South Korea) 04 (家宽·单跳) - li007
-  server: 49.254.204.133
-  port: 1774
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 1234!@#$
-- name: 🇸🇬 新加坡 (Singapore) 05 (移动家宽·单跳) - li007
-  server: 217.116.172.94
-  port: 39003
-  udp: true
-  type: hysteria2
-  password: 94262efe-135e-4b79-ba5a-bd8ba221e47c
-  sni: www.bing.com
+  password: e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9
+  sni: fb1a8921-tpneo0-tqdv24-19xg1.nw4.hyhuawei.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
@@ -49,19 +18,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽·单跳) - li007
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽·单跳) - li007
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽·单跳) - li007
-  - 🇰🇷 韩国 (South Korea) 04 (家宽·单跳) - li007
-  - 🇸🇬 新加坡 (Singapore) 05 (移动家宽·单跳) - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽·单跳) - li007
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽·单跳) - li007
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽·单跳) - li007
-  - 🇰🇷 韩国 (South Korea) 04 (家宽·单跳) - li007
-  - 🇸🇬 新加坡 (Singapore) 05 (移动家宽·单跳) - li007
 rules:
 - MATCH,PROXIES
