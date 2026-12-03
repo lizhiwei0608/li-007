@@ -5,24 +5,35 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽·单跳) - li007
-  server: fb1a8921-tpneo0-tqdv24-19xg1.nw4.hyhuawei.com
+  server: 0c808228-tpneo0-tug19l-1go3q.hk3.hyhuawei.com
   port: 443
   udp: true
   type: hysteria2
-  password: e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9
-  sni: fb1a8921-tpneo0-tqdv24-19xg1.nw4.hyhuawei.com
-  skip-cert-verify: true
+  password: 19dd9c70-e4a5-11ed-8347-f23c9164ca5d
+  sni: 0c808228-tpneo0-tug19l-1go3q.hk3.hyhuawei.com
+  skip-cert-verify: false
+- name: 🇹🇷 土耳其 (Turkey) 02 (移动家宽·单跳) - li007
+  server: 188.132.174.62
+  port: 42238
+  udp: true
+  type: vless
+  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
+  network: ws
+  ws-opts:
+    path: /websocket
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽·单跳) - li007
+  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽·单跳) - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽·单跳) - li007
+  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽·单跳) - li007
 rules:
 - MATCH,PROXIES
