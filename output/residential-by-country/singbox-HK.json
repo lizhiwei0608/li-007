@@ -4,15 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
+      "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - li007",
-      "server": "ddrr2.tube-cat.com",
-      "server_port": 30492,
-      "password": "d7563108-615c-4338-a7bd-77f359869a4a",
+      "server": "203.198.86.142",
+      "server_port": 443,
+      "password": "f93486ce-cc84-11ed-9e98-f23c913c8d2b",
       "tls": {
         "enabled": true,
-        "server_name": "r.hk9.cat.bilibili.com",
-        "insecure": true
+        "server_name": "cb5bf3d8-tmeqo0-0-1jcwu.nw4.hyhuawei.com",
+        "insecure": false
       }
     },
     {

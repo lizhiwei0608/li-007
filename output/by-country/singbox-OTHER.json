@@ -6,16 +6,13 @@
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 01 - li007",
-      "server": "chatgpt.com",
+      "server": "104.16.10.135",
       "server_port": 443,
-      "uuid": "55b3fd10-3658-40a2-8951-ec90932d1d30",
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
       "tls": {
         "enabled": true,
-        "server_name": "sinavm2.soft10.ir",
+        "server_name": "jp3.yohototo.top",
         "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -23,32 +20,78 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/SiNAVM-SiNAVM-SiNAVM-SiNAVM",
+        "path": "tyxyws",
         "headers": {
-          "Host": "sinavm2.soft10.ir"
+          "Host": "jp3.yohototo.top"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 02 - li007",
-      "server": "chatgpt.com",
+      "server": "104.16.10.135",
       "server_port": 443,
-      "uuid": "55b3fd10-3658-40a2-8951-ec90932d1d30",
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
       "tls": {
         "enabled": true,
-        "server_name": "sinavm2.soft10.ir",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "server_name": "jp3.yohototo.top",
+        "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/SiNAVM-SiNAVM-SiNAVM-SiNAVM",
+        "path": "/tyxyws",
         "headers": {
-          "Host": "sinavm2.soft10.ir"
+          "Host": "jp3.yohototo.top"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🌐 其他地区 (Other) 03 - li007",
+      "server": "cf.0sm.com",
+      "server_port": 80,
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "vmess.lbw666.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🌐 其他地区 (Other) 04 - li007",
+      "server": "104.18.37.116",
+      "server_port": 80,
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "vmess.lbw666.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🌐 其他地区 (Other) 05 - li007",
+      "server": "cf.877771.xyz",
+      "server_port": 443,
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "vmess.lbw666.dpdns.org",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "vmess.lbw666.dpdns.org"
         }
       }
     },
@@ -58,7 +101,10 @@
       "outbounds": [
         "auto",
         "🌐 其他地区 (Other) 01 - li007",
-        "🌐 其他地区 (Other) 02 - li007"
+        "🌐 其他地区 (Other) 02 - li007",
+        "🌐 其他地区 (Other) 03 - li007",
+        "🌐 其他地区 (Other) 04 - li007",
+        "🌐 其他地区 (Other) 05 - li007"
       ]
     },
     {
@@ -66,7 +112,10 @@
       "tag": "auto",
       "outbounds": [
         "🌐 其他地区 (Other) 01 - li007",
-        "🌐 其他地区 (Other) 02 - li007"
+        "🌐 其他地区 (Other) 02 - li007",
+        "🌐 其他地区 (Other) 03 - li007",
+        "🌐 其他地区 (Other) 04 - li007",
+        "🌐 其他地区 (Other) 05 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

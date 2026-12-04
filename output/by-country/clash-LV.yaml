@@ -13,18 +13,18 @@ proxies:
   password: UTJA57ypk2XKQpnm
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - li007
   server: 185.135.86.175
-  port: 9007
+  port: 9094
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: kSPmvwdFzGMMW5pY
+  password: rpgbNnU9rDDU4aWZ
 - name: 🇱🇻 拉脱维亚 (Latvia) 03 - li007
   server: 185.135.86.175
-  port: 9036
+  port: 9086
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: hbtvgUz5uNYyB3Rf
+  password: 37Z4TFCYhfxcpc9Q
 - name: 🇱🇻 拉脱维亚 (Latvia) 04 - li007
   server: 185.135.86.175
   port: 9034
@@ -34,44 +34,18 @@ proxies:
   password: Yg4MbdXFQ9HFFVY6
 - name: 🇱🇻 拉脱维亚 (Latvia) 05 - li007
   server: 185.135.86.175
-  port: 9017
+  port: 9036
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: HAVAdE3nXhqA5nHp
+  password: hbtvgUz5uNYyB3Rf
 - name: 🇱🇻 拉脱维亚 (Latvia) 06 - li007
   server: 185.135.86.175
-  port: 9068
+  port: 9082
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
-- name: 🇱🇻 拉脱维亚 (Latvia) 07 - li007
-  server: 94.183.234.245
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
-    short-id: 7f1e29593aa94ad1
-  servername: www.bing.com
-  client-fingerprint: firefox
-- name: 🇱🇻 拉脱维亚 (Latvia) 08 - li007
-  server: 195.123.213.28
-  port: 443
-  udp: true
-  type: vless
-  uuid: 02fcc1a4-ee90-4970-8bbb-4ffaa8109d24
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
-    short-id: 5c256336e3b673fa
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
+  password: 45xgMgm386pjWjTx
 proxy-groups:
 - name: PROXIES
   type: select
@@ -83,8 +57,6 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 04 - li007
   - 🇱🇻 拉脱维亚 (Latvia) 05 - li007
   - 🇱🇻 拉脱维亚 (Latvia) 06 - li007
-  - 🇱🇻 拉脱维亚 (Latvia) 07 - li007
-  - 🇱🇻 拉脱维亚 (Latvia) 08 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -96,7 +68,5 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 04 - li007
   - 🇱🇻 拉脱维亚 (Latvia) 05 - li007
   - 🇱🇻 拉脱维亚 (Latvia) 06 - li007
-  - 🇱🇻 拉脱维亚 (Latvia) 07 - li007
-  - 🇱🇻 拉脱维亚 (Latvia) 08 - li007
 rules:
 - MATCH,PROXIES

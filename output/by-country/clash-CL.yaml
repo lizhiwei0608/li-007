@@ -4,29 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇻🇳 越南 (Vietnam) 01 - li007
-  server: kir3.crackerbinam.org
-  port: 56026
+- name: 🇨🇱 智利 (Chile) 01 - li007
+  server: 155.181.43.62
+  port: 60702
   udp: true
   type: vless
-  uuid: a1f0cbb8-c74a-4c27-b881-7b14d96aece1
+  uuid: 4193ba00-4edd-4d44-a36d-def1ef0b5b47
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls
-    short-id: 99676967e6867063
+    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
+    short-id: 1f2519bb96e5589c
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇻🇳 越南 (Vietnam) 01 - li007
+  - 🇨🇱 智利 (Chile) 01 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇻🇳 越南 (Vietnam) 01 - li007
+  - 🇨🇱 智利 (Chile) 01 - li007
 rules:
 - MATCH,PROXIES
