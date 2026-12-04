@@ -5,14 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - li007
-  server: 8aeab52c-tnhmo0-tohhws-zn8y.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 44e76f8c-7362-11ec-bb74-f23c9164ca5d
-  sni: 8aeab52c-tnhmo0-tohhws-zn8y.nw4.hyhuawei.com
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - li007
   server: ddrr2.tube-cat.com
   port: 30492
   udp: true
@@ -20,39 +12,17 @@ proxies:
   password: d7563108-615c-4338-a7bd-77f359869a4a
   sni: r.hk9.cat.bilibili.com
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - li007
-  server: ddrr2.tube-cat.com
-  port: 31730
-  udp: true
-  type: trojan
-  password: d7563108-615c-4338-a7bd-77f359869a4a
-  sni: r.hk13.cat.bilibili.com
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - li007
-  server: 5641sdds.df6h451rh.xin
-  port: 443
-  udp: true
-  type: anytls
-  password: 0324fbc29561
-  sni: images.ctfassets.net
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - li007
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - li007
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - li007
-  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - li007
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - li007
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - li007
-  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - li007
 rules:
 - MATCH,PROXIES

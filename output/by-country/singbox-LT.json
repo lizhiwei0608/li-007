@@ -15,9 +15,9 @@
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 02 - li007",
       "server": "195.238.126.20",
-      "server_port": 9002,
+      "server_port": 9008,
       "method": "aes-256-cfb",
-      "password": "b8KkNDjEd5QqFyRm"
+      "password": "y9VURyNzJWNRYEGQ"
     },
     {
       "type": "shadowsocks",
@@ -31,80 +31,33 @@
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 04 - li007",
       "server": "195.238.126.20",
+      "server_port": 9078,
+      "method": "aes-256-cfb",
+      "password": "JCJpbRbQZNw9XFZG"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 05 - li007",
+      "server": "195.238.126.20",
+      "server_port": 9012,
+      "method": "aes-256-cfb",
+      "password": "xaupMUvhptwxdDUg"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 06 - li007",
+      "server": "195.238.126.20",
       "server_port": 9086,
       "method": "aes-256-cfb",
       "password": "37Z4TFCYhfxcpc9Q"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 05 - li007",
-      "server": "195.238.126.84",
-      "server_port": 9039,
-      "method": "aes-256-cfb",
-      "password": "qYEN5HX4JKeVCdEC"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 06 - li007",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 07 - li007",
       "server": "195.238.126.20",
       "server_port": 9045,
       "method": "aes-256-cfb",
       "password": "Lp27rqyJq72bZsqX"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 07 - li007",
-      "server": "195.238.126.20",
-      "server_port": 9008,
-      "method": "aes-256-cfb",
-      "password": "y9VURyNzJWNRYEGQ"
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 08 - li007",
-      "server": "178.250.242.28",
-      "server_port": 443,
-      "uuid": "20122ba3-79d6-4bb4-8c48-b819555a0cc9",
-      "tls": {
-        "enabled": true,
-        "server_name": "fz65tek1j0.newwl.pro",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/client/metrics/3c7fcbd243ee/",
-        "headers": {
-          "Host": "fz65tek1j0.newwl.pro"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 09 - li007",
-      "server": "185.192.247.74",
-      "server_port": 2096,
-      "uuid": "ccf2ef24-e32b-5835-8dc1-8aa5497d374b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "timeweb.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "VlENbph-nv4ew_PNa88YYatzzLNdZpiYa4y_ACiz5Ss",
-          "short_id": "3350508d"
-        }
-      }
     },
     {
       "type": "selector",
@@ -117,9 +70,7 @@
         "🇱🇹 立陶宛 (Lithuania) 04 - li007",
         "🇱🇹 立陶宛 (Lithuania) 05 - li007",
         "🇱🇹 立陶宛 (Lithuania) 06 - li007",
-        "🇱🇹 立陶宛 (Lithuania) 07 - li007",
-        "🇱🇹 立陶宛 (Lithuania) 08 - li007",
-        "🇱🇹 立陶宛 (Lithuania) 09 - li007"
+        "🇱🇹 立陶宛 (Lithuania) 07 - li007"
       ]
     },
     {
@@ -132,9 +83,7 @@
         "🇱🇹 立陶宛 (Lithuania) 04 - li007",
         "🇱🇹 立陶宛 (Lithuania) 05 - li007",
         "🇱🇹 立陶宛 (Lithuania) 06 - li007",
-        "🇱🇹 立陶宛 (Lithuania) 07 - li007",
-        "🇱🇹 立陶宛 (Lithuania) 08 - li007",
-        "🇱🇹 立陶宛 (Lithuania) 09 - li007"
+        "🇱🇹 立陶宛 (Lithuania) 07 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

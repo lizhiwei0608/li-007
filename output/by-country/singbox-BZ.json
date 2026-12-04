@@ -5,26 +5,25 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇲🇩 摩尔多瓦 (Moldova) 01 - li007",
-      "server": "194.110.247.29",
+      "tag": "🇧🇿 BZ 01 - li007",
+      "server": "104.21.26.207",
       "server_port": 443,
-      "uuid": "ca416814-a49f-4994-8558-b0475df6b217",
+      "uuid": "50414e45-4c5f-5a45-5553-647c99716a54",
       "tls": {
         "enabled": true,
-        "server_name": "www.aviasales.com",
+        "server_name": "1pzep5e9up1s.b7zk1gewun8s.workers.dev",
+        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "vpiV7ukvAQVCWcc5GDc9nhn0H1xedFeKmMXFEDChJiY",
-          "short_id": "0d7fa202"
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
+        "type": "ws",
+        "path": "/stream/PANEL_ZEUS/647c99716a54/loc-0",
+        "headers": {
+          "Host": "1pzep5e9up1s.b7zk1gewun8s.workers.dev"
+        }
       }
     },
     {
@@ -32,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇩 摩尔多瓦 (Moldova) 01 - li007"
+        "🇧🇿 BZ 01 - li007"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇩 摩尔多瓦 (Moldova) 01 - li007"
+        "🇧🇿 BZ 01 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -13,11 +13,11 @@ proxies:
   password: M3t2ZEQcMGRWBjRa
 - name: 🇱🇹 立陶宛 (Lithuania) 02 - li007
   server: 195.238.126.20
-  port: 9002
+  port: 9008
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: b8KkNDjEd5QqFyRm
+  password: y9VURyNzJWNRYEGQ
 - name: 🇱🇹 立陶宛 (Lithuania) 03 - li007
   server: 195.238.126.20
   port: 9068
@@ -27,60 +27,32 @@ proxies:
   password: mwgRg9hRq3b4Qnwb
 - name: 🇱🇹 立陶宛 (Lithuania) 04 - li007
   server: 195.238.126.20
+  port: 9078
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: JCJpbRbQZNw9XFZG
+- name: 🇱🇹 立陶宛 (Lithuania) 05 - li007
+  server: 195.238.126.20
+  port: 9012
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: xaupMUvhptwxdDUg
+- name: 🇱🇹 立陶宛 (Lithuania) 06 - li007
+  server: 195.238.126.20
   port: 9086
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: 37Z4TFCYhfxcpc9Q
-- name: 🇱🇹 立陶宛 (Lithuania) 05 - li007
-  server: 195.238.126.84
-  port: 9039
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: qYEN5HX4JKeVCdEC
-- name: 🇱🇹 立陶宛 (Lithuania) 06 - li007
+- name: 🇱🇹 立陶宛 (Lithuania) 07 - li007
   server: 195.238.126.20
   port: 9045
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: Lp27rqyJq72bZsqX
-- name: 🇱🇹 立陶宛 (Lithuania) 07 - li007
-  server: 195.238.126.20
-  port: 9008
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: y9VURyNzJWNRYEGQ
-- name: 🇱🇹 立陶宛 (Lithuania) 08 - li007
-  server: 178.250.242.28
-  port: 443
-  udp: true
-  type: vless
-  uuid: 20122ba3-79d6-4bb4-8c48-b819555a0cc9
-  tls: true
-  servername: fz65tek1j0.newwl.pro
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /client/metrics/3c7fcbd243ee/
-    headers:
-      Host: fz65tek1j0.newwl.pro
-- name: 🇱🇹 立陶宛 (Lithuania) 09 - li007
-  server: 185.192.247.74
-  port: 2096
-  udp: true
-  type: vless
-  uuid: ccf2ef24-e32b-5835-8dc1-8aa5497d374b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: VlENbph-nv4ew_PNa88YYatzzLNdZpiYa4y_ACiz5Ss
-    short-id: 3350508d
-  servername: timeweb.com
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -93,8 +65,6 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 05 - li007
   - 🇱🇹 立陶宛 (Lithuania) 06 - li007
   - 🇱🇹 立陶宛 (Lithuania) 07 - li007
-  - 🇱🇹 立陶宛 (Lithuania) 08 - li007
-  - 🇱🇹 立陶宛 (Lithuania) 09 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -107,7 +77,5 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 05 - li007
   - 🇱🇹 立陶宛 (Lithuania) 06 - li007
   - 🇱🇹 立陶宛 (Lithuania) 07 - li007
-  - 🇱🇹 立陶宛 (Lithuania) 08 - li007
-  - 🇱🇹 立陶宛 (Lithuania) 09 - li007
 rules:
 - MATCH,PROXIES
