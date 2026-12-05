@@ -6,12 +6,12 @@
     {
       "type": "vless",
       "tag": "🇨🇾 塞浦路斯 (Cyprus) 01 - li007",
-      "server": "330310t.fi6.hopnode.icu",
+      "server": "330310t.fi25.nodegate.club",
       "server_port": 443,
       "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
       "tls": {
         "enabled": true,
-        "server_name": "330310t.fi6.hopnode.icu",
+        "server_name": "330310t.fi25.nodegate.club",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"

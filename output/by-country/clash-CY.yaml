@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇾 塞浦路斯 (Cyprus) 01 - li007
-  server: 330310t.fi6.hopnode.icu
+  server: 330310t.fi25.nodegate.club
   port: 443
   udp: true
   type: vless
@@ -14,7 +14,7 @@ proxies:
   reality-opts:
     public-key: yb8uj_f55e-2aAYi2AIq6n7aWIZlQftDt5V1UE4z1h0
     short-id: 212ebc3cf1306194
-  servername: 330310t.fi6.hopnode.icu
+  servername: 330310t.fi25.nodegate.club
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES

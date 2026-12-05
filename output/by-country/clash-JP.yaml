@@ -5,62 +5,240 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - li007
-  server: 47.74.27.11
-  port: 5555
+  server: 172.237.13.73
+  port: 1080
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: '123456'
+  cipher: chacha20-ietf-poly1305
+  password: 86d13a1c9e334f6b9e0373de70c51847
 - name: 🇯🇵 日本 (Japan) 02 - li007
-  server: 8.216.8.185
+  server: 8.209.197.190
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 03 - li007
-  server: 8.216.14.94
+  server: 47.74.0.207
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 04 - li007
-  server: 8.216.9.41
+  server: 8.216.3.160
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 05 - li007
-  server: 168.138.205.100
-  port: 53758
+  server: 8.216.15.55
+  port: 5555
   udp: true
   type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
+  cipher: aes-256-gcm
+  password: '123456'
 - name: 🇯🇵 日本 (Japan) 06 - li007
-  server: 47.91.16.50
+  server: 8.209.221.183
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 07 - li007
-  server: 47.74.40.77
+  server: 47.91.2.13
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 08 - li007
+  server: 8.209.249.205
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 09 - li007
+  server: 168.110.21.56
+  port: 18461
+  udp: true
+  type: vless
+  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
+- name: 🇯🇵 日本 (Japan) 10 - li007
+  server: 8.211.128.146
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 11 - li007
+  server: 8.216.7.248
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 12 - li007
+  server: 168.138.205.100
+  port: 53758
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: 🇯🇵 日本 (Japan) 13 - li007
+  server: 8.216.18.173
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 14 - li007
+  server: 8.216.18.139
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 15 - li007
+  server: 8.216.8.0
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 16 - li007
+  server: 8.211.132.94
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 17 - li007
+  server: 8.216.18.167
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 18 - li007
+  server: 8.216.9.190
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 19 - li007
+  server: 8.216.9.41
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 20 - li007
+  server: 47.74.9.21
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 21 - li007
+  server: 8.216.9.15
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 22 - li007
+  server: 8.216.9.154
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 23 - li007
+  server: 8.216.9.142
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 24 - li007
+  server: 8.216.17.86
+  port: 6666
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 25 - li007
+  server: 8.209.236.164
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 26 - li007
+  server: 47.245.42.226
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 27 - li007
+  server: 8.216.9.217
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 28 - li007
+  server: 8.209.245.25
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 29 - li007
+  server: 8.209.199.75
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 30 - li007
+  server: 47.74.41.139
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 31 - li007
+  server: 138.2.6.122
+  port: 10001
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: Vk1Zid3Cjybl80vYCWPk/g==
+- name: 🇯🇵 日本 (Japan) 32 - li007
   server: jp.sth-outline.giize.com
   port: 1081
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: JGDTowVz1zQjcA3II5u6mA
-- name: 🇯🇵 日本 (Japan) 09 - li007
+- name: 🇯🇵 日本 (Japan) 33 - li007
+  server: 172.111.146.64
+  port: 80
+  udp: true
+  type: vless
+  uuid: 904f8ffa-4652-4076-8f2f-e586807840ec
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: join---i10vpn---join---i10vpn---join---i10vpn---join---i10vpn
+- name: 🇯🇵 日本 (Japan) 34 - li007
   server: 158.101.151.157
   port: 443
   udp: true
@@ -73,7 +251,7 @@ proxies:
     short-id: 684c7531e599dec0
   servername: www.microsoft.com
   client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 10 - li007
+- name: 🇯🇵 日本 (Japan) 35 - li007
   server: 209.33.171.73
   port: 443
   udp: true
@@ -81,18 +259,7 @@ proxies:
   password: d283bbfe-d5cd-4576-bc1a-630a7a5ad829
   sni: counterorder.newbuzideas.org
   skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 11 - li007
-  server: 161.33.20.255
-  port: 8880
-  udp: true
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-- name: 🇯🇵 日本 (Japan) 12 - li007
+- name: 🇯🇵 日本 (Japan) 36 - li007
   server: 168.110.63.247
   port: 8081
   udp: true
@@ -103,7 +270,9 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-- name: 🇯🇵 日本 (Japan) 13 - li007
+    headers:
+      Host: 168.110.63.247
+- name: 🇯🇵 日本 (Japan) 37 - li007
   server: 168.138.43.75
   port: 80
   udp: true
@@ -114,49 +283,50 @@ proxies:
   network: ws
   ws-opts:
     path: /cctv13.m3u8
-- name: 🇯🇵 日本 (Japan) 14 - li007
-  server: uwz9g-g05.jp07-1f28-vm0.entry.fr0307a.art
-  port: 28787
+    headers:
+      Host: none
+- name: 🇯🇵 日本 (Japan) 38 - li007
+  server: 161.33.20.255
+  port: 8880
   udp: true
   type: vmess
-  uuid: d4b889ad-dd2e-39ee-ba1a-05821751bb3a
-  alterId: 1
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
   cipher: auto
-- name: 🇯🇵 日本 (Japan) 15 - li007
-  server: 45.63.127.213
+  network: ws
+  ws-opts:
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 39 - li007
+  server: 129.225.181.46
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  sni: 129.225.181.46
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 40 - li007
+  server: jpsb01.xn--9kqp42aims.top
   port: 443
   udp: true
   type: vless
-  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
+  uuid: 5156b999-b946-4d6f-a17f-91df2d1101dc
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
-    short-id: b68f7194
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 16 - li007
-  server: 139.162.91.182
-  port: 443
+    public-key: 31eALXuX1vjl8-4MDwAyrpuZx1wrTr_qBA1gG15IkE8
+    short-id: 7f2940ff
+  servername: osxapps.itunes.apple.com
+  client-fingerprint: ios
+- name: 🇯🇵 日本 (Japan) 41 - li007
+  server: 8.211.174.60
+  port: 5555
   udp: true
-  type: vless
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  tls: true
-  reality-opts:
-    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-    short-id: db1a5f5e
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 17 - li007
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 42 - li007
   server: 139.162.91.235
   port: 443
   udp: true
@@ -173,16 +343,16 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 18 - li007
-  server: 172.105.197.24
+- name: 🇯🇵 日本 (Japan) 43 - li007
+  server: 139.162.91.182
   port: 443
   udp: true
   type: vless
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
   tls: true
   reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: 772bef67
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -190,16 +360,16 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 19 - li007
-  server: 45.76.100.165
+- name: 🇯🇵 日本 (Japan) 44 - li007
+  server: 139.162.91.247
   port: 443
   udp: true
   type: vless
-  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
   tls: true
   reality-opts:
-    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
-    short-id: 9dde1fdb
+    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
+    short-id: 536d7739
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -207,7 +377,7 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 20 - li007
+- name: 🇯🇵 日本 (Japan) 45 - li007
   server: 139.162.91.137
   port: 443
   udp: true
@@ -224,7 +394,24 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 21 - li007
+- name: 🇯🇵 日本 (Japan) 46 - li007
+  server: 45.76.100.165
+  port: 443
+  udp: true
+  type: vless
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  tls: true
+  reality-opts:
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 47 - li007
   server: 139.162.91.209
   port: 443
   udp: true
@@ -241,30 +428,39 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 22 - li007
+- name: 🇯🇵 日本 (Japan) 48 - li007
+  server: 45.63.127.213
+  port: 443
+  udp: true
+  type: vless
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
+  tls: true
+  reality-opts:
+    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
+    short-id: b68f7194
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 49 - li007
   server: 84.247.155.196
   port: 443
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: 3eOFeNssde7PYYMv
-- name: 🇯🇵 日本 (Japan) 23 - li007
-  server: JP032011.ssgreen.org
-  port: 443
+- name: 🇯🇵 日本 (Japan) 50 - li007
+  server: 8.211.175.236
+  port: 8443
   udp: true
-  type: vmess
-  uuid: 901145de-ec56-4e5c-babd-44ab7a0b633d
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: JP032011.ssgreen.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /wes
-    headers:
-      Host: JP032011.ssgreen.org
-- name: 🇯🇵 日本 (Japan) 24 - li007
+  type: hysteria2
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 51 - li007
   server: jp.075661.xyz
   port: 46935
   udp: true
@@ -277,45 +473,15 @@ proxies:
     short-id: e582410c5e3ccd68
   servername: yahoo.com
   client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 25 - li007
-  server: jp032006.ssgreen.org
-  port: 443
-  udp: true
-  type: vmess
-  uuid: d774e1a6-a606-4ca8-a9f5-ce311bb236e5
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: jp032006.ssgreen.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /wes
-    headers:
-      Host: jp032006.ssgreen.org
-- name: 🇯🇵 日本 (Japan) 26 - li007
-  server: 8.211.175.236
-  port: 8443
-  udp: true
-  type: hysteria2
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  sni: 8.211.175.236
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 27 - li007
-  server: 8.209.222.150
-  port: 5555
+- name: 🇯🇵 日本 (Japan) 52 - li007
+  server: 84.247.155.196
+  port: 80
   udp: true
   type: ss
   cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 28 - li007
-  server: 168.110.21.56
-  port: 18461
-  udp: true
-  type: vless
-  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
-- name: 🇯🇵 日本 (Japan) 29 - li007
-  server: 104.21.0.1
+  password: 3eOFeNssde7PYYMv
+- name: 🇯🇵 日本 (Japan) 53 - li007
+  server: 104.18.153.10
   port: 443
   udp: true
   type: vless
@@ -329,21 +495,19 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🇯🇵 日本 (Japan) 30 - li007
-  server: 84.247.155.196
-  port: 80
+- name: 🇯🇵 日本 (Japan) 54 - li007
+  server: se1.jp.fastline0927.com
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-- name: 🇯🇵 日本 (Japan) 31 - li007
-  server: 129.225.181.46
-  port: 8443
-  udp: true
-  type: hysteria2
-  password: oracle_hy2_pass_2026
-  sni: 129.225.181.46
-  skip-cert-verify: true
+  type: vless
+  uuid: 7858b795-6585-4b85-974b-2130209d16a8
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: owQR7S8Ey1NwRJhwYD8qXnbtPPL305CaQTsPsvuaHiE
+    short-id: c5967a84c78d02d3
+  servername: www.hhgaa.cc
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -380,6 +544,29 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 29 - li007
   - 🇯🇵 日本 (Japan) 30 - li007
   - 🇯🇵 日本 (Japan) 31 - li007
+  - 🇯🇵 日本 (Japan) 32 - li007
+  - 🇯🇵 日本 (Japan) 33 - li007
+  - 🇯🇵 日本 (Japan) 34 - li007
+  - 🇯🇵 日本 (Japan) 35 - li007
+  - 🇯🇵 日本 (Japan) 36 - li007
+  - 🇯🇵 日本 (Japan) 37 - li007
+  - 🇯🇵 日本 (Japan) 38 - li007
+  - 🇯🇵 日本 (Japan) 39 - li007
+  - 🇯🇵 日本 (Japan) 40 - li007
+  - 🇯🇵 日本 (Japan) 41 - li007
+  - 🇯🇵 日本 (Japan) 42 - li007
+  - 🇯🇵 日本 (Japan) 43 - li007
+  - 🇯🇵 日本 (Japan) 44 - li007
+  - 🇯🇵 日本 (Japan) 45 - li007
+  - 🇯🇵 日本 (Japan) 46 - li007
+  - 🇯🇵 日本 (Japan) 47 - li007
+  - 🇯🇵 日本 (Japan) 48 - li007
+  - 🇯🇵 日本 (Japan) 49 - li007
+  - 🇯🇵 日本 (Japan) 50 - li007
+  - 🇯🇵 日本 (Japan) 51 - li007
+  - 🇯🇵 日本 (Japan) 52 - li007
+  - 🇯🇵 日本 (Japan) 53 - li007
+  - 🇯🇵 日本 (Japan) 54 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -416,5 +603,28 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 29 - li007
   - 🇯🇵 日本 (Japan) 30 - li007
   - 🇯🇵 日本 (Japan) 31 - li007
+  - 🇯🇵 日本 (Japan) 32 - li007
+  - 🇯🇵 日本 (Japan) 33 - li007
+  - 🇯🇵 日本 (Japan) 34 - li007
+  - 🇯🇵 日本 (Japan) 35 - li007
+  - 🇯🇵 日本 (Japan) 36 - li007
+  - 🇯🇵 日本 (Japan) 37 - li007
+  - 🇯🇵 日本 (Japan) 38 - li007
+  - 🇯🇵 日本 (Japan) 39 - li007
+  - 🇯🇵 日本 (Japan) 40 - li007
+  - 🇯🇵 日本 (Japan) 41 - li007
+  - 🇯🇵 日本 (Japan) 42 - li007
+  - 🇯🇵 日本 (Japan) 43 - li007
+  - 🇯🇵 日本 (Japan) 44 - li007
+  - 🇯🇵 日本 (Japan) 45 - li007
+  - 🇯🇵 日本 (Japan) 46 - li007
+  - 🇯🇵 日本 (Japan) 47 - li007
+  - 🇯🇵 日本 (Japan) 48 - li007
+  - 🇯🇵 日本 (Japan) 49 - li007
+  - 🇯🇵 日本 (Japan) 50 - li007
+  - 🇯🇵 日本 (Japan) 51 - li007
+  - 🇯🇵 日本 (Japan) 52 - li007
+  - 🇯🇵 日本 (Japan) 53 - li007
+  - 🇯🇵 日本 (Japan) 54 - li007
 rules:
 - MATCH,PROXIES
