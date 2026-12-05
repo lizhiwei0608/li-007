@@ -5,62 +5,23 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - li007
-  server: 104.16.10.135
-  port: 443
+  server: chatgpt.com
+  port: 8443
   udp: true
-  type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: jp3.yohototo.top
+  servername: v2ray1.dozapp.xyz
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: tyxyws
+    path: /lMnsZUN4/
     headers:
-      Host: jp3.yohototo.top
+      Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 02 - li007
-  server: 104.16.10.135
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  tls: true
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 03 - li007
-  server: cf.0sm.com
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 04 - li007
-  server: 104.18.37.116
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 05 - li007
-  server: cf.877771.xyz
+  server: cf.090227.xyz
   port: 443
   udp: true
   type: vmess
@@ -75,6 +36,22 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 03 - li007
+  server: cf.090227.xyz
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 290cc691-3ac6-4387-98a1-25c8eb8ca2ea
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: sgal.dagrate.eu.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sgal.dagrate.eu.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -83,8 +60,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - li007
   - 🌐 其他地区 (Other) 02 - li007
   - 🌐 其他地区 (Other) 03 - li007
-  - 🌐 其他地区 (Other) 04 - li007
-  - 🌐 其他地区 (Other) 05 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -93,7 +68,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - li007
   - 🌐 其他地区 (Other) 02 - li007
   - 🌐 其他地区 (Other) 03 - li007
-  - 🌐 其他地区 (Other) 04 - li007
-  - 🌐 其他地区 (Other) 05 - li007
 rules:
 - MATCH,PROXIES

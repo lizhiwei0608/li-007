@@ -5,6 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - li007
+  server: medium.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  tls: true
+  servername: rayan-007.maxima.dpdns.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: rayan-007.maxima.dpdns.org
+- name: 🇨🇿 捷克 (Czech) 02 - li007
   server: 138.124.37.18
   port: 443
   udp: true
@@ -15,20 +29,6 @@ proxies:
     public-key: mvftK1HPHzpwowTw8ElAwf-GEECYx38GCTq4ihhEmAY
   servername: de-modx.nodexphere.net
   client-fingerprint: firefox
-- name: 🇨🇿 捷克 (Czech) 02 - li007
-  server: 153.76.190.31
-  port: 2083
-  udp: true
-  type: vless
-  uuid: d6eb8a46-e6a4-4891-b22e-dfaa609c6afd
-  tls: true
-  servername: speedtestmark.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vless-ws
-    headers:
-      Host: speedtestmark.com
 proxy-groups:
 - name: PROXIES
   type: select

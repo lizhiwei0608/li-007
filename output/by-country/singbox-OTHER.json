@@ -4,81 +4,29 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🌐 其他地区 (Other) 01 - li007",
-      "server": "104.16.10.135",
-      "server_port": 443,
-      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "server": "chatgpt.com",
+      "server_port": 8443,
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "jp3.yohototo.top",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "tyxyws",
-        "headers": {
-          "Host": "jp3.yohototo.top"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🌐 其他地区 (Other) 02 - li007",
-      "server": "104.16.10.135",
-      "server_port": 443,
-      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp3.yohototo.top",
+        "server_name": "v2ray1.dozapp.xyz",
         "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/tyxyws",
+        "path": "/lMnsZUN4/",
         "headers": {
-          "Host": "jp3.yohototo.top"
+          "Host": "v2ray1.dozapp.xyz"
         }
       }
     },
     {
       "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 03 - li007",
-      "server": "cf.0sm.com",
-      "server_port": 80,
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 04 - li007",
-      "server": "104.18.37.116",
-      "server_port": 80,
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 05 - li007",
-      "server": "cf.877771.xyz",
+      "tag": "🌐 其他地区 (Other) 02 - li007",
+      "server": "cf.090227.xyz",
       "server_port": 443,
       "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
       "security": "auto",
@@ -96,15 +44,33 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🌐 其他地区 (Other) 03 - li007",
+      "server": "cf.090227.xyz",
+      "server_port": 443,
+      "uuid": "290cc691-3ac6-4387-98a1-25c8eb8ca2ea",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "sgal.dagrate.eu.org",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "sgal.dagrate.eu.org"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🌐 其他地区 (Other) 01 - li007",
         "🌐 其他地区 (Other) 02 - li007",
-        "🌐 其他地区 (Other) 03 - li007",
-        "🌐 其他地区 (Other) 04 - li007",
-        "🌐 其他地区 (Other) 05 - li007"
+        "🌐 其他地区 (Other) 03 - li007"
       ]
     },
     {
@@ -113,9 +79,7 @@
       "outbounds": [
         "🌐 其他地区 (Other) 01 - li007",
         "🌐 其他地区 (Other) 02 - li007",
-        "🌐 其他地区 (Other) 03 - li007",
-        "🌐 其他地区 (Other) 04 - li007",
-        "🌐 其他地区 (Other) 05 - li007"
+        "🌐 其他地区 (Other) 03 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
