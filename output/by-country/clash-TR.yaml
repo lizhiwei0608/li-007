@@ -11,24 +11,17 @@ proxies:
   type: vless
   uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
 - name: 🇹🇷 土耳其 (Turkey) 02 - li007
-  server: tr.subscriptionservice.ir
-  port: 2089
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
-- name: 🇹🇷 土耳其 (Turkey) 03 - li007
-  server: 37.221.76.116
-  port: 2093
+  server: 62.60.233.117
+  port: 443
   udp: true
   type: vless
-  uuid: 8b7a8f61-74c0-491f-bbba-ea153edb1a4b
+  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM
-    short-id: 8a9725533854a7e8
-  servername: www.apple.com
+    public-key: rbabRYUJcimjaFOVs_pJjg4e1iD4q6BcN996YKx6PCM
+    short-id: 7a783e55a35f6335
+  servername: mctr.67resserv67.info
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -37,7 +30,6 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - li007
   - 🇹🇷 土耳其 (Turkey) 02 - li007
-  - 🇹🇷 土耳其 (Turkey) 03 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -45,6 +37,5 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - li007
   - 🇹🇷 土耳其 (Turkey) 02 - li007
-  - 🇹🇷 土耳其 (Turkey) 03 - li007
 rules:
 - MATCH,PROXIES

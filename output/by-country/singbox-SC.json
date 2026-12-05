@@ -49,41 +49,35 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - li007",
-      "server": "e89a95t.es4.nodegate.club",
+      "server": "45.145.56.134",
       "server_port": 443,
-      "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
+      "uuid": "881ae950-6a86-491e-aa90-7087d243637c",
       "tls": {
         "enabled": true,
-        "server_name": "e89a95t.es4.nodegate.club",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "iUKBATPLoOIEKrcfu55qEAIbp7mBKffOFtuE04H_rxM",
-          "short_id": "8723d5f85a95359d"
-        }
+        "server_name": "de5.omgcloud.ru",
+        "insecure": false
+      },
+      "transport": {
+        "type": "grpc"
       }
     },
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - li007",
-      "server": "179.255.176.26",
-      "server_port": 20129,
-      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
-      "flow": "xtls-rprx-vision",
+      "server": "ea22e7t.es4.nodegate.club",
+      "server_port": 443,
+      "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
       "tls": {
         "enabled": true,
-        "server_name": "betmenvpn.store",
+        "server_name": "ea22e7t.es4.nodegate.club",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "UMxsvJW2VnITcnoBmK9AiMWK0iDZptSGTKY6l6cYfB8",
-          "short_id": "0c68c075fb4afb06"
+          "public_key": "tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8",
+          "short_id": "efe2b02155fac1e4"
         }
       }
     },

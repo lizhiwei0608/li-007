@@ -4,47 +4,14 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 01 (移动家宽·单跳) - li007",
-      "server": "jpsb03.xn--9kqp42aims.top",
-      "server_port": 443,
-      "uuid": "5156b999-b946-4d6f-a17f-91df2d1101dc",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "osxapps.itunes.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "nxRLsmUNVvP8Vzmt19f_w1PeJ-9_iG_pHecDWxW8DxU",
-          "short_id": "60eebf51"
-        }
-      }
-    },
-    {
       "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽·单跳) - li007",
-      "server": "7613bf60-tpneo0-u1dz9j-12hj8.nw4.hyhuawei.com",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽·单跳) - li007",
+      "server": "5192c2e2-tpsyo0-tr7ru7-141tv.nw4.hyhuawei.com",
       "server_port": 443,
-      "password": "5acc7a7c-d7ea-11eb-8673-f23c9164ca5d",
+      "password": "bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b",
       "tls": {
         "enabled": true,
-        "server_name": "7613bf60-tpneo0-u1dz9j-12hj8.nw4.hyhuawei.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽·单跳) - li007",
-      "server": "73d8287b-tpsyo0-twjnjx-1q9g2.hk3.hyhuawei.com",
-      "server_port": 443,
-      "password": "9d80dd14-ac44-11ee-a116-f23c9164ca5d",
-      "tls": {
-        "enabled": true,
-        "server_name": "73d8287b-tpsyo0-twjnjx-1q9g2.hk3.hyhuawei.com",
+        "server_name": "5192c2e2-tpsyo0-tr7ru7-141tv.nw4.hyhuawei.com",
         "insecure": true
       }
     },
@@ -53,18 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (移动家宽·单跳) - li007",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽·单跳) - li007",
-        "🇭🇰 中国香港 (Hong Kong) 03 (家宽·单跳) - li007"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽·单跳) - li007"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (移动家宽·单跳) - li007",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽·单跳) - li007",
-        "🇭🇰 中国香港 (Hong Kong) 03 (家宽·单跳) - li007"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽·单跳) - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
