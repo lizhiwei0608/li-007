@@ -20,44 +20,8 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇦🇹 奥地利 (Austria) 03 - li007",
-      "server": "154.47.19.225",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇹 奥地利 (Austria) 04 - li007",
-      "server": "91.199.147.41",
-      "server_port": 443,
-      "uuid": "4d945644-69ab-47e0-98b3-d43a6313135d",
-      "tls": {
-        "enabled": true,
-        "server_name": "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chrome",
-        "headers": {
-          "Host": "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇹 奥地利 (Austria) 05 - li007",
       "server": "13.143.137.15",
       "server_port": 31010,
       "uuid": "400a220c-4092-4a6c-96e5-55d63d88eb67",
@@ -83,9 +47,7 @@
         "auto",
         "🇦🇹 奥地利 (Austria) 01 - li007",
         "🇦🇹 奥地利 (Austria) 02 - li007",
-        "🇦🇹 奥地利 (Austria) 03 - li007",
-        "🇦🇹 奥地利 (Austria) 04 - li007",
-        "🇦🇹 奥地利 (Austria) 05 - li007"
+        "🇦🇹 奥地利 (Austria) 03 - li007"
       ]
     },
     {
@@ -94,9 +56,7 @@
       "outbounds": [
         "🇦🇹 奥地利 (Austria) 01 - li007",
         "🇦🇹 奥地利 (Austria) 02 - li007",
-        "🇦🇹 奥地利 (Austria) 03 - li007",
-        "🇦🇹 奥地利 (Austria) 04 - li007",
-        "🇦🇹 奥地利 (Austria) 05 - li007"
+        "🇦🇹 奥地利 (Austria) 03 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

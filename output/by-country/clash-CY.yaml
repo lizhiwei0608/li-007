@@ -9,7 +9,7 @@ proxies:
   port: 9543
   udp: true
   type: vless
-  uuid: a9b542bb-38ef-4cb4-9bba-0741f84222af
+  uuid: ff893538-4260-4236-8a20-055e9d45c0ce
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
@@ -18,18 +18,18 @@ proxies:
   servername: storage.yandexcloud.net
   client-fingerprint: firefox
 - name: 🇨🇾 塞浦路斯 (Cyprus) 02 - li007
-  server: df1fa7t.fi6.hopnode.icu
-  port: 443
+  server: vde.b.qaz.it.com
+  port: 9543
   udp: true
   type: vless
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  uuid: fdbffe99-2c3f-4e6e-8f95-b630986fba22
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: ZekQDzATZuBXxxkszb01Z5Xy7Cmneyaf5e8LgWWmKi4
-    short-id: 371542a1abe2b9f7
-  servername: df1fa7t.fi6.hopnode.icu
-  client-fingerprint: random
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select

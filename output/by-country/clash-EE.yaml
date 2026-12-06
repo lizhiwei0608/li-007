@@ -24,7 +24,7 @@ proxies:
   tls: true
   servername: germanyhetz.onlineblog.ir
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: httpupgrade
   httpupgrade-opts:
     path: /
@@ -38,21 +38,6 @@ proxies:
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   sni: ex.physics.rest
   skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 (Estonia) 04 - li007
-  server: 0ae841g.ee3.hopnode.icu
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  tls: true
-  reality-opts:
-    public-key: Dp-CkJEX7LdxCu4A2YZoYMky4DW2IaVb7xf59JzW-xk
-    short-id: 387cae96238a0ff2
-  servername: 0ae841g.ee3.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: c202f45df63d
 proxy-groups:
 - name: PROXIES
   type: select
@@ -61,7 +46,6 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - li007
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - li007
   - 🇪🇪 爱沙尼亚 (Estonia) 03 - li007
-  - 🇪🇪 爱沙尼亚 (Estonia) 04 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -70,6 +54,5 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - li007
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - li007
   - 🇪🇪 爱沙尼亚 (Estonia) 03 - li007
-  - 🇪🇪 爱沙尼亚 (Estonia) 04 - li007
 rules:
 - MATCH,PROXIES

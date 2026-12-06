@@ -16,32 +16,18 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇨🇳 CN 02 - li007",
-      "server": "39.108.113.127",
-      "server_port": 10086,
-      "uuid": "256eef44-c312-41fd-b9b4-48c329744fee",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇳 CN 01 - li007",
-        "🇨🇳 CN 02 - li007"
+        "🇨🇳 CN 01 - li007"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇳 CN 01 - li007",
-        "🇨🇳 CN 02 - li007"
+        "🇨🇳 CN 01 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
