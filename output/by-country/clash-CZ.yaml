@@ -5,24 +5,11 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - li007
-  server: vde.b.qaz.it.com
-  port: 9543
-  udp: true
-  type: vless
-  uuid: 1863d809-4d9e-4b5b-bbdf-7b3ed14aaf56
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: chrome
-- name: 🇨🇿 捷克 (Czech) 02 - li007
   server: 187.52.45.179
   port: 34812
   udp: true
   type: vless
-  uuid: abf51bb0-d189-457f-b081-efc15a10a45d
+  uuid: a449d403-11e5-4378-a215-b9b3c1c4e21d
   tls: true
   reality-opts:
     public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
@@ -32,6 +19,19 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 7acacc2cc9d3
+- name: 🇨🇿 捷克 (Czech) 02 - li007
+  server: vde.b.qaz.it.com
+  port: 9543
+  udp: true
+  type: vless
+  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select

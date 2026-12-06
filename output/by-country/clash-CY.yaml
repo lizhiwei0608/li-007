@@ -5,28 +5,44 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇾 塞浦路斯 (Cyprus) 01 - li007
-  server: 330310t.fi25.nodegate.club
+  server: vde.b.qaz.it.com
+  port: 9543
+  udp: true
+  type: vless
+  uuid: a9b542bb-38ef-4cb4-9bba-0741f84222af
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
+- name: 🇨🇾 塞浦路斯 (Cyprus) 02 - li007
+  server: df1fa7t.fi6.hopnode.icu
   port: 443
   udp: true
   type: vless
   uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: yb8uj_f55e-2aAYi2AIq6n7aWIZlQftDt5V1UE4z1h0
-    short-id: 212ebc3cf1306194
-  servername: 330310t.fi25.nodegate.club
-  client-fingerprint: firefox
+    public-key: ZekQDzATZuBXxxkszb01Z5Xy7Cmneyaf5e8LgWWmKi4
+    short-id: 371542a1abe2b9f7
+  servername: df1fa7t.fi6.hopnode.icu
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇨🇾 塞浦路斯 (Cyprus) 01 - li007
+  - 🇨🇾 塞浦路斯 (Cyprus) 02 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇾 塞浦路斯 (Cyprus) 01 - li007
+  - 🇨🇾 塞浦路斯 (Cyprus) 02 - li007
 rules:
 - MATCH,PROXIES
