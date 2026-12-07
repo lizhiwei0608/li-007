@@ -5,24 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 01 - li007",
-      "server": "162.159.160.131",
-      "server_port": 2087,
-      "uuid": "50414e45-4c5f-5a45-5553-e5e81d100220",
+      "tag": "🇨🇾 塞浦路斯 (Cyprus) 01 - li007",
+      "server": "vde.b.qaz.it.com",
+      "server_port": 9543,
+      "uuid": "a9b542bb-38ef-4cb4-9bba-0741f84222af",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "g6zw28emu0as.pages.dev",
-        "insecure": false,
+        "server_name": "storage.yandexcloud.net",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/stream/PANEL_ZEUS/e5e81d100220",
-        "headers": {
-          "Host": "g6zw28emu0as.pages.dev"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+          "short_id": "123abcdf"
         }
       }
     },
@@ -31,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇪 爱尔兰 (Ireland) 01 - li007"
+        "🇨🇾 塞浦路斯 (Cyprus) 01 - li007"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇪 爱尔兰 (Ireland) 01 - li007"
+        "🇨🇾 塞浦路斯 (Cyprus) 01 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
