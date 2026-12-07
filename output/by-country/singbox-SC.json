@@ -49,7 +49,7 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - li007",
-      "server": "196.196.149.13",
+      "server": "196.199.122.3",
       "server_port": 25661,
       "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
       "flow": "xtls-rprx-vision",
@@ -68,28 +68,45 @@
       }
     },
     {
-      "type": "vless",
+      "type": "trojan",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - li007",
-      "server": "45.145.56.134",
-      "server_port": 443,
-      "uuid": "881ae950-6a86-491e-aa90-7087d243637c",
+      "server": "t29.emnode.top",
+      "server_port": 3232,
+      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
       "tls": {
         "enabled": true,
-        "server_name": "de5.omgcloud.ru",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc"
+        "server_name": "t29.emnode.top",
+        "insecure": false
       }
     },
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 05 - li007",
-      "server": "196.242.3.5",
+      "server": "ec5a2bg.es2.hopnode.icu",
+      "server_port": 443,
+      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
+      "tls": {
+        "enabled": true,
+        "server_name": "ec5a2bg.es2.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8",
+          "short_id": "5bdc33e6167b1475"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "fbff9296e4c2"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 06 - li007",
+      "server": "ea22e7t.es4.nodegate.club",
       "server_port": 443,
       "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
       "tls": {
@@ -115,7 +132,8 @@
         "🇸🇨 塞舌尔 (Seychelles) 02 - li007",
         "🇸🇨 塞舌尔 (Seychelles) 03 - li007",
         "🇸🇨 塞舌尔 (Seychelles) 04 - li007",
-        "🇸🇨 塞舌尔 (Seychelles) 05 - li007"
+        "🇸🇨 塞舌尔 (Seychelles) 05 - li007",
+        "🇸🇨 塞舌尔 (Seychelles) 06 - li007"
       ]
     },
     {
@@ -126,7 +144,8 @@
         "🇸🇨 塞舌尔 (Seychelles) 02 - li007",
         "🇸🇨 塞舌尔 (Seychelles) 03 - li007",
         "🇸🇨 塞舌尔 (Seychelles) 04 - li007",
-        "🇸🇨 塞舌尔 (Seychelles) 05 - li007"
+        "🇸🇨 塞舌尔 (Seychelles) 05 - li007",
+        "🇸🇨 塞舌尔 (Seychelles) 06 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

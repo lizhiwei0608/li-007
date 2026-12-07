@@ -5,20 +5,40 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - li007
-  server: 151.241.19.29
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇪 阿联酋 (UAE) 02 - li007
   server: 151.241.19.36
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇪 阿联酋 (UAE) 02 - li007
+  server: 89.125.151.127
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 2RXtncRmxOCPnNJvr9E2Ko
 - name: 🇦🇪 阿联酋 (UAE) 03 - li007
+  server: 151.241.19.29
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇪 阿联酋 (UAE) 04 - li007
+  server: 217.60.147.54
+  port: 443
+  udp: true
+  type: vless
+  uuid: c92f130b-7679-49eb-9473-8b6fea5dd0cf
+  tls: true
+  servername: 217.60.147.54
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇦🇪 阿联酋 (UAE) 05 - li007
   server: 144.31.130.140
   port: 443
   udp: true
@@ -31,7 +51,7 @@ proxies:
     short-id: eda3fdbedf69a6a3
   servername: ae1.nfnpx.online
   client-fingerprint: chrome
-- name: 🇦🇪 阿联酋 (UAE) 04 - li007
+- name: 🇦🇪 阿联酋 (UAE) 06 - li007
   server: 95.174.68.188
   port: 14430
   udp: true
@@ -40,7 +60,9 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-- name: 🇦🇪 阿联酋 (UAE) 05 - li007
+    headers:
+      Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 (UAE) 07 - li007
   server: blob.plumstatic.com
   port: 443
   udp: true
@@ -52,7 +74,7 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
-- name: 🇦🇪 阿联酋 (UAE) 06 - li007
+- name: 🇦🇪 阿联酋 (UAE) 08 - li007
   server: static.plumstatic.com
   port: 443
   udp: true
@@ -61,11 +83,10 @@ proxies:
   tls: true
   servername: static.plumstatic.com
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /ws
-- name: 🇦🇪 阿联酋 (UAE) 07 - li007
+- name: 🇦🇪 阿联酋 (UAE) 09 - li007
   server: 84.235.244.108
   port: 22573
   udp: true
@@ -88,6 +109,8 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 05 - li007
   - 🇦🇪 阿联酋 (UAE) 06 - li007
   - 🇦🇪 阿联酋 (UAE) 07 - li007
+  - 🇦🇪 阿联酋 (UAE) 08 - li007
+  - 🇦🇪 阿联酋 (UAE) 09 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -100,5 +123,7 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 05 - li007
   - 🇦🇪 阿联酋 (UAE) 06 - li007
   - 🇦🇪 阿联酋 (UAE) 07 - li007
+  - 🇦🇪 阿联酋 (UAE) 08 - li007
+  - 🇦🇪 阿联酋 (UAE) 09 - li007
 rules:
 - MATCH,PROXIES

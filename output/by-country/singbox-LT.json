@@ -6,18 +6,18 @@
     {
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 01 - li007",
-      "server": "195.238.126.20",
-      "server_port": 9008,
+      "server": "195.238.126.84",
+      "server_port": 9039,
       "method": "aes-256-cfb",
-      "password": "y9VURyNzJWNRYEGQ"
+      "password": "qYEN5HX4JKeVCdEC"
     },
     {
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 02 - li007",
       "server": "195.238.126.20",
-      "server_port": 9086,
+      "server_port": 9078,
       "method": "aes-256-cfb",
-      "password": "37Z4TFCYhfxcpc9Q"
+      "password": "JCJpbRbQZNw9XFZG"
     },
     {
       "type": "shadowsocks",
@@ -39,29 +39,13 @@
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 05 - li007",
       "server": "195.238.126.20",
-      "server_port": 9078,
-      "method": "aes-256-cfb",
-      "password": "JCJpbRbQZNw9XFZG"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 06 - li007",
-      "server": "195.238.126.20",
       "server_port": 9068,
       "method": "aes-256-cfb",
       "password": "mwgRg9hRq3b4Qnwb"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 07 - li007",
-      "server": "195.238.126.20",
-      "server_port": 9011,
-      "method": "aes-256-cfb",
-      "password": "M3t2ZEQcMGRWBjRa"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 08 - li007",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 06 - li007",
       "server": "195.238.126.20",
       "server_port": 9045,
       "method": "aes-256-cfb",
@@ -69,8 +53,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 09 - li007",
-      "server": "lt.glassgrove.cloud",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 07 - li007",
+      "server": "5.199.171.198",
       "server_port": 443,
       "uuid": "bb91dcce-035d-4759-b2d5-bd5bd63a283c",
       "flow": "xtls-rprx-vision",
@@ -79,7 +63,7 @@
         "server_name": "lt.glassgrove.cloud",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -87,6 +71,14 @@
           "short_id": "a1ab5a56bcca15"
         }
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 08 - li007",
+      "server": "195.238.126.20",
+      "server_port": 9011,
+      "method": "aes-256-cfb",
+      "password": "M3t2ZEQcMGRWBjRa"
     },
     {
       "type": "selector",
@@ -100,8 +92,7 @@
         "🇱🇹 立陶宛 (Lithuania) 05 - li007",
         "🇱🇹 立陶宛 (Lithuania) 06 - li007",
         "🇱🇹 立陶宛 (Lithuania) 07 - li007",
-        "🇱🇹 立陶宛 (Lithuania) 08 - li007",
-        "🇱🇹 立陶宛 (Lithuania) 09 - li007"
+        "🇱🇹 立陶宛 (Lithuania) 08 - li007"
       ]
     },
     {
@@ -115,8 +106,7 @@
         "🇱🇹 立陶宛 (Lithuania) 05 - li007",
         "🇱🇹 立陶宛 (Lithuania) 06 - li007",
         "🇱🇹 立陶宛 (Lithuania) 07 - li007",
-        "🇱🇹 立陶宛 (Lithuania) 08 - li007",
-        "🇱🇹 立陶宛 (Lithuania) 09 - li007"
+        "🇱🇹 立陶宛 (Lithuania) 08 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
