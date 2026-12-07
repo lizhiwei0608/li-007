@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 (Malaysia) 01 - li007",
-      "server": "47.254.200.156",
+      "server": "47.250.209.214",
       "server_port": 443,
       "method": "aes-256-cfb",
       "password": "amazonskr05"
@@ -14,50 +14,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 (Malaysia) 02 - li007",
-      "server": "47.250.88.209",
+      "server": "47.254.200.156",
       "server_port": 443,
       "method": "aes-256-cfb",
       "password": "amazonskr05"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 03 - li007",
-      "server": "47.250.217.116",
-      "server_port": 443,
-      "method": "aes-256-cfb",
-      "password": "amazonskr05"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 04 - li007",
-      "server": "47.250.162.67",
-      "server_port": 443,
-      "method": "aes-256-cfb",
-      "password": "amazonskr05"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 05 - li007",
-      "server": "47.250.219.141",
-      "server_port": 443,
-      "method": "aes-256-cfb",
-      "password": "amazonskr05"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 06 - li007",
-      "server": "47.250.209.214",
-      "server_port": 443,
-      "method": "aes-256-cfb",
-      "password": "amazonskr05"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 07 - li007",
-      "server": "47.250.135.244",
-      "server_port": 10000,
-      "uuid": "aedc66b8-99d7-4a21-8310-61870e7f870d",
-      "security": "auto"
     },
     {
       "type": "selector",
@@ -65,12 +25,7 @@
       "outbounds": [
         "auto",
         "🇲🇾 马来西亚 (Malaysia) 01 - li007",
-        "🇲🇾 马来西亚 (Malaysia) 02 - li007",
-        "🇲🇾 马来西亚 (Malaysia) 03 - li007",
-        "🇲🇾 马来西亚 (Malaysia) 04 - li007",
-        "🇲🇾 马来西亚 (Malaysia) 05 - li007",
-        "🇲🇾 马来西亚 (Malaysia) 06 - li007",
-        "🇲🇾 马来西亚 (Malaysia) 07 - li007"
+        "🇲🇾 马来西亚 (Malaysia) 02 - li007"
       ]
     },
     {
@@ -78,12 +33,7 @@
       "tag": "auto",
       "outbounds": [
         "🇲🇾 马来西亚 (Malaysia) 01 - li007",
-        "🇲🇾 马来西亚 (Malaysia) 02 - li007",
-        "🇲🇾 马来西亚 (Malaysia) 03 - li007",
-        "🇲🇾 马来西亚 (Malaysia) 04 - li007",
-        "🇲🇾 马来西亚 (Malaysia) 05 - li007",
-        "🇲🇾 马来西亚 (Malaysia) 06 - li007",
-        "🇲🇾 马来西亚 (Malaysia) 07 - li007"
+        "🇲🇾 马来西亚 (Malaysia) 02 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

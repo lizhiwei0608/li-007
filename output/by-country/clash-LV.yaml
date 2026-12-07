@@ -6,18 +6,18 @@ log-level: info
 proxies:
 - name: 🇱🇻 拉脱维亚 (Latvia) 01 - li007
   server: 185.135.86.175
-  port: 9017
+  port: 9086
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: HAVAdE3nXhqA5nHp
+  password: 37Z4TFCYhfxcpc9Q
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - li007
   server: 185.135.86.175
-  port: 9036
+  port: 9034
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: hbtvgUz5uNYyB3Rf
+  password: Yg4MbdXFQ9HFFVY6
 - name: 🇱🇻 拉脱维亚 (Latvia) 03 - li007
   server: 185.135.86.175
   port: 9068
@@ -27,18 +27,18 @@ proxies:
   password: mwgRg9hRq3b4Qnwb
 - name: 🇱🇻 拉脱维亚 (Latvia) 04 - li007
   server: 185.135.86.175
-  port: 9082
+  port: 9017
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: 45xgMgm386pjWjTx
+  password: HAVAdE3nXhqA5nHp
 - name: 🇱🇻 拉脱维亚 (Latvia) 05 - li007
   server: 185.135.86.175
-  port: 9007
+  port: 9036
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: kSPmvwdFzGMMW5pY
+  password: hbtvgUz5uNYyB3Rf
 - name: 🇱🇻 拉脱维亚 (Latvia) 06 - li007
   server: 185.135.86.175
   port: 9033
@@ -48,12 +48,41 @@ proxies:
   password: UTJA57ypk2XKQpnm
 - name: 🇱🇻 拉脱维亚 (Latvia) 07 - li007
   server: 185.135.86.175
-  port: 9034
+  port: 9082
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: Yg4MbdXFQ9HFFVY6
+  password: 45xgMgm386pjWjTx
 - name: 🇱🇻 拉脱维亚 (Latvia) 08 - li007
+  server: 185.135.86.175
+  port: 9007
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: kSPmvwdFzGMMW5pY
+- name: 🇱🇻 拉脱维亚 (Latvia) 09 - li007
+  server: lv1front.alexdevtool.com
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 868f8edb-1dad-4ce5-bb3a-57eee507650b
+  tls: true
+  reality-opts:
+    public-key: KVxmRyMeJumhNsTDyn6mcdP-hrqqiGIag137qMeotX8
+    short-id: a7c29e15f40b8d63
+  servername: lv1front.alexdevtool.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇱🇻 拉脱维亚 (Latvia) 10 - li007
+  server: 185.135.86.175
+  port: 9094
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: rpgbNnU9rDDU4aWZ
+- name: 🇱🇻 拉脱维亚 (Latvia) 11 - li007
   server: 195.123.213.28
   port: 443
   udp: true
@@ -66,19 +95,7 @@ proxies:
     short-id: 5c256336e3b673fa
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇱🇻 拉脱维亚 (Latvia) 09 - li007
-  server: dl.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: dl.plumstatic.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇱🇻 拉脱维亚 (Latvia) 10 - li007
+- name: 🇱🇻 拉脱维亚 (Latvia) 12 - li007
   server: s3.plumstatic.com
   port: 443
   udp: true
@@ -87,6 +104,20 @@ proxies:
   tls: true
   servername: s3.plumstatic.com
   skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇱🇻 拉脱维亚 (Latvia) 13 - li007
+  server: dl.plumstatic.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  tls: true
+  servername: dl.plumstatic.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /ws
@@ -105,6 +136,9 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 08 - li007
   - 🇱🇻 拉脱维亚 (Latvia) 09 - li007
   - 🇱🇻 拉脱维亚 (Latvia) 10 - li007
+  - 🇱🇻 拉脱维亚 (Latvia) 11 - li007
+  - 🇱🇻 拉脱维亚 (Latvia) 12 - li007
+  - 🇱🇻 拉脱维亚 (Latvia) 13 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -120,5 +154,8 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 08 - li007
   - 🇱🇻 拉脱维亚 (Latvia) 09 - li007
   - 🇱🇻 拉脱维亚 (Latvia) 10 - li007
+  - 🇱🇻 拉脱维亚 (Latvia) 11 - li007
+  - 🇱🇻 拉脱维亚 (Latvia) 12 - li007
+  - 🇱🇻 拉脱维亚 (Latvia) 13 - li007
 rules:
 - MATCH,PROXIES

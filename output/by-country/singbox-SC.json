@@ -70,37 +70,45 @@
     {
       "type": "trojan",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - li007",
-      "server": "t29.emnode.top",
-      "server_port": 3232,
-      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
+      "server": "31.77.138.33",
+      "server_port": 443,
+      "password": "dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w",
       "tls": {
         "enabled": true,
-        "server_name": "t29.emnode.top",
-        "insecure": false
+        "server_name": "fl.global-cdn.org",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "ajv"
       }
     },
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 05 - li007",
-      "server": "ec5a2bg.es2.hopnode.icu",
-      "server_port": 443,
-      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
+      "server": "179.255.176.26",
+      "server_port": 20113,
+      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "ec5a2bg.es2.hopnode.icu",
+        "server_name": "betmenvpn.store",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8",
-          "short_id": "5bdc33e6167b1475"
+          "public_key": "zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY",
+          "short_id": "fcfff30694e4a94b"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "fbff9296e4c2"
       }
     },
     {
@@ -124,6 +132,30 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 07 - li007",
+      "server": "ec5a2bg.es2.hopnode.icu",
+      "server_port": 443,
+      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
+      "tls": {
+        "enabled": true,
+        "server_name": "ec5a2bg.es2.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8",
+          "short_id": "5bdc33e6167b1475"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "fbff9296e4c2"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -133,7 +165,8 @@
         "🇸🇨 塞舌尔 (Seychelles) 03 - li007",
         "🇸🇨 塞舌尔 (Seychelles) 04 - li007",
         "🇸🇨 塞舌尔 (Seychelles) 05 - li007",
-        "🇸🇨 塞舌尔 (Seychelles) 06 - li007"
+        "🇸🇨 塞舌尔 (Seychelles) 06 - li007",
+        "🇸🇨 塞舌尔 (Seychelles) 07 - li007"
       ]
     },
     {
@@ -145,7 +178,8 @@
         "🇸🇨 塞舌尔 (Seychelles) 03 - li007",
         "🇸🇨 塞舌尔 (Seychelles) 04 - li007",
         "🇸🇨 塞舌尔 (Seychelles) 05 - li007",
-        "🇸🇨 塞舌尔 (Seychelles) 06 - li007"
+        "🇸🇨 塞舌尔 (Seychelles) 06 - li007",
+        "🇸🇨 塞舌尔 (Seychelles) 07 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

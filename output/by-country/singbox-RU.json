@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - li007",
-      "server": "37.235.217.114",
+      "server": "37.235.217.232",
       "server_port": 443,
       "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
       "flow": "xtls-rprx-vision",
@@ -27,7 +27,7 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - li007",
-      "server": "37.235.217.232",
+      "server": "37.235.217.114",
       "server_port": 443,
       "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
       "flow": "xtls-rprx-vision",
@@ -57,7 +57,7 @@
         "server_name": "mother-earth.fyi",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "safari"
         },
         "reality": {
           "enabled": true,
@@ -67,56 +67,8 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - li007",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk="
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - li007",
-      "server": "176.108.253.141",
-      "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "tls": {
-        "enabled": true,
-        "server_name": "ouvlfjgijrshkcinmb.fcloudservices.site",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - li007",
-      "server": "201.8.64.254",
-      "server_port": 443,
-      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-      "tls": {
-        "enabled": true,
-        "server_name": "5d0319t.nl7.h1clayd.click",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs",
-          "short_id": "361d0dd59c70516f"
-        }
-      }
-    },
-    {
       "type": "hysteria2",
-      "tag": "🇷🇺 俄罗斯 (Russia) 07 - li007",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - li007",
       "server": "103.88.243.142",
       "server_port": 11592,
       "password": "41edb44c8e",
@@ -127,47 +79,107 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 08 - li007",
-      "server": "baza221.wba-pn.ru",
-      "server_port": 443,
-      "uuid": "62713f49-9138-410b-b249-7a53c843c5d2",
+      "type": "trojan",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - li007",
+      "server": "159.194.246.98",
+      "server_port": 2097,
+      "password": "5GLNLmNZFM",
       "tls": {
         "enabled": true,
-        "server_name": "baza221.wba-pn.ru",
-        "insecure": false,
+        "server_name": "159.194.246.98",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇷🇺 俄罗斯 (Russia) 06 - li007",
+      "server": "159.194.246.98",
+      "server_port": 2097,
+      "password": "5GLNLmNZFM",
+      "tls": {
+        "enabled": true,
+        "server_name": "159.194.246.98",
+        "insecure": false
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇷🇺 俄罗斯 (Russia) 07 - li007",
+      "server": "159.194.246.98",
+      "server_port": 2097,
+      "password": "5GLNLmNZFM",
+      "tls": {
+        "enabled": true,
+        "server_name": "159.194.246.98",
+        "insecure": false
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇷🇺 俄罗斯 (Russia) 08 - li007",
+      "server": "159.194.246.98",
+      "server_port": 2097,
+      "password": "5GLNLmNZFM",
+      "tls": {
+        "enabled": true,
+        "server_name": "159.194.246.98",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇷🇺 俄罗斯 (Russia) 09 - li007",
+      "server": "159.194.246.98",
+      "server_port": 2097,
+      "password": "5GLNLmNZFM",
+      "tls": {
+        "enabled": true,
+        "server_name": "159.194.246.98",
+        "insecure": true,
         "alpn": [
-          "http/1.1"
+          "h2"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "ios"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇷🇺 俄罗斯 (Russia) 10 - li007",
+      "server": "159.194.246.98",
+      "server_port": 2097,
+      "password": "5GLNLmNZFM",
+      "tls": {
+        "enabled": true,
+        "server_name": "159.194.246.98",
+        "insecure": false
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 09 - li007",
-      "server": "95.81.123.150",
-      "server_port": 8443,
-      "uuid": "3f053e97-3329-459c-bf20-d8c74ca7d03a",
+      "tag": "🇷🇺 俄罗斯 (Russia) 11 - li007",
+      "server": "176.114.83.149",
+      "server_port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
       "tls": {
         "enabled": true,
-        "server_name": "make-academy.ru",
+        "server_name": "ybozcecwygfzwnshos.fcloudservices.site",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs",
-          "short_id": "11fabcaec9235f38"
+          "fingerprint": "chrome"
         }
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 12 - li007",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
     },
     {
       "type": "selector",
@@ -182,7 +194,10 @@
         "🇷🇺 俄罗斯 (Russia) 06 - li007",
         "🇷🇺 俄罗斯 (Russia) 07 - li007",
         "🇷🇺 俄罗斯 (Russia) 08 - li007",
-        "🇷🇺 俄罗斯 (Russia) 09 - li007"
+        "🇷🇺 俄罗斯 (Russia) 09 - li007",
+        "🇷🇺 俄罗斯 (Russia) 10 - li007",
+        "🇷🇺 俄罗斯 (Russia) 11 - li007",
+        "🇷🇺 俄罗斯 (Russia) 12 - li007"
       ]
     },
     {
@@ -197,7 +212,10 @@
         "🇷🇺 俄罗斯 (Russia) 06 - li007",
         "🇷🇺 俄罗斯 (Russia) 07 - li007",
         "🇷🇺 俄罗斯 (Russia) 08 - li007",
-        "🇷🇺 俄罗斯 (Russia) 09 - li007"
+        "🇷🇺 俄罗斯 (Russia) 09 - li007",
+        "🇷🇺 俄罗斯 (Russia) 10 - li007",
+        "🇷🇺 俄罗斯 (Russia) 11 - li007",
+        "🇷🇺 俄罗斯 (Russia) 12 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
