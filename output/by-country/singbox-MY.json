@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 (Malaysia) 01 - li007",
-      "server": "47.250.209.214",
+      "server": "47.250.88.209",
       "server_port": 443,
       "method": "aes-256-cfb",
       "password": "amazonskr05"
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 (Malaysia) 02 - li007",
-      "server": "47.250.217.116",
+      "server": "47.250.209.214",
       "server_port": 443,
       "method": "aes-256-cfb",
       "password": "amazonskr05"
@@ -22,26 +22,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 (Malaysia) 03 - li007",
-      "server": "47.250.88.209",
-      "server_port": 443,
-      "method": "aes-256-cfb",
-      "password": "amazonskr05"
-    },
-    {
-      "type": "trojan",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 04 - li007",
-      "server": "47.250.84.25",
-      "server_port": 443,
-      "password": "5931134d1cde66bf83a54acdfebe7ab2",
-      "tls": {
-        "enabled": true,
-        "server_name": "47.250.84.25",
-        "insecure": true
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 05 - li007",
       "server": "47.250.51.167",
       "server_port": 443,
       "method": "aes-256-cfb",
@@ -49,8 +29,40 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 06 - li007",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 04 - li007",
       "server": "47.254.200.156",
+      "server_port": 443,
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 05 - li007",
+      "server": "47.250.219.141",
+      "server_port": 443,
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 06 - li007",
+      "server": "47.250.217.116",
+      "server_port": 443,
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 07 - li007",
+      "server": "47.250.37.244",
+      "server_port": 443,
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 08 - li007",
+      "server": "47.250.162.67",
       "server_port": 443,
       "method": "aes-256-cfb",
       "password": "amazonskr05"
@@ -65,7 +77,9 @@
         "🇲🇾 马来西亚 (Malaysia) 03 - li007",
         "🇲🇾 马来西亚 (Malaysia) 04 - li007",
         "🇲🇾 马来西亚 (Malaysia) 05 - li007",
-        "🇲🇾 马来西亚 (Malaysia) 06 - li007"
+        "🇲🇾 马来西亚 (Malaysia) 06 - li007",
+        "🇲🇾 马来西亚 (Malaysia) 07 - li007",
+        "🇲🇾 马来西亚 (Malaysia) 08 - li007"
       ]
     },
     {
@@ -77,7 +91,9 @@
         "🇲🇾 马来西亚 (Malaysia) 03 - li007",
         "🇲🇾 马来西亚 (Malaysia) 04 - li007",
         "🇲🇾 马来西亚 (Malaysia) 05 - li007",
-        "🇲🇾 马来西亚 (Malaysia) 06 - li007"
+        "🇲🇾 马来西亚 (Malaysia) 06 - li007",
+        "🇲🇾 马来西亚 (Malaysia) 07 - li007",
+        "🇲🇾 马来西亚 (Malaysia) 08 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

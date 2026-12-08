@@ -15,33 +15,29 @@
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 02 - li007",
       "server": "195.238.126.20",
-      "server_port": 9078,
-      "method": "aes-256-cfb",
-      "password": "JCJpbRbQZNw9XFZG"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 03 - li007",
-      "server": "195.238.126.20",
-      "server_port": 9012,
-      "method": "aes-256-cfb",
-      "password": "xaupMUvhptwxdDUg"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 04 - li007",
-      "server": "195.238.126.20",
       "server_port": 9002,
       "method": "aes-256-cfb",
       "password": "b8KkNDjEd5QqFyRm"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 05 - li007",
-      "server": "195.238.126.20",
-      "server_port": 9008,
-      "method": "aes-256-cfb",
-      "password": "y9VURyNzJWNRYEGQ"
+      "type": "vless",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 03 - li007",
+      "server": "45.15.179.54",
+      "server_port": 443,
+      "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
+      "tls": {
+        "enabled": true,
+        "server_name": "bdc5a0t.lt4.h1clayd.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
+          "short_id": "0b7a02ad3ef5b4e3"
+        }
+      }
     },
     {
       "type": "selector",
@@ -50,9 +46,7 @@
         "auto",
         "🇱🇹 立陶宛 (Lithuania) 01 - li007",
         "🇱🇹 立陶宛 (Lithuania) 02 - li007",
-        "🇱🇹 立陶宛 (Lithuania) 03 - li007",
-        "🇱🇹 立陶宛 (Lithuania) 04 - li007",
-        "🇱🇹 立陶宛 (Lithuania) 05 - li007"
+        "🇱🇹 立陶宛 (Lithuania) 03 - li007"
       ]
     },
     {
@@ -61,9 +55,7 @@
       "outbounds": [
         "🇱🇹 立陶宛 (Lithuania) 01 - li007",
         "🇱🇹 立陶宛 (Lithuania) 02 - li007",
-        "🇱🇹 立陶宛 (Lithuania) 03 - li007",
-        "🇱🇹 立陶宛 (Lithuania) 04 - li007",
-        "🇱🇹 立陶宛 (Lithuania) 05 - li007"
+        "🇱🇹 立陶宛 (Lithuania) 03 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
