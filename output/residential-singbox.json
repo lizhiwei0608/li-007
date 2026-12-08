@@ -4,15 +4,45 @@
   },
   "outbounds": [
     {
-      "type": "anytls",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - li007",
-      "server": "5641sdds.df6h451rh.xin",
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - li007",
+      "server": "188.132.174.106",
       "server_port": 443,
-      "password": "0324fbc29561",
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "images.ctfassets.net",
-        "insecure": true
+        "server_name": "6eceedt.tr2.safetunn.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
+          "short_id": "35743ad235e9b7aa"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 02 (家宽) - li007",
+      "server": "186.244.245.117",
+      "server_port": 443,
+      "uuid": "996e64f3-33f4-4cf1-8c0b-34221c2660a2",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gateway.icloud.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0",
+          "short_id": "c5265be9bcd5c30c"
+        }
       }
     },
     {
@@ -20,14 +50,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - li007"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - li007",
+        "🇺🇸 美国 (United States) 02 (家宽) - li007"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - li007"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - li007",
+        "🇺🇸 美国 (United States) 02 (家宽) - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

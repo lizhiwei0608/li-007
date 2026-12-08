@@ -7,9 +7,9 @@
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 01 - li007",
       "server": "195.238.126.20",
-      "server_port": 9086,
+      "server_port": 9045,
       "method": "aes-256-cfb",
-      "password": "37Z4TFCYhfxcpc9Q"
+      "password": "Lp27rqyJq72bZsqX"
     },
     {
       "type": "shadowsocks",
@@ -20,8 +20,16 @@
       "password": "b8KkNDjEd5QqFyRm"
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 03 - li007",
+      "server": "195.238.126.20",
+      "server_port": 9012,
+      "method": "aes-256-cfb",
+      "password": "xaupMUvhptwxdDUg"
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 04 - li007",
       "server": "45.15.179.54",
       "server_port": 443,
       "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
@@ -30,7 +38,7 @@
         "server_name": "bdc5a0t.lt4.h1clayd.click",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -46,7 +54,8 @@
         "auto",
         "🇱🇹 立陶宛 (Lithuania) 01 - li007",
         "🇱🇹 立陶宛 (Lithuania) 02 - li007",
-        "🇱🇹 立陶宛 (Lithuania) 03 - li007"
+        "🇱🇹 立陶宛 (Lithuania) 03 - li007",
+        "🇱🇹 立陶宛 (Lithuania) 04 - li007"
       ]
     },
     {
@@ -55,7 +64,8 @@
       "outbounds": [
         "🇱🇹 立陶宛 (Lithuania) 01 - li007",
         "🇱🇹 立陶宛 (Lithuania) 02 - li007",
-        "🇱🇹 立陶宛 (Lithuania) 03 - li007"
+        "🇱🇹 立陶宛 (Lithuania) 03 - li007",
+        "🇱🇹 立陶宛 (Lithuania) 04 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
