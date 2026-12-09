@@ -4,16 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 01 - li007",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk="
-    },
-    {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - li007",
+      "tag": "🇷🇺 俄罗斯 (Russia) 01 - li007",
       "server": "222.167.237.236",
       "server_port": 443,
       "uuid": "c8e7e1f9-64b3-41bf-a3f8-43bf297137b5",
@@ -21,9 +13,6 @@
         "enabled": true,
         "server_name": "tansy-crest.cdn.cachefleet.com",
         "insecure": false,
-        "alpn": [
-          "h2"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "qq"
@@ -36,7 +25,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - li007",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - li007",
       "server": "187.55.172.172",
       "server_port": 443,
       "uuid": "36c7a91d-d589-4c26-ac59-a4999d700eb2",
@@ -56,35 +45,39 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - li007",
-      "server": "xinnusvpn.duckdns.org",
-      "server_port": 8443,
-      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - li007",
+      "server": "81.177.219.9",
+      "server_port": 443,
+      "uuid": "c7cfb9df-6669-0001-b067-a6cebd156aa9",
       "tls": {
         "enabled": true,
-        "server_name": "xinnusvpn.duckdns.org",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/wsnl"
+        "server_name": "qospnctxoflmacqsro.fcloudservices.site",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       }
     },
     {
       "type": "hysteria2",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - li007",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - li007",
       "server": "103.88.243.142",
       "server_port": 11592,
       "password": "41edb44c8e",
       "tls": {
         "enabled": true,
         "server_name": "srv-17e124.21freedom.net",
-        "insecure": false
+        "insecure": true
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - li007",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - li007",
       "server": "9a7c6ct.msk5.hopnode.icu",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -104,6 +97,34 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 06 - li007",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck="
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 07 - li007",
+      "server": "xinnusvpn.duckdns.org",
+      "server_port": 8443,
+      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+      "tls": {
+        "enabled": true,
+        "server_name": "xinnusvpn.duckdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wsnl"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -113,7 +134,8 @@
         "🇷🇺 俄罗斯 (Russia) 03 - li007",
         "🇷🇺 俄罗斯 (Russia) 04 - li007",
         "🇷🇺 俄罗斯 (Russia) 05 - li007",
-        "🇷🇺 俄罗斯 (Russia) 06 - li007"
+        "🇷🇺 俄罗斯 (Russia) 06 - li007",
+        "🇷🇺 俄罗斯 (Russia) 07 - li007"
       ]
     },
     {
@@ -125,7 +147,8 @@
         "🇷🇺 俄罗斯 (Russia) 03 - li007",
         "🇷🇺 俄罗斯 (Russia) 04 - li007",
         "🇷🇺 俄罗斯 (Russia) 05 - li007",
-        "🇷🇺 俄罗斯 (Russia) 06 - li007"
+        "🇷🇺 俄罗斯 (Russia) 06 - li007",
+        "🇷🇺 俄罗斯 (Russia) 07 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
