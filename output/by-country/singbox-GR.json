@@ -6,6 +6,26 @@
     {
       "type": "vless",
       "tag": "🇬🇷 希腊 (Greece) 01 - li007",
+      "server": "95.81.123.150",
+      "server_port": 8443,
+      "uuid": "3f053e97-3329-459c-bf20-d8c74ca7d03a",
+      "tls": {
+        "enabled": true,
+        "server_name": "make-academy.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs",
+          "short_id": "11fabcaec9235f38"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇷 希腊 (Greece) 02 - li007",
       "server": "85.90.197.220",
       "server_port": 443,
       "uuid": "8f704ed6-9a1a-4d04-94dd-1bff501716de",
@@ -15,7 +35,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -29,14 +49,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇷 希腊 (Greece) 01 - li007"
+        "🇬🇷 希腊 (Greece) 01 - li007",
+        "🇬🇷 希腊 (Greece) 02 - li007"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇷 希腊 (Greece) 01 - li007"
+        "🇬🇷 希腊 (Greece) 01 - li007",
+        "🇬🇷 希腊 (Greece) 02 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
