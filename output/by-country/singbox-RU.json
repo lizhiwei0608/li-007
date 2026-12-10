@@ -8,7 +8,7 @@
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - li007",
       "server": "222.167.237.236",
       "server_port": 443,
-      "uuid": "ec1df061-d747-4624-9bc6-439ddc5fa945",
+      "uuid": "6a5c4777-1341-47ac-acc2-edd4473df18d",
       "tls": {
         "enabled": true,
         "server_name": "tansy-crest.cdn.cachefleet.com",
@@ -18,7 +18,7 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "qq"
         }
       },
       "transport": {
@@ -27,37 +27,8 @@
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - li007",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - li007",
-      "server": "80.66.78.25",
-      "server_port": 443,
-      "uuid": "bde22041-7a40-4a0f-8996-84d971716b43",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "files67.rumost.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "KZdYRVCYUADt37WH41yChksQdmVb6HnJ5vEHOQJLbi4",
-          "short_id": "29b58c558144"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - li007",
       "server": "xinnusvpn.duckdns.org",
       "server_port": 8443,
       "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
@@ -67,7 +38,7 @@
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "edge"
         }
       },
       "transport": {
@@ -79,8 +50,20 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - li007",
+      "server": "103.88.243.142",
+      "server_port": 11592,
+      "password": "41edb44c8e",
+      "tls": {
+        "enabled": true,
+        "server_name": "103.88.243.142",
+        "insecure": true
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - li007",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - li007",
       "server": "3ac64dg.msk5.hopnode.icu",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -103,18 +86,6 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - li007",
-      "server": "103.88.243.142",
-      "server_port": 11592,
-      "password": "41edb44c8e",
-      "tls": {
-        "enabled": true,
-        "server_name": "srv-17e124.21freedom.net",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -122,9 +93,7 @@
         "🇷🇺 俄罗斯 (Russia) 01 - li007",
         "🇷🇺 俄罗斯 (Russia) 02 - li007",
         "🇷🇺 俄罗斯 (Russia) 03 - li007",
-        "🇷🇺 俄罗斯 (Russia) 04 - li007",
-        "🇷🇺 俄罗斯 (Russia) 05 - li007",
-        "🇷🇺 俄罗斯 (Russia) 06 - li007"
+        "🇷🇺 俄罗斯 (Russia) 04 - li007"
       ]
     },
     {
@@ -134,9 +103,7 @@
         "🇷🇺 俄罗斯 (Russia) 01 - li007",
         "🇷🇺 俄罗斯 (Russia) 02 - li007",
         "🇷🇺 俄罗斯 (Russia) 03 - li007",
-        "🇷🇺 俄罗斯 (Russia) 04 - li007",
-        "🇷🇺 俄罗斯 (Russia) 05 - li007",
-        "🇷🇺 俄罗斯 (Russia) 06 - li007"
+        "🇷🇺 俄罗斯 (Russia) 04 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
