@@ -15,7 +15,7 @@
         "server_name": "tr1.nfnpx.online",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -45,12 +45,21 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 - li007",
+      "server": "45.92.219.110",
+      "server_port": 2089,
+      "method": "chacha20-ietf-poly1305",
+      "password": "T199MCnogZBKi0QJdcSgUnoL3U9wl7t1"
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇹🇷 土耳其 (Turkey) 01 - li007",
-        "🇹🇷 土耳其 (Turkey) 02 - li007"
+        "🇹🇷 土耳其 (Turkey) 02 - li007",
+        "🇹🇷 土耳其 (Turkey) 03 - li007"
       ]
     },
     {
@@ -58,7 +67,8 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇷 土耳其 (Turkey) 01 - li007",
-        "🇹🇷 土耳其 (Turkey) 02 - li007"
+        "🇹🇷 土耳其 (Turkey) 02 - li007",
+        "🇹🇷 土耳其 (Turkey) 03 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

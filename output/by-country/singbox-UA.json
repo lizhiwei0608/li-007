@@ -5,25 +5,25 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇦🇱 AL 01 - li007",
-      "server": "credit.last-man-app.tokenized.name",
-      "server_port": 21654,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "2J1VsfKbO9YmQm+SsP7e3kaz40BkfYPa9RDbvaMM8Tw=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw="
+      "tag": "🇺🇦 乌克兰 (Ukraine) 01 - li007",
+      "server": "194.38.23.137",
+      "server_port": 51348,
+      "method": "chacha20-ietf-poly1305",
+      "password": "QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇱 AL 01 - li007"
+        "🇺🇦 乌克兰 (Ukraine) 01 - li007"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇱 AL 01 - li007"
+        "🇺🇦 乌克兰 (Ukraine) 01 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

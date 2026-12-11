@@ -16,7 +16,7 @@ proxies:
     public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
     short-id: 76fcb5564b425e62
   servername: tr1.nfnpx.online
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇹🇷 土耳其 (Turkey) 02 - li007
   server: b2f3fet.tr2.safetunn.shop
   port: 443
@@ -29,6 +29,13 @@ proxies:
     short-id: 246659a22149b0bf
   servername: b2f3fet.tr2.safetunn.shop
   client-fingerprint: firefox
+- name: 🇹🇷 土耳其 (Turkey) 03 - li007
+  server: 45.92.219.110
+  port: 2089
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
 proxy-groups:
 - name: PROXIES
   type: select
@@ -36,6 +43,7 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - li007
   - 🇹🇷 土耳其 (Turkey) 02 - li007
+  - 🇹🇷 土耳其 (Turkey) 03 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -43,5 +51,6 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - li007
   - 🇹🇷 土耳其 (Turkey) 02 - li007
+  - 🇹🇷 土耳其 (Turkey) 03 - li007
 rules:
 - MATCH,PROXIES
