@@ -18,42 +18,55 @@ proxies:
   grpc-opts:
     grpc-service-name: 86851c9f1da3ba07
 - name: 🇷🇺 俄罗斯 (Russia) 02 - li007
-  server: 103.88.243.142
-  port: 11592
+  server: 130.49.189.158
+  port: 43558
   udp: true
-  type: hysteria2
-  password: 41edb44c8e
-  sni: srv-17e124.21freedom.net
-  skip-cert-verify: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
 - name: 🇷🇺 俄罗斯 (Russia) 03 - li007
   server: 185.178.208.167
   port: 443
   udp: true
   type: vless
-  uuid: 32e4d838-71fa-0001-93d3-5047c0550eb0
+  uuid: 77732a7c-ee0b-0001-ac74-1859ca2bf9ad
   tls: true
   servername: bioton-trade.ru
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: ws
   ws-opts:
     path: /session-ws
     headers:
       Host: fade.api.14887277.xyz
 - name: 🇷🇺 俄罗斯 (Russia) 04 - li007
-  server: xinnusvpn.duckdns.org
-  port: 8443
+  server: 185.178.208.167
+  port: 443
   udp: true
   type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  uuid: 22d00afb-5cfd-0001-b0f1-f5905bd9b6af
   tls: true
-  servername: xinnusvpn.duckdns.org
+  servername: bioton-trade.ru
   skip-cert-verify: false
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /wsnl
+    path: /session-ws
     headers:
-      Host: xinnusvpn.duckdns.org
+      Host: fade.api.14887277.xyz
+- name: 🇷🇺 俄罗斯 (Russia) 05 - li007
+  server: 176.109.108.223
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
+    short-id: ce4cd8d433634055
+  servername: user-ru24.nfnpx.online
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -63,6 +76,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 02 - li007
   - 🇷🇺 俄罗斯 (Russia) 03 - li007
   - 🇷🇺 俄罗斯 (Russia) 04 - li007
+  - 🇷🇺 俄罗斯 (Russia) 05 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -72,5 +86,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 02 - li007
   - 🇷🇺 俄罗斯 (Russia) 03 - li007
   - 🇷🇺 俄罗斯 (Russia) 04 - li007
+  - 🇷🇺 俄罗斯 (Russia) 05 - li007
 rules:
 - MATCH,PROXIES
