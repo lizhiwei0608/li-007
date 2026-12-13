@@ -5,28 +5,25 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇳🇴 挪威 (Norway) 01 - li007",
-      "server": "18.66.102.79",
-      "server_port": 443,
-      "uuid": "c3a8fe3a-5203-44dd-b301-28815e71dcf6",
+      "tag": "🇸🇦 沙特 (Saudi Arabia) 01 - li007",
+      "server": "81.208.170.142",
+      "server_port": 1500,
+      "uuid": "e332f028-d343-5b44-8016-b3130f39e133",
       "tls": {
         "enabled": true,
-        "server_name": "d1y5cwafaum5pz.cloudfront.net",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "www.ebay.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "VQxVgczORkbSNdDrkNOYs6zMBINpViztTKDuWCeQsVE",
+          "short_id": "775eb6408888248e"
         }
       },
       "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "d1y5cwafaum5pz.cloudfront.net"
-        }
+        "type": "grpc"
       }
     },
     {
@@ -34,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇴 挪威 (Norway) 01 - li007"
+        "🇸🇦 沙特 (Saudi Arabia) 01 - li007"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇴 挪威 (Norway) 01 - li007"
+        "🇸🇦 沙特 (Saudi Arabia) 01 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,23 +4,16 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽) - li007
-  server: 199.181.197.99
-  port: 443
+- name: 🇰🇷 韩国 (South Korea) 01 (家宽) - li007
+  server: ddrr2.tube-cat.com
+  port: 25476
   udp: true
-  type: vless
-  uuid: 70756c73-0000-4000-8000-650000000000
-  tls: true
-  servername: parsa-panel-u48we.wotic15356.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pulsefp=chrome
-    headers:
-      Host: parsa-panel-u48we.wotic15356.workers.dev
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: r.kr3.cat.bilibili.com
+  skip-cert-verify: true
 - name: 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - li007
-  server: 79.182.72.146
+  server: 188.132.174.106
   port: 443
   udp: true
   type: vless
@@ -32,29 +25,19 @@ proxies:
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: firefox
-- name: 🇰🇷 韩国 (South Korea) 03 (家宽) - li007
-  server: ddrr2.tube-cat.com
-  port: 25476
-  udp: true
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: r.kr3.cat.bilibili.com
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽) - li007
+  - 🇰🇷 韩国 (South Korea) 01 (家宽) - li007
   - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - li007
-  - 🇰🇷 韩国 (South Korea) 03 (家宽) - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽) - li007
+  - 🇰🇷 韩国 (South Korea) 01 (家宽) - li007
   - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - li007
-  - 🇰🇷 韩国 (South Korea) 03 (家宽) - li007
 rules:
 - MATCH,PROXIES

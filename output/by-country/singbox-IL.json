@@ -15,7 +15,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -37,12 +37,34 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇮🇱 以色列 (Israel) 03 - li007",
+      "server": "155.212.131.111",
+      "server_port": 2087,
+      "uuid": "13cd227f-9345-45f7-a5c9-fbaf294f3477",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "il2.corgi-community.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "RyFolGcWjQa_SWnHEIhkNjZ6CRYSIRCpQcZzDlqryUk",
+          "short_id": "6715797fd4fe5bda"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇮🇱 以色列 (Israel) 01 - li007",
-        "🇮🇱 以色列 (Israel) 02 - li007"
+        "🇮🇱 以色列 (Israel) 02 - li007",
+        "🇮🇱 以色列 (Israel) 03 - li007"
       ]
     },
     {
@@ -50,7 +72,8 @@
       "tag": "auto",
       "outbounds": [
         "🇮🇱 以色列 (Israel) 01 - li007",
-        "🇮🇱 以色列 (Israel) 02 - li007"
+        "🇮🇱 以色列 (Israel) 02 - li007",
+        "🇮🇱 以色列 (Israel) 03 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

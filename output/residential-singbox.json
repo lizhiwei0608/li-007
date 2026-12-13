@@ -4,32 +4,21 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 01 (家宽) - li007",
-      "server": "199.181.197.99",
-      "server_port": 443,
-      "uuid": "70756c73-0000-4000-8000-650000000000",
+      "type": "trojan",
+      "tag": "🇰🇷 韩国 (South Korea) 01 (家宽) - li007",
+      "server": "ddrr2.tube-cat.com",
+      "server_port": 25476,
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
       "tls": {
         "enabled": true,
-        "server_name": "parsa-panel-u48we.wotic15356.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/pulsefp=chrome",
-        "headers": {
-          "Host": "parsa-panel-u48we.wotic15356.workers.dev"
-        }
+        "server_name": "r.kr3.cat.bilibili.com",
+        "insecure": true
       }
     },
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - li007",
-      "server": "79.182.72.146",
+      "server": "188.132.174.106",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
       "flow": "xtls-rprx-vision",
@@ -48,34 +37,20 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇰🇷 韩国 (South Korea) 03 (家宽) - li007",
-      "server": "ddrr2.tube-cat.com",
-      "server_port": 25476,
-      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
-      "tls": {
-        "enabled": true,
-        "server_name": "r.kr3.cat.bilibili.com",
-        "insecure": true
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽) - li007",
-        "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - li007",
-        "🇰🇷 韩国 (South Korea) 03 (家宽) - li007"
+        "🇰🇷 韩国 (South Korea) 01 (家宽) - li007",
+        "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - li007"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - li007",
-        "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - li007",
-        "🇰🇷 韩国 (South Korea) 03 (家宽) - li007"
+        "🇰🇷 韩国 (South Korea) 01 (家宽) - li007",
+        "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
