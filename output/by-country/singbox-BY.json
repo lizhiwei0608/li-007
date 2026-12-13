@@ -8,7 +8,7 @@
       "tag": "🇧🇾 白俄罗斯 (Belarus) 01 - li007",
       "server": "144.31.131.14",
       "server_port": 443,
-      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
+      "uuid": "2c503dae-01ce-138b-9cca-2bfd360d0e5a",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,

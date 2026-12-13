@@ -5,6 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - li007
+  server: 147.45.221.88
+  port: 443
+  udp: true
+  type: vless
+  uuid: 221227ab-e070-4302-aecb-09ab0346ccb5
+  tls: true
+  servername: nd2.efv.me
+  skip-cert-verify: false
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: media.60d44c201fc77d48.SessionGateway
+- name: 🇷🇺 俄罗斯 (Russia) 02 - li007
   server: 222.167.237.177
   port: 443
   udp: true
@@ -13,60 +26,105 @@ proxies:
   tls: true
   servername: myrtle-sound.cdn.cachefleet.com
   skip-cert-verify: false
-  client-fingerprint: qq
   network: grpc
   grpc-opts:
     grpc-service-name: 86851c9f1da3ba07
-- name: 🇷🇺 俄罗斯 (Russia) 02 - li007
+- name: 🇷🇺 俄罗斯 (Russia) 03 - li007
   server: 130.49.189.158
   port: 43558
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-- name: 🇷🇺 俄罗斯 (Russia) 03 - li007
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: 77732a7c-ee0b-0001-ac74-1859ca2bf9ad
-  tls: true
-  servername: bioton-trade.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
+  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
 - name: 🇷🇺 俄罗斯 (Russia) 04 - li007
-  server: 185.178.208.167
-  port: 443
+  server: 103.88.243.142
+  port: 11592
   udp: true
-  type: vless
-  uuid: 22d00afb-5cfd-0001-b0f1-f5905bd9b6af
-  tls: true
-  servername: bioton-trade.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
+  type: hysteria2
+  password: 41edb44c8e
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: true
 - name: 🇷🇺 俄罗斯 (Russia) 05 - li007
-  server: 176.109.108.223
+  server: 9a7c6ct.msk5.hopnode.icu
   port: 443
   udp: true
   type: vless
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
-    short-id: ce4cd8d433634055
-  servername: user-ru24.nfnpx.online
+    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
+    short-id: 2c88f347d4db6b6c
+  servername: 9a7c6ct.msk5.hopnode.icu
+  client-fingerprint: random
+- name: 🇷🇺 俄罗斯 (Russia) 06 - li007
+  server: 185.178.208.167
+  port: 443
+  udp: true
+  type: vless
+  uuid: c494df2c-3d43-0001-9c33-e6fcd2adfc69
+  tls: true
+  servername: bioton-trade.ru
+  skip-cert-verify: false
   client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
+- name: 🇷🇺 俄罗斯 (Russia) 07 - li007
+  server: 168.113.140.19
+  port: 443
+  udp: true
+  type: vless
+  uuid: c12e8e70-410d-4fb5-9409-b0068b8999f4
+  tls: true
+  servername: cdn.juk.su
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇷🇺 俄罗斯 (Russia) 08 - li007
+  server: 95.81.123.150
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
+  tls: true
+  reality-opts:
+    public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
+    short-id: 11fabcaec9235f38
+  servername: make-academy.ru
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 09 - li007
+  server: 185.178.208.167
+  port: 443
+  udp: true
+  type: vless
+  uuid: 696c54e7-5da8-0001-b34a-42ac0725ff6e
+  tls: true
+  servername: bioton-trade.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
+- name: 🇷🇺 俄罗斯 (Russia) 10 - li007
+  server: 147.45.97.130
+  port: 2066
+  udp: true
+  type: vless
+  uuid: 4bec3709-0954-4173-ae59-3dee6cb8b961
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: kLCwYNBhCg68BQah9El1lNg6GQ7-7Y7xfTtIs6MiTEg
+    short-id: 1b2a3f
+  servername: google.com
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
@@ -77,6 +135,11 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - li007
   - 🇷🇺 俄罗斯 (Russia) 04 - li007
   - 🇷🇺 俄罗斯 (Russia) 05 - li007
+  - 🇷🇺 俄罗斯 (Russia) 06 - li007
+  - 🇷🇺 俄罗斯 (Russia) 07 - li007
+  - 🇷🇺 俄罗斯 (Russia) 08 - li007
+  - 🇷🇺 俄罗斯 (Russia) 09 - li007
+  - 🇷🇺 俄罗斯 (Russia) 10 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -87,5 +150,10 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - li007
   - 🇷🇺 俄罗斯 (Russia) 04 - li007
   - 🇷🇺 俄罗斯 (Russia) 05 - li007
+  - 🇷🇺 俄罗斯 (Russia) 06 - li007
+  - 🇷🇺 俄罗斯 (Russia) 07 - li007
+  - 🇷🇺 俄罗斯 (Russia) 08 - li007
+  - 🇷🇺 俄罗斯 (Russia) 09 - li007
+  - 🇷🇺 俄罗斯 (Russia) 10 - li007
 rules:
 - MATCH,PROXIES
