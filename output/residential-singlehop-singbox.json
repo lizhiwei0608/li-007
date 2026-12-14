@@ -4,14 +4,14 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇰🇷 韩国 (South Korea) 01 (家宽) - li007",
-      "server": "ddrr2.tube-cat.com",
-      "server_port": 25476,
-      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽·单跳) - li007",
+      "server": "42.200.173.250",
+      "server_port": 46263,
+      "password": "0d3d59a8-caea-4b38-9de9-445f8838e600",
       "tls": {
         "enabled": true,
-        "server_name": "r.kr3.cat.bilibili.com",
+        "server_name": "www.78778m.cn",
         "insecure": true
       }
     },
@@ -20,14 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 韩国 (South Korea) 01 (家宽) - li007"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽·单跳) - li007"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 韩国 (South Korea) 01 (家宽) - li007"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽·单跳) - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

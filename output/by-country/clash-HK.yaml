@@ -5,13 +5,38 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - li007
-  server: 47.242.116.137
-  port: 10612
+  server: 156.226.168.118
+  port: 56045
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  type: vless
+  uuid: d482e657-ef11-45d1-8fc9-1533a26ae35a
 - name: 🇭🇰 中国香港 (Hong Kong) 02 - li007
+  server: 42.200.173.250
+  port: 46263
+  udp: true
+  type: hysteria2
+  password: 0d3d59a8-caea-4b38-9de9-445f8838e600
+  sni: www.78778m.cn
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - li007
+  server: 152.32.254.68
+  port: 5010
+  udp: true
+  type: hysteria2
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  sni: 152.32.254.68
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - li007
+  server: 209.9.200.119
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
+  sni: 209.9.200.119
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - li007
   server: 202.146.222.174
   port: 443
   udp: true
@@ -19,52 +44,14 @@ proxies:
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   sni: https%253a%252f%252ft.me%252foneclickvpnkeys
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - li007
-  server: 47.242.116.137
-  port: 54415
-  udp: true
-  type: vless
-  uuid: 0f407b98-bf9e-4b3f-abbe-1be95dbf57d4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: tO1tfgaIK6n28b85Utt5jTEyUBx6NlSKkSZjWNFGfT8
-    short-id: d475b6
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - li007
-  server: 8.210.92.38
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
-    short-id: d78318845237d9a9
-  servername: www.ebay.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - li007
-  server: 202.146.222.89
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - li007
+  server: 202.146.222.29
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%253a%252f%252ft.me%252fclashv8%25f0%259f%2587%25a8%25f0%259f%2587%25b3
+  sni: https://t.me/wangcai2\x9f\x87\x9f\x87
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - li007
-  server: 202.144.192.76
-  port: 13779
-  udp: true
-  type: vless
-  uuid: 928e6cce-8ced-4243-9a48-a6642edd09b0
-  tls: true
-  reality-opts:
-    public-key: llTyp52oRXnJmQ3I9UUrmlwbMA79B-wLCRHCu-8dLGg
-    short-id: af1bdd293097b664
-  servername: tesla.com
-  client-fingerprint: random
 - name: 🇭🇰 中国香港 (Hong Kong) 07 - li007
   server: 202.146.222.54
   port: 443
@@ -74,29 +61,21 @@ proxies:
   sni: vpn-hk-004.fastervpn.world
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 08 - li007
+  server: 202.146.222.89
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 202.146.222.89
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - li007
   server: 185.14.47.138
   port: 443
   udp: true
   type: trojan
   password: UX82473651
   sni: peaceful-lamprey.otter826.click
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - li007
-  server: 47.86.90.31
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 234a80412b4d44a3a8d8523cbfd58dc4
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
   skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws-vmess
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
 - name: 🇭🇰 中国香港 (Hong Kong) 10 - li007
   server: hk3n.wxgqlfx.vip
   port: 35193
@@ -116,6 +95,18 @@ proxies:
   udp: true
   type: vless
   uuid: 6f68a935-9741-4c8a-a776-7552b5c44382
+- name: 🇭🇰 中国香港 (Hong Kong) 12 - li007
+  server: 202.144.192.76
+  port: 13779
+  udp: true
+  type: vless
+  uuid: 928e6cce-8ced-4243-9a48-a6642edd09b0
+  tls: true
+  reality-opts:
+    public-key: llTyp52oRXnJmQ3I9UUrmlwbMA79B-wLCRHCu-8dLGg
+    short-id: af1bdd293097b664
+  servername: tesla.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -132,6 +123,7 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 09 - li007
   - 🇭🇰 中国香港 (Hong Kong) 10 - li007
   - 🇭🇰 中国香港 (Hong Kong) 11 - li007
+  - 🇭🇰 中国香港 (Hong Kong) 12 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -148,5 +140,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 09 - li007
   - 🇭🇰 中国香港 (Hong Kong) 10 - li007
   - 🇭🇰 中国香港 (Hong Kong) 11 - li007
+  - 🇭🇰 中国香港 (Hong Kong) 12 - li007
 rules:
 - MATCH,PROXIES

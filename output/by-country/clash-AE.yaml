@@ -58,7 +58,7 @@ proxies:
     public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
     short-id: c787e06189a11366
   servername: fra.milas.top
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇦🇪 阿联酋 (UAE) 06 - li007
   server: 95.174.68.188
   port: 14430
@@ -68,7 +68,31 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
+    headers:
+      Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 07 - li007
+  server: 84.235.244.108
+  port: 22573
+  udp: true
+  type: vless
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 (UAE) 08 - li007
+  server: 151.241.19.44
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇦🇪 阿联酋 (UAE) 09 - li007
   server: 103.112.70.144
   port: 38812
   udp: true
@@ -95,6 +119,8 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 05 - li007
   - 🇦🇪 阿联酋 (UAE) 06 - li007
   - 🇦🇪 阿联酋 (UAE) 07 - li007
+  - 🇦🇪 阿联酋 (UAE) 08 - li007
+  - 🇦🇪 阿联酋 (UAE) 09 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -107,5 +133,7 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 05 - li007
   - 🇦🇪 阿联酋 (UAE) 06 - li007
   - 🇦🇪 阿联酋 (UAE) 07 - li007
+  - 🇦🇪 阿联酋 (UAE) 08 - li007
+  - 🇦🇪 阿联酋 (UAE) 09 - li007
 rules:
 - MATCH,PROXIES
