@@ -5,20 +5,101 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - li007
+  server: 85.121.245.164
+  port: 2096
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: a636a030-7049-4352-8a42-ff58e2cf3010
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - li007
+  server: 202.146.222.174
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - li007
+  server: 202.146.222.89
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 202.146.222.89
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - li007
+  server: 202.146.222.54
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - li007
+  server: 151.247.44.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - li007
+  server: 151.247.44.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - li007
+  server: 85.121.245.164
+  port: 2087
+  udp: true
+  type: trojan
+  password: d4cf1c56-4852-4b27-8592-ff5e28056d14
+  sni: hk.juzivpn.icu
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - li007
+  server: 202.146.222.29
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525c3%2525b0%25255cx9f%25255cx87%2525c2%2525a8%2525c3%2525b0%25255cx9f%25255cx87%2525c2%2525b3
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - li007
+  server: 210.0.244.253
+  port: 443
+  udp: true
+  type: vless
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
+  tls: true
+  reality-opts:
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+    short-id: ca82ffe0b09674f2
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - li007
+  server: 185.14.47.138
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: peaceful-lamprey.otter826.click
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 11 - li007
   server: 156.226.168.118
   port: 56045
   udp: true
   type: vless
   uuid: d482e657-ef11-45d1-8fc9-1533a26ae35a
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - li007
-  server: 42.200.173.250
-  port: 46263
-  udp: true
-  type: hysteria2
-  password: 0d3d59a8-caea-4b38-9de9-445f8838e600
-  sni: www.78778m.cn
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - li007
+- name: 🇭🇰 中国香港 (Hong Kong) 12 - li007
   server: 152.32.254.68
   port: 5010
   udp: true
@@ -28,55 +109,7 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - li007
-  server: 209.9.200.119
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  sni: 209.9.200.119
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - li007
-  server: 202.146.222.174
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%253a%252f%252ft.me%252foneclickvpnkeys
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - li007
-  server: 202.146.222.29
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https://t.me/wangcai2\x9f\x87\x9f\x87
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 07 - li007
-  server: 202.146.222.54
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-hk-004.fastervpn.world
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - li007
-  server: 202.146.222.89
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 202.146.222.89
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - li007
-  server: 185.14.47.138
-  port: 443
-  udp: true
-  type: trojan
-  password: UX82473651
-  sni: peaceful-lamprey.otter826.click
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 10 - li007
+- name: 🇭🇰 中国香港 (Hong Kong) 13 - li007
   server: hk3n.wxgqlfx.vip
   port: 35193
   udp: true
@@ -89,24 +122,6 @@ proxies:
     short-id: e8daed2d
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 11 - li007
-  server: 154.36.144.92
-  port: 29935
-  udp: true
-  type: vless
-  uuid: 6f68a935-9741-4c8a-a776-7552b5c44382
-- name: 🇭🇰 中国香港 (Hong Kong) 12 - li007
-  server: 202.144.192.76
-  port: 13779
-  udp: true
-  type: vless
-  uuid: 928e6cce-8ced-4243-9a48-a6642edd09b0
-  tls: true
-  reality-opts:
-    public-key: llTyp52oRXnJmQ3I9UUrmlwbMA79B-wLCRHCu-8dLGg
-    short-id: af1bdd293097b664
-  servername: tesla.com
-  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -124,6 +139,7 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 10 - li007
   - 🇭🇰 中国香港 (Hong Kong) 11 - li007
   - 🇭🇰 中国香港 (Hong Kong) 12 - li007
+  - 🇭🇰 中国香港 (Hong Kong) 13 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -141,5 +157,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 10 - li007
   - 🇭🇰 中国香港 (Hong Kong) 11 - li007
   - 🇭🇰 中国香港 (Hong Kong) 12 - li007
+  - 🇭🇰 中国香港 (Hong Kong) 13 - li007
 rules:
 - MATCH,PROXIES

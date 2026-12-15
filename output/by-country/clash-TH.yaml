@@ -5,17 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 - li007
-  server: 99.86.77.16
-  port: 80
-  udp: true
-  type: vless
-  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
-  network: ws
-  ws-opts:
-    path: /zaya
-    headers:
-      Host: d18hybc8il36ui.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 02 - li007
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -26,17 +15,28 @@ proxies:
     path: /ggf
     headers:
       Host: dz1wsoabehhmc.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 02 - li007
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  network: ws
+  ws-opts:
+    path: /zaya
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 03 - li007
   server: aisplay.ais.co.th
   port: 80
   udp: true
   type: vless
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
   network: ws
   ws-opts:
-    path: /yay
+    path: /hag
     headers:
-      Host: d37bawnvqx75hf.cloudfront.net
+      Host: dqui7e5fwurxg.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 04 - li007
   server: aisplay.ais.co.th
   port: 80
@@ -48,6 +48,28 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 05 - li007
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 06 - li007
+  server: 8.213.215.69
+  port: 53612
+  udp: true
+  type: vmess
+  uuid: 7128f6c8-785b-4b6e-ea19-c54334e36341
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /111
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,6 +79,8 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 02 - li007
   - 🇹🇭 泰国 (Thailand) 03 - li007
   - 🇹🇭 泰国 (Thailand) 04 - li007
+  - 🇹🇭 泰国 (Thailand) 05 - li007
+  - 🇹🇭 泰国 (Thailand) 06 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -66,5 +90,7 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 02 - li007
   - 🇹🇭 泰国 (Thailand) 03 - li007
   - 🇹🇭 泰国 (Thailand) 04 - li007
+  - 🇹🇭 泰国 (Thailand) 05 - li007
+  - 🇹🇭 泰国 (Thailand) 06 - li007
 rules:
 - MATCH,PROXIES
