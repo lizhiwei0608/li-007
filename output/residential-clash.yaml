@@ -27,6 +27,19 @@ proxies:
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   sni: r.kr3.cat.bilibili.com
   skip-cert-verify: true
+- name: 🇬🇧 英国 (United Kingdom) 04 (家宽) R64 - li007
+  server: 87.82.61.106
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -35,6 +48,7 @@ proxy-groups:
   - 🇻🇳 越南 (Vietnam) 01 (家宽) - li007
   - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - li007
   - 🇰🇷 韩国 (South Korea) 03 (家宽) - li007
+  - 🇬🇧 英国 (United Kingdom) 04 (家宽) R64 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -43,5 +57,6 @@ proxy-groups:
   - 🇻🇳 越南 (Vietnam) 01 (家宽) - li007
   - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - li007
   - 🇰🇷 韩国 (South Korea) 03 (家宽) - li007
+  - 🇬🇧 英国 (United Kingdom) 04 (家宽) R64 - li007
 rules:
 - MATCH,PROXIES

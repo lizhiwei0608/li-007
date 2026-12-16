@@ -6,25 +6,22 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - li007",
-      "server": "222.167.237.177",
+      "server": "178.130.46.77",
       "server_port": 443,
-      "uuid": "f4a16e97-d212-4693-aca6-156e7ae21d28",
+      "uuid": "f4e6c89d-42e8-4a96-9a29-99645f97f755",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "myrtle-sound.cdn.cachefleet.com",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
+        "server_name": "www.netlify.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do",
+          "short_id": "a0965d38b04e"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "86851c9f1da3ba07"
       }
     },
     {
@@ -33,76 +30,7 @@
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - li007",
-      "server": "nd2.efv.me",
-      "server_port": 443,
-      "uuid": "5b8b7a66-9e15-473b-8c67-ac3fa7191808",
-      "tls": {
-        "enabled": true,
-        "server_name": "nd2.efv.me",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "media.60d44c201fc77d48.SessionGateway"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - li007",
-      "server": "95.81.123.150",
-      "server_port": 8443,
-      "uuid": "3f053e97-3329-459c-bf20-d8c74ca7d03a",
-      "tls": {
-        "enabled": true,
-        "server_name": "make-academy.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs",
-          "short_id": "11fabcaec9235f38"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - li007",
-      "server": "cedar74.tidecanvas.top",
-      "server_port": 443,
-      "uuid": "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a",
-      "tls": {
-        "enabled": true,
-        "server_name": "cedar74.tidecanvas.top",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/api/wash/v74-de",
-        "headers": {
-          "Host": "cedar74.tidecanvas.top"
-        }
-      }
+      "password": "eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o="
     },
     {
       "type": "selector",
@@ -110,10 +38,7 @@
       "outbounds": [
         "auto",
         "🇷🇺 俄罗斯 (Russia) 01 - li007",
-        "🇷🇺 俄罗斯 (Russia) 02 - li007",
-        "🇷🇺 俄罗斯 (Russia) 03 - li007",
-        "🇷🇺 俄罗斯 (Russia) 04 - li007",
-        "🇷🇺 俄罗斯 (Russia) 05 - li007"
+        "🇷🇺 俄罗斯 (Russia) 02 - li007"
       ]
     },
     {
@@ -121,10 +46,7 @@
       "tag": "auto",
       "outbounds": [
         "🇷🇺 俄罗斯 (Russia) 01 - li007",
-        "🇷🇺 俄罗斯 (Russia) 02 - li007",
-        "🇷🇺 俄罗斯 (Russia) 03 - li007",
-        "🇷🇺 俄罗斯 (Russia) 04 - li007",
-        "🇷🇺 俄罗斯 (Russia) 05 - li007"
+        "🇷🇺 俄罗斯 (Russia) 02 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
