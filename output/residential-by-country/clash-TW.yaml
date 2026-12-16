@@ -10,7 +10,7 @@ proxies:
   udp: true
   type: anytls
   password: 0324fbc29561
-  sni: docs.microsoft.com
+  sni: a54ge.df6h451rh.xin
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES

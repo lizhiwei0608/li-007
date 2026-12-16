@@ -13,44 +13,57 @@ proxies:
   tls: true
   servername: myrtle-sound.cdn.cachefleet.com
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: 86851c9f1da3ba07
 - name: 🇷🇺 俄罗斯 (Russia) 02 - li007
-  server: 188.130.139.13
-  port: 8506
+  server: 130.49.189.158
+  port: 43558
   udp: true
-  type: vless
-  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
-  flow: xtls-rprx-vision
-  tls: true
-  servername: figuno.karzino-connected.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
 - name: 🇷🇺 俄罗斯 (Russia) 03 - li007
-  server: 188.130.233.23
-  port: 8506
-  udp: true
-  type: vless
-  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
-  flow: xtls-rprx-vision
-  tls: true
-  servername: loravu.karzino-connected.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 04 - li007
-  server: 80.66.79.158
+  server: nd2.efv.me
   port: 443
   udp: true
   type: vless
-  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  uuid: 5b8b7a66-9e15-473b-8c67-ac3fa7191808
+  tls: true
+  servername: nd2.efv.me
+  skip-cert-verify: false
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: media.60d44c201fc77d48.SessionGateway
+- name: 🇷🇺 俄罗斯 (Russia) 04 - li007
+  server: 95.81.123.150
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
   tls: true
   reality-opts:
-    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
-    short-id: ec25ece1e3a2ca63
-  servername: 90ac46t.msk1.safetunn.shop
+    public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
+    short-id: 11fabcaec9235f38
+  servername: make-academy.ru
   client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 05 - li007
+  server: cedar74.tidecanvas.top
+  port: 443
+  udp: true
+  type: vless
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  tls: true
+  servername: cedar74.tidecanvas.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /api/wash/v74-de
+    headers:
+      Host: cedar74.tidecanvas.top
 proxy-groups:
 - name: PROXIES
   type: select
@@ -60,6 +73,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 02 - li007
   - 🇷🇺 俄罗斯 (Russia) 03 - li007
   - 🇷🇺 俄罗斯 (Russia) 04 - li007
+  - 🇷🇺 俄罗斯 (Russia) 05 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -69,5 +83,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 02 - li007
   - 🇷🇺 俄罗斯 (Russia) 03 - li007
   - 🇷🇺 俄罗斯 (Russia) 04 - li007
+  - 🇷🇺 俄罗斯 (Russia) 05 - li007
 rules:
 - MATCH,PROXIES
