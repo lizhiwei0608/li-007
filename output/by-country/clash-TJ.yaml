@@ -16,8 +16,21 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: firefox
 - name: 🇹🇯 TJ 02 - li007
+  server: 186.241.190.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇹🇯 TJ 03 - li007
   server: 186.241.190.6
   port: 11371
   udp: true
@@ -28,7 +41,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇯 TJ 03 - li007
+- name: 🇹🇯 TJ 04 - li007
   server: 186.241.190.8
   port: 1270
   udp: true
@@ -47,6 +60,7 @@ proxy-groups:
   - 🇹🇯 TJ 01 - li007
   - 🇹🇯 TJ 02 - li007
   - 🇹🇯 TJ 03 - li007
+  - 🇹🇯 TJ 04 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -55,5 +69,6 @@ proxy-groups:
   - 🇹🇯 TJ 01 - li007
   - 🇹🇯 TJ 02 - li007
   - 🇹🇯 TJ 03 - li007
+  - 🇹🇯 TJ 04 - li007
 rules:
 - MATCH,PROXIES
