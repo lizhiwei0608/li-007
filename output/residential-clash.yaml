@@ -11,23 +11,7 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - li007
-  server: a54ge.df6h451rh.xin
-  port: 443
-  udp: true
-  type: anytls
-  password: 0324fbc29561
-  sni: a54ge.df6h451rh.xin
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 03 (家宽) - li007
-  server: ddrr2.tube-cat.com
-  port: 25476
-  udp: true
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: r.kr3.cat.bilibili.com
-  skip-cert-verify: true
-- name: 🇬🇧 英国 (United Kingdom) 04 (家宽) R64 - li007
+- name: 🇬🇧 英国 (United Kingdom) 02 (家宽) R64 - li007
   server: 87.82.61.106
   port: 52014
   udp: true
@@ -46,17 +30,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇻🇳 越南 (Vietnam) 01 (家宽) - li007
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - li007
-  - 🇰🇷 韩国 (South Korea) 03 (家宽) - li007
-  - 🇬🇧 英国 (United Kingdom) 04 (家宽) R64 - li007
+  - 🇬🇧 英国 (United Kingdom) 02 (家宽) R64 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇻🇳 越南 (Vietnam) 01 (家宽) - li007
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - li007
-  - 🇰🇷 韩国 (South Korea) 03 (家宽) - li007
-  - 🇬🇧 英国 (United Kingdom) 04 (家宽) R64 - li007
+  - 🇬🇧 英国 (United Kingdom) 02 (家宽) R64 - li007
 rules:
 - MATCH,PROXIES
