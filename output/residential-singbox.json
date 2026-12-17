@@ -4,16 +4,72 @@
   },
   "outbounds": [
     {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 01 (家宽) - li007",
+      "server": "66.132.239.9",
+      "server_port": 1443,
+      "uuid": "003be168-dcbe-4039-84c3-4af09cf9935e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "v1-dy.ixigua.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4",
+          "short_id": "c0056ef5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 02 (家宽) - li007",
+      "server": "saas.sin.fan",
+      "server_port": 443,
+      "uuid": "649781be-b5c8-431d-ba29-b535542d102c",
+      "tls": {
+        "enabled": true,
+        "server_name": "8a4cf836.ys1.ccwu.cc",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "8a4cf836.ys1.ccwu.cc"
+        }
+      }
+    },
+    {
       "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 01 (家宽) - li007",
+      "tag": "🇻🇳 越南 (Vietnam) 03 (家宽) - li007",
       "server": "123.31.38.177",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "anytls",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - li007",
+      "server": "a54ge.df6h451rh.xin",
+      "server_port": 443,
+      "password": "0324fbc29561",
+      "tls": {
+        "enabled": true,
+        "server_name": "docs.microsoft.com",
+        "insecure": true
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 02 (家宽) R64 - li007",
+      "tag": "🇬🇧 英国 (United Kingdom) 05 (家宽) R64 - li007",
       "server": "87.82.61.106",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -37,16 +93,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 越南 (Vietnam) 01 (家宽) - li007",
-        "🇬🇧 英国 (United Kingdom) 02 (家宽) R64 - li007"
+        "🇺🇸 美国 (United States) 01 (家宽) - li007",
+        "🇺🇸 美国 (United States) 02 (家宽) - li007",
+        "🇻🇳 越南 (Vietnam) 03 (家宽) - li007",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - li007",
+        "🇬🇧 英国 (United Kingdom) 05 (家宽) R64 - li007"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 越南 (Vietnam) 01 (家宽) - li007",
-        "🇬🇧 英国 (United Kingdom) 02 (家宽) R64 - li007"
+        "🇺🇸 美国 (United States) 01 (家宽) - li007",
+        "🇺🇸 美国 (United States) 02 (家宽) - li007",
+        "🇻🇳 越南 (Vietnam) 03 (家宽) - li007",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - li007",
+        "🇬🇧 英国 (United Kingdom) 05 (家宽) R64 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

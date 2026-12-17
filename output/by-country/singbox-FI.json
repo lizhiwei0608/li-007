@@ -6,10 +6,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇫🇮 芬兰 (Finland) 01 - li007",
-      "server": "213.176.92.148",
-      "server_port": 40647,
+      "server": "107.149.35.18",
+      "server_port": 19999,
       "method": "aes-256-gcm",
-      "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
@@ -30,7 +30,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": ""
         },
         "reality": {
           "enabled": true,
@@ -42,6 +42,29 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 04 - li007",
+      "server": "77.232.140.7",
+      "server_port": 443,
+      "uuid": "50414e45-4c5f-5a45-5553-5a447647929f",
+      "tls": {
+        "enabled": true,
+        "server_name": "bbz1x6eau6gs.88bahpu62r.workers.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/stream/PANEL_ZEUS/5a447647929ffp=chrome",
+        "headers": {
+          "Host": "bbz1x6eau6gs.88bahpu62r.workers.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 05 - li007",
       "server": "95.216.27.15",
       "server_port": 2054,
       "uuid": "68015e8f-7a89-458d-88e0-fb31d607c3e0",
@@ -50,33 +73,12 @@
         "server_name": "www.google.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
           "public_key": "Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM",
           "short_id": "abc0f18b2c98bc7e"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 05 - li007",
-      "server": "109.172.54.170",
-      "server_port": 8443,
-      "uuid": "9f195b92-1122-51ce-84de-13f339786fed",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "fi.illusion-vpn.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "4ZZ8wkNxaBDq2Y9DhPFg9tK3JUGX4Oo2xZGsMIe-xAc",
-          "short_id": "36a7c1d53916950c"
         }
       }
     },
@@ -104,7 +106,7 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 07 - li007",
-      "server": "85.234.84.227",
+      "server": "fi-pool-rw.hpdata.click",
       "server_port": 443,
       "uuid": "12755d63-ea77-4c60-ad26-0d83ae7a2fed",
       "flow": "xtls-rprx-vision",
@@ -123,27 +125,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 08 - li007",
-      "server": "196.196.208.15",
-      "server_port": 443,
-      "uuid": "e21179eb-07f0-4ca9-85ad-85abb02f5275",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "f0d6a8t.fi11.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs",
-          "short_id": "e4df9a46ae4246b7"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -154,8 +135,7 @@
         "🇫🇮 芬兰 (Finland) 04 - li007",
         "🇫🇮 芬兰 (Finland) 05 - li007",
         "🇫🇮 芬兰 (Finland) 06 - li007",
-        "🇫🇮 芬兰 (Finland) 07 - li007",
-        "🇫🇮 芬兰 (Finland) 08 - li007"
+        "🇫🇮 芬兰 (Finland) 07 - li007"
       ]
     },
     {
@@ -168,8 +148,7 @@
         "🇫🇮 芬兰 (Finland) 04 - li007",
         "🇫🇮 芬兰 (Finland) 05 - li007",
         "🇫🇮 芬兰 (Finland) 06 - li007",
-        "🇫🇮 芬兰 (Finland) 07 - li007",
-        "🇫🇮 芬兰 (Finland) 08 - li007"
+        "🇫🇮 芬兰 (Finland) 07 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

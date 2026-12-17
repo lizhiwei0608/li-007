@@ -12,6 +12,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇪 比利时 (Belgium) 02 - li007
+  server: 188.191.111.29
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 03 - li007
   server: 82.152.192.21
   port: 11371
   udp: true
@@ -22,19 +29,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 03 - li007
-  server: 82.152.192.118
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 04 - li007
-  server: 188.191.111.8
+  server: 82.152.192.118
   port: 1270
   udp: true
   type: vmess
@@ -56,6 +52,41 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 (Belgium) 06 - li007
+  server: 82.152.192.64
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 07 - li007
+  server: 82.152.192.30
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇧🇪 比利时 (Belgium) 08 - li007
+  server: 195.86.42.144
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 09 - li007
   server: 82.152.192.7
   port: 52014
   udp: true
@@ -67,30 +98,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇧🇪 比利时 (Belgium) 07 - li007
-  server: 82.152.192.183
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 08 - li007
-  server: 82.152.192.38
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 09 - li007
+  client-fingerprint: random
+- name: 🇧🇪 比利时 (Belgium) 10 - li007
   server: 82.152.192.161
   port: 1270
   udp: true
@@ -101,7 +110,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 10 - li007
+- name: 🇧🇪 比利时 (Belgium) 11 - li007
+  server: 82.152.192.183
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 12 - li007
   server: 82.152.192.110
   port: 1270
   udp: true
@@ -112,9 +132,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 11 - li007
-  server: 82.152.192.64
-  port: 11371
+- name: 🇧🇪 比利时 (Belgium) 13 - li007
+  server: 82.152.192.38
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 14 - li007
+  server: 188.191.111.8
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -139,6 +170,9 @@ proxy-groups:
   - 🇧🇪 比利时 (Belgium) 09 - li007
   - 🇧🇪 比利时 (Belgium) 10 - li007
   - 🇧🇪 比利时 (Belgium) 11 - li007
+  - 🇧🇪 比利时 (Belgium) 12 - li007
+  - 🇧🇪 比利时 (Belgium) 13 - li007
+  - 🇧🇪 比利时 (Belgium) 14 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -155,5 +189,8 @@ proxy-groups:
   - 🇧🇪 比利时 (Belgium) 09 - li007
   - 🇧🇪 比利时 (Belgium) 10 - li007
   - 🇧🇪 比利时 (Belgium) 11 - li007
+  - 🇧🇪 比利时 (Belgium) 12 - li007
+  - 🇧🇪 比利时 (Belgium) 13 - li007
+  - 🇧🇪 比利时 (Belgium) 14 - li007
 rules:
 - MATCH,PROXIES
