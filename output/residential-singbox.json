@@ -54,16 +54,41 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
-      "tag": "🇨🇳 CN 04 (家宽) - li007",
-      "server": "guangzhou.ednovas.life",
-      "server_port": 22222,
-      "uuid": "eaaef743-5189-4ccb-bbe4-912a35cc5669",
-      "security": "auto"
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - li007",
+      "server": "iikk.j7qe.47mb.a.rros.cc",
+      "server_port": 9444,
+      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+      "tls": {
+        "enabled": true,
+        "server_name": "iikk.j7qe.47mb.a.rros.cc",
+        "insecure": true
+      }
     },
     {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 05 (家宽) R64 - li007",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - li007",
+      "server": "61.228.115.2",
+      "server_port": 8443,
+      "uuid": "003be168-dcbe-4039-84c3-4af09cf9935e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "v1-dy.ixigua.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "XCL389t6_Jiabw6hTUDYumXpL_pXlQyuFAb9STMBOnc",
+          "short_id": "ea132acc"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇧 英国 (United Kingdom) 06 (家宽) R64 - li007",
       "server": "87.82.61.106",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -83,18 +108,6 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - li007",
-      "server": "iikk.j7qe.47mb.a.rros.cc",
-      "server_port": 9444,
-      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
-      "tls": {
-        "enabled": true,
-        "server_name": "iikk.j7qe.47mb.a.rros.cc",
-        "insecure": true
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -102,9 +115,9 @@
         "🇬🇧 英国 (United Kingdom) 01 (移动家宽) - li007",
         "🇺🇸 美国 (United States) 02 (家宽) - li007",
         "🇻🇳 越南 (Vietnam) 03 (家宽) - li007",
-        "🇨🇳 CN 04 (家宽) - li007",
-        "🇬🇧 英国 (United Kingdom) 05 (家宽) R64 - li007",
-        "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - li007"
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - li007",
+        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - li007",
+        "🇬🇧 英国 (United Kingdom) 06 (家宽) R64 - li007"
       ]
     },
     {
@@ -114,9 +127,9 @@
         "🇬🇧 英国 (United Kingdom) 01 (移动家宽) - li007",
         "🇺🇸 美国 (United States) 02 (家宽) - li007",
         "🇻🇳 越南 (Vietnam) 03 (家宽) - li007",
-        "🇨🇳 CN 04 (家宽) - li007",
-        "🇬🇧 英国 (United Kingdom) 05 (家宽) R64 - li007",
-        "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - li007"
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - li007",
+        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - li007",
+        "🇬🇧 英国 (United Kingdom) 06 (家宽) R64 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
