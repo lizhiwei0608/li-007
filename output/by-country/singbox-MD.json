@@ -22,27 +22,6 @@
     {
       "type": "vless",
       "tag": "🇲🇩 摩尔多瓦 (Moldova) 03 - li007",
-      "server": "158.173.196.80",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇲🇩 摩尔多瓦 (Moldova) 04 - li007",
       "server": "158.173.196.71",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -68,8 +47,7 @@
         "auto",
         "🇲🇩 摩尔多瓦 (Moldova) 01 - li007",
         "🇲🇩 摩尔多瓦 (Moldova) 02 - li007",
-        "🇲🇩 摩尔多瓦 (Moldova) 03 - li007",
-        "🇲🇩 摩尔多瓦 (Moldova) 04 - li007"
+        "🇲🇩 摩尔多瓦 (Moldova) 03 - li007"
       ]
     },
     {
@@ -78,8 +56,7 @@
       "outbounds": [
         "🇲🇩 摩尔多瓦 (Moldova) 01 - li007",
         "🇲🇩 摩尔多瓦 (Moldova) 02 - li007",
-        "🇲🇩 摩尔多瓦 (Moldova) 03 - li007",
-        "🇲🇩 摩尔多瓦 (Moldova) 04 - li007"
+        "🇲🇩 摩尔多瓦 (Moldova) 03 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

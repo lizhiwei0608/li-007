@@ -29,6 +29,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇿🇦 南非 (South Africa) 04 - li007
+  server: 129.232.175.90
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: adfstat.yandex.ru
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +50,7 @@ proxy-groups:
   - 🇿🇦 南非 (South Africa) 01 - li007
   - 🇿🇦 南非 (South Africa) 02 - li007
   - 🇿🇦 南非 (South Africa) 03 - li007
+  - 🇿🇦 南非 (South Africa) 04 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -45,5 +59,6 @@ proxy-groups:
   - 🇿🇦 南非 (South Africa) 01 - li007
   - 🇿🇦 南非 (South Africa) 02 - li007
   - 🇿🇦 南非 (South Africa) 03 - li007
+  - 🇿🇦 南非 (South Africa) 04 - li007
 rules:
 - MATCH,PROXIES
