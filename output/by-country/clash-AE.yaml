@@ -19,21 +19,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇪 阿联酋 (UAE) 03 - li007
-  server: 18.66.102.11
-  port: 443
-  udp: true
-  type: vless
-  uuid: 33bee56c-5708-417d-8f4a-2c132601a033
-  tls: true
-  servername: d1qgbph83a8fw2.cloudfront.net
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: d1qgbph83a8fw2.cloudfront.net
-- name: 🇦🇪 阿联酋 (UAE) 04 - li007
   server: 84.235.244.108
   port: 22573
   udp: true
@@ -44,7 +29,7 @@ proxies:
     path: /
     headers:
       Host: uae.unixzone.us
-- name: 🇦🇪 阿联酋 (UAE) 05 - li007
+- name: 🇦🇪 阿联酋 (UAE) 04 - li007
   server: 95.174.68.188
   port: 14430
   udp: true
@@ -53,17 +38,8 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-- name: 🇦🇪 阿联酋 (UAE) 06 - li007
-  server: 151.241.19.41
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+    headers:
+      Host: 95.174.68.188
 proxy-groups:
 - name: PROXIES
   type: select
@@ -73,8 +49,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 02 - li007
   - 🇦🇪 阿联酋 (UAE) 03 - li007
   - 🇦🇪 阿联酋 (UAE) 04 - li007
-  - 🇦🇪 阿联酋 (UAE) 05 - li007
-  - 🇦🇪 阿联酋 (UAE) 06 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -84,7 +58,5 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 02 - li007
   - 🇦🇪 阿联酋 (UAE) 03 - li007
   - 🇦🇪 阿联酋 (UAE) 04 - li007
-  - 🇦🇪 阿联酋 (UAE) 05 - li007
-  - 🇦🇪 阿联酋 (UAE) 06 - li007
 rules:
 - MATCH,PROXIES

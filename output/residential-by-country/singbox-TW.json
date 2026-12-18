@@ -16,24 +16,15 @@
       }
     },
     {
-      "type": "vless",
+      "type": "anytls",
       "tag": "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - li007",
-      "server": "61.228.115.2",
-      "server_port": 8443,
-      "uuid": "003be168-dcbe-4039-84c3-4af09cf9935e",
-      "flow": "xtls-rprx-vision",
+      "server": "a54ge.df6h451rh.xin",
+      "server_port": 443,
+      "password": "0324fbc29561",
       "tls": {
         "enabled": true,
-        "server_name": "v1-dy.ixigua.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "XCL389t6_Jiabw6hTUDYumXpL_pXlQyuFAb9STMBOnc",
-          "short_id": "ea132acc"
-        }
+        "server_name": "docs.microsoft.com",
+        "insecure": true
       }
     },
     {

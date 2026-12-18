@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - li007
-  server: 104.18.32.47
+  server: 104.17.77.77
   port: 8443
   udp: true
   type: vmess
@@ -21,7 +21,39 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 02 - li007
-  server: 104.21.0.1
+  server: 104.17.77.77
+  port: 8443
+  udp: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 03 - li007
+  server: 104.19.250.20
+  port: 8443
+  udp: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 04 - li007
+  server: 104.21.7.133
   port: 80
   udp: true
   type: vmess
@@ -33,6 +65,19 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 05 - li007
+  server: 104.21.7.133
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -40,6 +85,9 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - li007
   - 🌐 其他地区 (Other) 02 - li007
+  - 🌐 其他地区 (Other) 03 - li007
+  - 🌐 其他地区 (Other) 04 - li007
+  - 🌐 其他地区 (Other) 05 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -47,5 +95,8 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - li007
   - 🌐 其他地区 (Other) 02 - li007
+  - 🌐 其他地区 (Other) 03 - li007
+  - 🌐 其他地区 (Other) 04 - li007
+  - 🌐 其他地区 (Other) 05 - li007
 rules:
 - MATCH,PROXIES
