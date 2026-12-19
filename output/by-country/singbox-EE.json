@@ -33,16 +33,8 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 03 - li007",
-      "server": "5.253.176.70",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 04 - li007",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 03 - li007",
       "server": "158.173.197.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -63,6 +55,19 @@
     },
     {
       "type": "vmess",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 04 - li007",
+      "server": "158.173.197.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 05 - li007",
       "server": "158.173.197.15",
       "server_port": 11371,
@@ -75,58 +80,29 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 06 - li007",
-      "server": "158.173.197.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 07 - li007",
-      "server": "c13106t.de1.safetunn.shop",
-      "server_port": 443,
-      "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
-      "tls": {
-        "enabled": true,
-        "server_name": "c13106t.de1.safetunn.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "x38D4D6Zy5NGwrhVbv-awbv5-axt_AXcR02vnrFbvgc",
-          "short_id": "211d577f57ace234"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 08 - li007",
-      "server": "79.182.72.185",
-      "server_port": 443,
-      "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
+      "server": "196.198.111.197",
+      "server_port": 8443,
+      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "652fcat.de1.safetunn.shop",
+        "server_name": "6b128932-v4.cervantes.org.uk",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "oMw0ocOjvY6yyQ1i187NroMtzgG4XPq_j5EJ62_QTnQ",
-          "short_id": "f554254b25bde41e"
+          "fingerprint": "chrome"
         }
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 07 - li007",
+      "server": "5.253.176.70",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "selector",
@@ -139,8 +115,7 @@
         "🇪🇪 爱沙尼亚 (Estonia) 04 - li007",
         "🇪🇪 爱沙尼亚 (Estonia) 05 - li007",
         "🇪🇪 爱沙尼亚 (Estonia) 06 - li007",
-        "🇪🇪 爱沙尼亚 (Estonia) 07 - li007",
-        "🇪🇪 爱沙尼亚 (Estonia) 08 - li007"
+        "🇪🇪 爱沙尼亚 (Estonia) 07 - li007"
       ]
     },
     {
@@ -153,8 +128,7 @@
         "🇪🇪 爱沙尼亚 (Estonia) 04 - li007",
         "🇪🇪 爱沙尼亚 (Estonia) 05 - li007",
         "🇪🇪 爱沙尼亚 (Estonia) 06 - li007",
-        "🇪🇪 爱沙尼亚 (Estonia) 07 - li007",
-        "🇪🇪 爱沙尼亚 (Estonia) 08 - li007"
+        "🇪🇪 爱沙尼亚 (Estonia) 07 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
