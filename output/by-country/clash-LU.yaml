@@ -58,17 +58,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇺 卢森堡 (Luxembourg) 06 - li007
-  server: 158.173.198.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 07 - li007
   server: 158.173.198.7
   port: 52014
   udp: true
@@ -80,22 +69,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇱🇺 卢森堡 (Luxembourg) 08 - li007
-  server: 188.114.98.0
-  port: 443
-  udp: true
-  type: vless
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
-  tls: true
-  servername: abibas.nl.eu.org
-  skip-cert-verify: false
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /l33tLhx0SFASG4l9FERJ1g
-    headers:
-      Host: abibas.nl.eu.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -107,8 +81,6 @@ proxy-groups:
   - 🇱🇺 卢森堡 (Luxembourg) 04 - li007
   - 🇱🇺 卢森堡 (Luxembourg) 05 - li007
   - 🇱🇺 卢森堡 (Luxembourg) 06 - li007
-  - 🇱🇺 卢森堡 (Luxembourg) 07 - li007
-  - 🇱🇺 卢森堡 (Luxembourg) 08 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -120,7 +92,5 @@ proxy-groups:
   - 🇱🇺 卢森堡 (Luxembourg) 04 - li007
   - 🇱🇺 卢森堡 (Luxembourg) 05 - li007
   - 🇱🇺 卢森堡 (Luxembourg) 06 - li007
-  - 🇱🇺 卢森堡 (Luxembourg) 07 - li007
-  - 🇱🇺 卢森堡 (Luxembourg) 08 - li007
 rules:
 - MATCH,PROXIES

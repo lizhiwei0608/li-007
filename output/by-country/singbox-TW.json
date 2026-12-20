@@ -22,8 +22,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 03 - li007",
-      "server": "136.176.200.6",
-      "server_port": 11371,
+      "server": "136.176.200.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -46,60 +46,27 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 05 - li007",
-      "server": "136.176.200.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 06 - li007",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 05 - li007",
       "server": "103.115.109.49",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "https%25253a%25252f%25252ft.me%25252fwangcai2",
+        "server_name": "https://t.me/oneclickvpnkeys",
         "insecure": true
       }
     },
     {
       "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 07 - li007",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 06 - li007",
       "server": "160.187.100.109",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "127.0.0.1",
+        "server_name": "off",
         "insecure": true
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 08 - li007",
-      "server": "zhilegelian2.bpca2026.top",
-      "server_port": 443,
-      "password": "426c7116-e852-419a-96da-2a431e965134",
-      "tls": {
-        "enabled": true,
-        "server_name": "zhilegelian2.bpca2026.top",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/images"
       }
     },
     {
@@ -112,9 +79,7 @@
         "🇹🇼 中国台湾 (Taiwan) 03 - li007",
         "🇹🇼 中国台湾 (Taiwan) 04 - li007",
         "🇹🇼 中国台湾 (Taiwan) 05 - li007",
-        "🇹🇼 中国台湾 (Taiwan) 06 - li007",
-        "🇹🇼 中国台湾 (Taiwan) 07 - li007",
-        "🇹🇼 中国台湾 (Taiwan) 08 - li007"
+        "🇹🇼 中国台湾 (Taiwan) 06 - li007"
       ]
     },
     {
@@ -126,9 +91,7 @@
         "🇹🇼 中国台湾 (Taiwan) 03 - li007",
         "🇹🇼 中国台湾 (Taiwan) 04 - li007",
         "🇹🇼 中国台湾 (Taiwan) 05 - li007",
-        "🇹🇼 中国台湾 (Taiwan) 06 - li007",
-        "🇹🇼 中国台湾 (Taiwan) 07 - li007",
-        "🇹🇼 中国台湾 (Taiwan) 08 - li007"
+        "🇹🇼 中国台湾 (Taiwan) 06 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

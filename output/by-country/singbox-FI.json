@@ -12,24 +12,8 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "hysteria2",
-      "tag": "🇫🇮 芬兰 (Finland) 02 - li007",
-      "server": "95.216.27.15",
-      "server_port": 8444,
-      "password": "capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO",
-      "tls": {
-        "enabled": true,
-        "server_name": "vpn.local",
-        "insecure": true
-      },
-      "obfs": {
-        "type": "salamander",
-        "password": "RdUhzis2KPCYxV3y"
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 03 - li007",
+      "tag": "🇫🇮 芬兰 (Finland) 02 - li007",
       "server": "107.149.35.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -50,7 +34,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇫🇮 芬兰 (Finland) 04 - li007",
+      "tag": "🇫🇮 芬兰 (Finland) 03 - li007",
       "server": "107.149.35.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -59,6 +43,22 @@
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇫🇮 芬兰 (Finland) 04 - li007",
+      "server": "95.216.27.15",
+      "server_port": 8444,
+      "password": "capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO",
+      "tls": {
+        "enabled": true,
+        "server_name": "vpn.local",
+        "insecure": true
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "RdUhzis2KPCYxV3y"
       }
     },
     {
@@ -77,6 +77,26 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 06 - li007",
+      "server": "star-tunn4.nuzqav.ir",
+      "server_port": 2012,
+      "uuid": "7c755b59-d9c8-4045-93d3-2f9e0ae7560b",
+      "tls": {
+        "enabled": true,
+        "server_name": "play.google.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "2ZDcHYGfa4K8_EcUWbAJHAPp7KjMUKjAMkCKSuJaxGE",
+          "short_id": "2d530eb0927d527d"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 07 - li007",
       "server": "77.83.247.149",
       "server_port": 443,
       "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
@@ -105,7 +125,8 @@
         "🇫🇮 芬兰 (Finland) 03 - li007",
         "🇫🇮 芬兰 (Finland) 04 - li007",
         "🇫🇮 芬兰 (Finland) 05 - li007",
-        "🇫🇮 芬兰 (Finland) 06 - li007"
+        "🇫🇮 芬兰 (Finland) 06 - li007",
+        "🇫🇮 芬兰 (Finland) 07 - li007"
       ]
     },
     {
@@ -117,7 +138,8 @@
         "🇫🇮 芬兰 (Finland) 03 - li007",
         "🇫🇮 芬兰 (Finland) 04 - li007",
         "🇫🇮 芬兰 (Finland) 05 - li007",
-        "🇫🇮 芬兰 (Finland) 06 - li007"
+        "🇫🇮 芬兰 (Finland) 06 - li007",
+        "🇫🇮 芬兰 (Finland) 07 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -33,8 +33,34 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇳🇿 新西兰 (New Zealand) 04 - li007",
+      "server": "151.241.36.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇳🇿 新西兰 (New Zealand) 05 - li007",
+      "server": "151.241.36.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇿 新西兰 (New Zealand) 06 - li007",
       "server": "151.241.36.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -44,7 +70,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -61,7 +87,9 @@
         "🇳🇿 新西兰 (New Zealand) 01 - li007",
         "🇳🇿 新西兰 (New Zealand) 02 - li007",
         "🇳🇿 新西兰 (New Zealand) 03 - li007",
-        "🇳🇿 新西兰 (New Zealand) 04 - li007"
+        "🇳🇿 新西兰 (New Zealand) 04 - li007",
+        "🇳🇿 新西兰 (New Zealand) 05 - li007",
+        "🇳🇿 新西兰 (New Zealand) 06 - li007"
       ]
     },
     {
@@ -71,7 +99,9 @@
         "🇳🇿 新西兰 (New Zealand) 01 - li007",
         "🇳🇿 新西兰 (New Zealand) 02 - li007",
         "🇳🇿 新西兰 (New Zealand) 03 - li007",
-        "🇳🇿 新西兰 (New Zealand) 04 - li007"
+        "🇳🇿 新西兰 (New Zealand) 04 - li007",
+        "🇳🇿 新西兰 (New Zealand) 05 - li007",
+        "🇳🇿 新西兰 (New Zealand) 06 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
