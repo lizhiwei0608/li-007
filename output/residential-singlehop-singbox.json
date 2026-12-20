@@ -4,12 +4,24 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "trojan",
       "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽·单跳) - li007",
-      "server": "dog-tw.kunlun01dns.com",
-      "server_port": 21034,
-      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
-      "security": "auto"
+      "server": "zhilegelian2.bpca2026.top",
+      "server_port": 443,
+      "password": "426c7116-e852-419a-96da-2a431e965134",
+      "tls": {
+        "enabled": true,
+        "server_name": "zhilegelian2.bpca2026.top",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/images"
+      }
     },
     {
       "type": "selector",
