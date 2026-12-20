@@ -15,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -25,8 +25,16 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇻🇳 越南 (Vietnam) 02 (家宽) - li007",
+      "server": "123.31.38.177",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - li007",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - li007",
       "server": "iikk.j7qe.47mb.a.rros.cc",
       "server_port": 9444,
       "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
@@ -37,21 +45,13 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 03 (家宽) - li007",
-      "server": "123.31.38.177",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - li007",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - li007",
-        "🇻🇳 越南 (Vietnam) 03 (家宽) - li007"
+        "🇻🇳 越南 (Vietnam) 02 (家宽) - li007",
+        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - li007"
       ]
     },
     {
@@ -59,8 +59,8 @@
       "tag": "auto",
       "outbounds": [
         "🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - li007",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - li007",
-        "🇻🇳 越南 (Vietnam) 03 (家宽) - li007"
+        "🇻🇳 越南 (Vietnam) 02 (家宽) - li007",
+        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

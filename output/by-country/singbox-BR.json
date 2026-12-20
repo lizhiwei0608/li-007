@@ -43,7 +43,7 @@
     {
       "type": "vmess",
       "tag": "🇧🇷 巴西 (Brazil) 04 - li007",
-      "server": "103.14.27.207",
+      "server": "151.245.115.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -56,7 +56,7 @@
     {
       "type": "vmess",
       "tag": "🇧🇷 巴西 (Brazil) 05 - li007",
-      "server": "151.245.115.8",
+      "server": "103.14.27.207",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
