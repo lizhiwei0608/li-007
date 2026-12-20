@@ -22,26 +22,6 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 03 - li007",
-      "server": "178.212.35.198",
-      "server_port": 443,
-      "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
-          "short_id": "6bdc8320"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 04 - li007",
       "server": "155.117.141.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -62,7 +42,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 05 - li007",
+      "tag": "🇮🇳 印度 (India) 04 - li007",
       "server": "155.117.141.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -72,7 +52,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -83,9 +63,22 @@
     },
     {
       "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 06 - li007",
+      "tag": "🇮🇳 印度 (India) 05 - li007",
       "server": "155.117.141.15",
       "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 06 - li007",
+      "server": "155.117.141.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -109,27 +102,23 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇮🇳 印度 (India) 08 - li007",
-      "server": "155.117.141.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "in.smrtai.top",
+      "server_port": 443,
+      "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 09 - li007",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
-      "security": "auto",
-      "transport": {
-        "type": "ws"
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
+          "short_id": "6bdc8320"
+        }
       }
     },
     {
@@ -144,8 +133,7 @@
         "🇮🇳 印度 (India) 05 - li007",
         "🇮🇳 印度 (India) 06 - li007",
         "🇮🇳 印度 (India) 07 - li007",
-        "🇮🇳 印度 (India) 08 - li007",
-        "🇮🇳 印度 (India) 09 - li007"
+        "🇮🇳 印度 (India) 08 - li007"
       ]
     },
     {
@@ -159,8 +147,7 @@
         "🇮🇳 印度 (India) 05 - li007",
         "🇮🇳 印度 (India) 06 - li007",
         "🇮🇳 印度 (India) 07 - li007",
-        "🇮🇳 印度 (India) 08 - li007",
-        "🇮🇳 印度 (India) 09 - li007"
+        "🇮🇳 印度 (India) 08 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
