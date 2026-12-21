@@ -37,26 +37,6 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 03 - li007",
-      "server": "168.113.187.116",
-      "server_port": 443,
-      "uuid": "ecf65acd-ea72-0002-be5f-cd23afb2722f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "files.vpvi.store",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - li007",
       "server": "185.86.145.118",
       "server_port": 2053,
       "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
@@ -66,7 +46,11 @@
         "insecure": false,
         "alpn": [
           "http/1.1"
-        ]
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
       },
       "transport": {
         "type": "ws",
@@ -78,29 +62,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - li007",
-      "server": "smallyak.com",
-      "server_port": 2053,
-      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
-      "tls": {
-        "enabled": true,
-        "server_name": "smallyak.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ]
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/api/v2/events",
-        "headers": {
-          "Host": "smallyak.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - li007",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - li007",
       "server": "cdn.dobrotogether.fun",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -113,7 +75,7 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
@@ -125,6 +87,22 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - li007",
+      "server": "smallyak.com",
+      "server_port": 2053,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "smallyak.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/v2/events"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -133,8 +111,7 @@
         "🇷🇺 俄罗斯 (Russia) 02 - li007",
         "🇷🇺 俄罗斯 (Russia) 03 - li007",
         "🇷🇺 俄罗斯 (Russia) 04 - li007",
-        "🇷🇺 俄罗斯 (Russia) 05 - li007",
-        "🇷🇺 俄罗斯 (Russia) 06 - li007"
+        "🇷🇺 俄罗斯 (Russia) 05 - li007"
       ]
     },
     {
@@ -145,8 +122,7 @@
         "🇷🇺 俄罗斯 (Russia) 02 - li007",
         "🇷🇺 俄罗斯 (Russia) 03 - li007",
         "🇷🇺 俄罗斯 (Russia) 04 - li007",
-        "🇷🇺 俄罗斯 (Russia) 05 - li007",
-        "🇷🇺 俄罗斯 (Russia) 06 - li007"
+        "🇷🇺 俄罗斯 (Russia) 05 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
