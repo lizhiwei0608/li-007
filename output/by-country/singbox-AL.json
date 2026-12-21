@@ -5,21 +5,21 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇦🇿 阿塞拜疆 (Azerbaijan) 01 - li007",
-      "server": "95.81.123.150",
-      "server_port": 8443,
-      "uuid": "3f053e97-3329-459c-bf20-d8c74ca7d03a",
+      "tag": "🇦🇱 AL 01 - li007",
+      "server": "3b4fabt.al1.safetunn.shop",
+      "server_port": 443,
+      "uuid": "9c4a26fc-cacb-4beb-a13a-9d4df0916277",
       "tls": {
         "enabled": true,
-        "server_name": "make-academy.ru",
+        "server_name": "3b4fabt.al1.safetunn.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs",
-          "short_id": "11fabcaec9235f38"
+          "public_key": "q7ml3L9p9qjbO6j_iAne1kbGEwGUTBIjE-5PBo9gtHg",
+          "short_id": "72fdcea12cbe1349"
         }
       }
     },
@@ -28,14 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇿 阿塞拜疆 (Azerbaijan) 01 - li007"
+        "🇦🇱 AL 01 - li007"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇿 阿塞拜疆 (Azerbaijan) 01 - li007"
+        "🇦🇱 AL 01 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

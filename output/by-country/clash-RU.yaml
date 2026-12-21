@@ -10,86 +10,8 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - li007
-  server: 194.26.229.207
-  port: 2200
-  udp: true
-  type: vless
-  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
-  network: ws
-  ws-opts:
-    path: /v1
-    headers:
-      Host: rzd.ru
-- name: 🇷🇺 俄罗斯 (Russia) 03 - li007
-  server: 45.8.146.172
-  port: 443
-  udp: true
-  type: vless
-  uuid: 75c597e2-f34e-41b0-acf9-5b6bc05f7ec7
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg
-    short-id: f78bf48629ccc913
-  servername: www.logitech.com
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 04 - li007
-  server: 45.8.146.172
-  port: 443
-  udp: true
-  type: vless
-  uuid: 75c597e2-f34e-41b0-acf9-5b6bc05f7ec7
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg
-    short-id: f78bf48629ccc913
-  servername: www.logitech.com
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 05 - li007
-  server: 159.194.229.179
-  port: 443
-  udp: true
-  type: vless
-  uuid: 110bbb92-bdb1-4970-8989-7b2c6e5a1762
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno
-  servername: static.rutube.ru
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 06 - li007
-  server: smallyak.com
-  port: 2053
-  udp: true
-  type: vless
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  tls: true
-  servername: smallyak.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /api/v2/events
-    headers:
-      Host: smallyak.com
-- name: 🇷🇺 俄罗斯 (Russia) 07 - li007
-  server: cdn.dobrotogether.fun
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: cdn.dobrotogether.fun
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 08 - li007
   server: xinnusvpn.duckdns.org
   port: 8443
   udp: true
@@ -104,7 +26,18 @@ proxies:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
-- name: 🇷🇺 俄罗斯 (Russia) 09 - li007
+- name: 🇷🇺 俄罗斯 (Russia) 03 - li007
+  server: 168.113.187.116
+  port: 443
+  udp: true
+  type: vless
+  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
+  flow: xtls-rprx-vision
+  tls: true
+  servername: files.vpvi.store
+  skip-cert-verify: false
+  client-fingerprint: edge
+- name: 🇷🇺 俄罗斯 (Russia) 04 - li007
   server: 185.86.145.118
   port: 2053
   udp: true
@@ -118,6 +51,35 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
+- name: 🇷🇺 俄罗斯 (Russia) 05 - li007
+  server: smallyak.com
+  port: 2053
+  udp: true
+  type: vless
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  tls: true
+  servername: smallyak.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: smallyak.com
+- name: 🇷🇺 俄罗斯 (Russia) 06 - li007
+  server: cdn.dobrotogether.fun
+  port: 443
+  udp: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: cdn.dobrotogether.fun
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
 proxy-groups:
 - name: PROXIES
   type: select
@@ -129,9 +91,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 04 - li007
   - 🇷🇺 俄罗斯 (Russia) 05 - li007
   - 🇷🇺 俄罗斯 (Russia) 06 - li007
-  - 🇷🇺 俄罗斯 (Russia) 07 - li007
-  - 🇷🇺 俄罗斯 (Russia) 08 - li007
-  - 🇷🇺 俄罗斯 (Russia) 09 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -143,8 +102,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 04 - li007
   - 🇷🇺 俄罗斯 (Russia) 05 - li007
   - 🇷🇺 俄罗斯 (Russia) 06 - li007
-  - 🇷🇺 俄罗斯 (Russia) 07 - li007
-  - 🇷🇺 俄罗斯 (Russia) 08 - li007
-  - 🇷🇺 俄罗斯 (Russia) 09 - li007
 rules:
 - MATCH,PROXIES
