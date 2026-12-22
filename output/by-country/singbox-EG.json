@@ -4,8 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇪🇬 埃及 (Egypt) 01 - li007",
+      "server": "87.83.235.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇪🇬 埃及 (Egypt) 02 - li007",
       "server": "87.83.235.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -15,7 +23,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -26,7 +34,20 @@
     },
     {
       "type": "vmess",
-      "tag": "🇪🇬 埃及 (Egypt) 02 - li007",
+      "tag": "🇪🇬 埃及 (Egypt) 03 - li007",
+      "server": "leviko-eg9074.shopingggg.ir",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇪🇬 埃及 (Egypt) 04 - li007",
       "server": "87.83.235.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -39,7 +60,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇪🇬 埃及 (Egypt) 03 - li007",
+      "tag": "🇪🇬 埃及 (Egypt) 05 - li007",
       "server": "87.83.235.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -49,27 +70,6 @@
         "server_name": "xmfhlpy.com",
         "insecure": false
       }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇪🇬 埃及 (Egypt) 04 - li007",
-      "server": "leviko-eg9074.shopingggg.ir",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇬 埃及 (Egypt) 05 - li007",
-      "server": "87.83.235.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "selector",
