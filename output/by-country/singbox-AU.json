@@ -28,7 +28,7 @@
       "tls": {
         "enabled": true,
         "server_name": "liked-doe.otter826.click",
-        "insecure": true
+        "insecure": false
       }
     },
     {
@@ -60,13 +60,17 @@
     {
       "type": "trojan",
       "tag": "🇦🇺 澳大利亚 (Australia) 06 - li007",
-      "server": "glad-mallard.otter826.click",
+      "server": "87.121.33.113",
       "server_port": 443,
       "password": "UX82473651",
       "tls": {
         "enabled": true,
         "server_name": "glad-mallard.otter826.click",
-        "insecure": false
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       }
     },
     {
@@ -78,11 +82,7 @@
       "tls": {
         "enabled": true,
         "server_name": "inviting-serval.otter826.click",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "insecure": false
       }
     },
     {
