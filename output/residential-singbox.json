@@ -45,13 +45,48 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - li007",
+      "server": "dog-tw.kunlun01dns.com",
+      "server_port": 21036,
+      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
+      "security": "auto"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - li007",
+      "server": "f01.fzvip1.com",
+      "server_port": 27120,
+      "password": "bd596c57-76fe-4da7-8832-4fa46c67d02d",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇰🇷 韩国 (South Korea) 06 (家宽) - li007",
+      "server": "f01.fzvip1.com",
+      "server_port": 27190,
+      "password": "bd596c57-76fe-4da7-8832-4fa46c67d02d",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇬🇧 英国 (United Kingdom) 01 (家宽) - li007",
         "🇻🇳 越南 (Vietnam) 02 (家宽) - li007",
-        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - li007"
+        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - li007",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - li007",
+        "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - li007",
+        "🇰🇷 韩国 (South Korea) 06 (家宽) - li007"
       ]
     },
     {
@@ -60,7 +95,10 @@
       "outbounds": [
         "🇬🇧 英国 (United Kingdom) 01 (家宽) - li007",
         "🇻🇳 越南 (Vietnam) 02 (家宽) - li007",
-        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - li007"
+        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - li007",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - li007",
+        "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - li007",
+        "🇰🇷 韩国 (South Korea) 06 (家宽) - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

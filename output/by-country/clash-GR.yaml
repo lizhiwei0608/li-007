@@ -16,7 +16,7 @@ proxies:
     public-key: biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4
     short-id: 94acb54627612d43
   servername: www.cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇬🇷 希腊 (Greece) 02 - li007
   server: 82.47.179.24
   port: 11371
@@ -29,7 +29,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇬🇷 希腊 (Greece) 03 - li007
-  server: 82.47.179.16
+  server: 82.47.179.25
   port: 52014
   udp: true
   type: vless
@@ -42,7 +42,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇬🇷 希腊 (Greece) 04 - li007
-  server: leviko-gr9798.shopingggg.ir
+  server: 82.47.179.16
   port: 52014
   udp: true
   type: vless
