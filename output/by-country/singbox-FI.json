@@ -20,8 +20,21 @@
       "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇫🇮 芬兰 (Finland) 03 - li007",
+      "server": "107.149.35.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 04 - li007",
       "server": "77.83.247.149",
       "server_port": 443,
       "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
@@ -41,30 +54,10 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 04 - li007",
-      "server": "79.182.72.118",
-      "server_port": 443,
-      "uuid": "5a193882-3672-41cc-aef9-bb69bf6fa353",
-      "tls": {
-        "enabled": true,
-        "server_name": "52ca57t.fi25.corvelin.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "5hszw5Zq3YTt9rTkwP-5Qar08BHJvxukV_GwcgxLJm4",
-          "short_id": "145200d3c7a89bb8"
-        }
-      }
-    },
-    {
       "type": "vmess",
       "tag": "🇫🇮 芬兰 (Finland) 05 - li007",
-      "server": "107.149.35.17",
-      "server_port": 1270,
+      "server": "107.149.35.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -76,7 +69,7 @@
     {
       "type": "vmess",
       "tag": "🇫🇮 芬兰 (Finland) 06 - li007",
-      "server": "107.149.35.6",
+      "server": "107.149.35.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -98,89 +91,12 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
           "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇫🇮 芬兰 (Finland) 08 - li007",
-      "server": "92.42.102.225",
-      "server_port": 443,
-      "password": "f6808c61-2b23-4285-aec6-9bb2f74dc6dd",
-      "tls": {
-        "enabled": true,
-        "server_name": "fn.acekai.ru",
-        "insecure": true,
-        "alpn": [
-          "h3"
-        ]
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇮 芬兰 (Finland) 09 - li007",
-      "server": "107.149.35.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 10 - li007",
-      "server": "89.22.224.146",
-      "server_port": 43788,
-      "uuid": "6fbd9bd1-ccd4-4e2f-a918-a0f871965763",
-      "tls": {
-        "enabled": true,
-        "server_name": "ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/@Marisa_kristi",
-        "headers": {
-          "Host": "ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 11 - li007",
-      "server": "185.178.208.167",
-      "server_port": 443,
-      "uuid": "dfa197a9-e411-4a3c-aaa0-5ffcd90ac497",
-      "tls": {
-        "enabled": true,
-        "server_name": "trx.tools",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/api/v2/partner-ddg/",
-        "headers": {
-          "Host": "s677777.autokupol.ru"
         }
       }
     },
@@ -195,11 +111,7 @@
         "🇫🇮 芬兰 (Finland) 04 - li007",
         "🇫🇮 芬兰 (Finland) 05 - li007",
         "🇫🇮 芬兰 (Finland) 06 - li007",
-        "🇫🇮 芬兰 (Finland) 07 - li007",
-        "🇫🇮 芬兰 (Finland) 08 - li007",
-        "🇫🇮 芬兰 (Finland) 09 - li007",
-        "🇫🇮 芬兰 (Finland) 10 - li007",
-        "🇫🇮 芬兰 (Finland) 11 - li007"
+        "🇫🇮 芬兰 (Finland) 07 - li007"
       ]
     },
     {
@@ -212,11 +124,7 @@
         "🇫🇮 芬兰 (Finland) 04 - li007",
         "🇫🇮 芬兰 (Finland) 05 - li007",
         "🇫🇮 芬兰 (Finland) 06 - li007",
-        "🇫🇮 芬兰 (Finland) 07 - li007",
-        "🇫🇮 芬兰 (Finland) 08 - li007",
-        "🇫🇮 芬兰 (Finland) 09 - li007",
-        "🇫🇮 芬兰 (Finland) 10 - li007",
-        "🇫🇮 芬兰 (Finland) 11 - li007"
+        "🇫🇮 芬兰 (Finland) 07 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

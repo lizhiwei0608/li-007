@@ -54,6 +54,26 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇨🇿 捷克 (Czech) 05 - li007",
+      "server": "189.74.118.19",
+      "server_port": 443,
+      "uuid": "7b874035-5cb5-4942-9998-5789ff17462e",
+      "tls": {
+        "enabled": true,
+        "server_name": "api.visteno.site",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "r7Kp4mN9tQ2v"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -61,7 +81,8 @@
         "🇨🇿 捷克 (Czech) 01 - li007",
         "🇨🇿 捷克 (Czech) 02 - li007",
         "🇨🇿 捷克 (Czech) 03 - li007",
-        "🇨🇿 捷克 (Czech) 04 - li007"
+        "🇨🇿 捷克 (Czech) 04 - li007",
+        "🇨🇿 捷克 (Czech) 05 - li007"
       ]
     },
     {
@@ -71,7 +92,8 @@
         "🇨🇿 捷克 (Czech) 01 - li007",
         "🇨🇿 捷克 (Czech) 02 - li007",
         "🇨🇿 捷克 (Czech) 03 - li007",
-        "🇨🇿 捷克 (Czech) 04 - li007"
+        "🇨🇿 捷克 (Czech) 04 - li007",
+        "🇨🇿 捷克 (Czech) 05 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

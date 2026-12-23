@@ -14,7 +14,7 @@
     {
       "type": "vless",
       "tag": "🇷🇸 塞尔维亚 (Serbia) 02 - li007",
-      "server": "leviko-rs5566.shopingggg.ir",
+      "server": "87.86.210.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -44,7 +44,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,

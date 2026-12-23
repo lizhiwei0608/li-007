@@ -5,20 +5,39 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇬 尼日利亚 (Nigeria) 01 - li007
-  server: 31.57.98.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇬 尼日利亚 (Nigeria) 02 - li007
   server: 31.57.98.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇬 尼日利亚 (Nigeria) 02 - li007
+  server: 31.57.98.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇳🇬 尼日利亚 (Nigeria) 03 - li007
+  server: 31.57.98.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇳🇬 尼日利亚 (Nigeria) 04 - li007
+  server: sclass-01.catcat321.com
+  port: 20103
+  udp: true
+  type: trojan
+  password: 40a8a71b-91d3-4b63-9907-5e12ad2259c1
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+- name: 🇳🇬 尼日利亚 (Nigeria) 05 - li007
   server: 152.175.12.244
   port: 55619
   udp: true
@@ -34,6 +53,8 @@ proxy-groups:
   - 🇳🇬 尼日利亚 (Nigeria) 01 - li007
   - 🇳🇬 尼日利亚 (Nigeria) 02 - li007
   - 🇳🇬 尼日利亚 (Nigeria) 03 - li007
+  - 🇳🇬 尼日利亚 (Nigeria) 04 - li007
+  - 🇳🇬 尼日利亚 (Nigeria) 05 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -42,5 +63,7 @@ proxy-groups:
   - 🇳🇬 尼日利亚 (Nigeria) 01 - li007
   - 🇳🇬 尼日利亚 (Nigeria) 02 - li007
   - 🇳🇬 尼日利亚 (Nigeria) 03 - li007
+  - 🇳🇬 尼日利亚 (Nigeria) 04 - li007
+  - 🇳🇬 尼日利亚 (Nigeria) 05 - li007
 rules:
 - MATCH,PROXIES
