@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇿🇦 南非 (South Africa) 02 - li007",
-      "server": "217.217.207.18",
+      "server": "217.217.207.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,22 +22,21 @@
     {
       "type": "shadowsocks",
       "tag": "🇿🇦 南非 (South Africa) 03 - li007",
-      "server": "102.133.165.160",
-      "server_port": 16233,
-      "method": "chacha20-ietf-poly1305",
-      "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
+      "server": "217.217.207.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "trojan",
       "tag": "🇿🇦 南非 (South Africa) 04 - li007",
-      "server": "217.217.207.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "152.175.12.244",
+      "server_port": 55619,
+      "password": "02bc16fa-86f3-4f12-8d83-132264bfd20d",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "www.biliimg.com",
+        "insecure": true
       }
     },
     {
@@ -56,6 +55,19 @@
     {
       "type": "vmess",
       "tag": "🇿🇦 南非 (South Africa) 06 - li007",
+      "server": "217.217.207.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇿🇦 南非 (South Africa) 07 - li007",
       "server": "217.217.207.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -68,7 +80,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇿🇦 南非 (South Africa) 07 - li007",
+      "tag": "🇿🇦 南非 (South Africa) 08 - li007",
       "server": "217.217.207.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -90,7 +102,8 @@
         "🇿🇦 南非 (South Africa) 04 - li007",
         "🇿🇦 南非 (South Africa) 05 - li007",
         "🇿🇦 南非 (South Africa) 06 - li007",
-        "🇿🇦 南非 (South Africa) 07 - li007"
+        "🇿🇦 南非 (South Africa) 07 - li007",
+        "🇿🇦 南非 (South Africa) 08 - li007"
       ]
     },
     {
@@ -103,7 +116,8 @@
         "🇿🇦 南非 (South Africa) 04 - li007",
         "🇿🇦 南非 (South Africa) 05 - li007",
         "🇿🇦 南非 (South Africa) 06 - li007",
-        "🇿🇦 南非 (South Africa) 07 - li007"
+        "🇿🇦 南非 (South Africa) 07 - li007",
+        "🇿🇦 南非 (South Africa) 08 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
