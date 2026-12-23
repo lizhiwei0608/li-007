@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇰 斯洛伐克 (Slovakia) 01 - li007",
-      "server": "217.79.119.67",
+      "server": "178.83.150.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -20,17 +20,12 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇸🇰 斯洛伐克 (Slovakia) 03 - li007",
       "server": "217.79.119.67",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
@@ -48,6 +43,19 @@
     {
       "type": "vmess",
       "tag": "🇸🇰 斯洛伐克 (Slovakia) 05 - li007",
+      "server": "217.79.119.67",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇰 斯洛伐克 (Slovakia) 06 - li007",
       "server": "178.83.150.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -60,7 +68,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇰 斯洛伐克 (Slovakia) 06 - li007",
+      "tag": "🇸🇰 斯洛伐克 (Slovakia) 07 - li007",
       "server": "178.83.150.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -70,7 +78,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -81,7 +89,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇰 斯洛伐克 (Slovakia) 07 - li007",
+      "tag": "🇸🇰 斯洛伐克 (Slovakia) 08 - li007",
       "server": "178.83.150.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -111,7 +119,8 @@
         "🇸🇰 斯洛伐克 (Slovakia) 04 - li007",
         "🇸🇰 斯洛伐克 (Slovakia) 05 - li007",
         "🇸🇰 斯洛伐克 (Slovakia) 06 - li007",
-        "🇸🇰 斯洛伐克 (Slovakia) 07 - li007"
+        "🇸🇰 斯洛伐克 (Slovakia) 07 - li007",
+        "🇸🇰 斯洛伐克 (Slovakia) 08 - li007"
       ]
     },
     {
@@ -124,7 +133,8 @@
         "🇸🇰 斯洛伐克 (Slovakia) 04 - li007",
         "🇸🇰 斯洛伐克 (Slovakia) 05 - li007",
         "🇸🇰 斯洛伐克 (Slovakia) 06 - li007",
-        "🇸🇰 斯洛伐克 (Slovakia) 07 - li007"
+        "🇸🇰 斯洛伐克 (Slovakia) 07 - li007",
+        "🇸🇰 斯洛伐克 (Slovakia) 08 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
