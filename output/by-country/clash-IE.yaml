@@ -12,6 +12,39 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇪 爱尔兰 (Ireland) 02 - li007
+  server: 151.245.149.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇪 爱尔兰 (Ireland) 03 - li007
+  server: 149.34.243.244
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇪 爱尔兰 (Ireland) 04 - li007
+  server: 151.245.149.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇪 爱尔兰 (Ireland) 05 - li007
   server: 151.245.149.7
   port: 52014
   udp: true
@@ -24,7 +57,18 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇮🇪 爱尔兰 (Ireland) 03 - li007
+- name: 🇮🇪 爱尔兰 (Ireland) 06 - li007
+  server: 151.245.149.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇪 爱尔兰 (Ireland) 07 - li007
   server: 99.80.253.204
   port: 443
   udp: true
@@ -37,43 +81,8 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag
-- name: 🇮🇪 爱尔兰 (Ireland) 04 - li007
-  server: 151.245.149.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 (Ireland) 05 - li007
-  server: 151.245.149.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 (Ireland) 06 - li007
-  server: 13.43.127.179
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3485b061-a6ce-4e8a-b5ed-f272a69abc9e
-  tls: true
-  servername: aws85-91fd.ir-learn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=0u4tugjd01vutcd952229qqsf1wjg5silmgg1nkwt7mntb487h07lffgd9dflrbn
-- name: 🇮🇪 爱尔兰 (Ireland) 07 - li007
-  server: aws13-e282.ir-learn.com
+- name: 🇮🇪 爱尔兰 (Ireland) 08 - li007
+  server: 18.171.108.153
   port: 443
   udp: true
   type: vless
@@ -85,17 +94,6 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
-- name: 🇮🇪 爱尔兰 (Ireland) 08 - li007
-  server: 149.34.243.244
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇮🇪 爱尔兰 (Ireland) 09 - li007
   server: aws32-6220.ir-learn.com
   port: 443
@@ -109,6 +107,19 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol
+- name: 🇮🇪 爱尔兰 (Ireland) 10 - li007
+  server: 13.43.127.179
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3485b061-a6ce-4e8a-b5ed-f272a69abc9e
+  tls: true
+  servername: aws85-91fd.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=0u4tugjd01vutcd952229qqsf1wjg5silmgg1nkwt7mntb487h07lffgd9dflrbn
 proxy-groups:
 - name: PROXIES
   type: select
@@ -123,6 +134,7 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 07 - li007
   - 🇮🇪 爱尔兰 (Ireland) 08 - li007
   - 🇮🇪 爱尔兰 (Ireland) 09 - li007
+  - 🇮🇪 爱尔兰 (Ireland) 10 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -137,5 +149,6 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 07 - li007
   - 🇮🇪 爱尔兰 (Ireland) 08 - li007
   - 🇮🇪 爱尔兰 (Ireland) 09 - li007
+  - 🇮🇪 爱尔兰 (Ireland) 10 - li007
 rules:
 - MATCH,PROXIES
