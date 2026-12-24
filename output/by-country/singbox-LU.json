@@ -23,7 +23,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -35,7 +35,7 @@
     {
       "type": "vmess",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 03 - li007",
-      "server": "158.173.198.15",
+      "server": "158.173.198.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -48,7 +48,7 @@
     {
       "type": "vmess",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 04 - li007",
-      "server": "158.173.198.6",
+      "server": "158.173.198.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -59,8 +59,21 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 05 - li007",
+      "server": "158.173.198.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 06 - li007",
       "server": "158.173.198.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -81,19 +94,6 @@
     },
     {
       "type": "vmess",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 06 - li007",
-      "server": "158.173.198.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 07 - li007",
       "server": "158.173.198.17",
       "server_port": 1270,
@@ -108,6 +108,29 @@
     {
       "type": "vless",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 08 - li007",
+      "server": "188.114.99.137",
+      "server_port": 443,
+      "uuid": "538193f3-8f09-483f-9a0c-4ee2b2af9d0e",
+      "tls": {
+        "enabled": true,
+        "server_name": "abibas.nl.eu.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/l33tLhx0SFASG4l9FERJ1g",
+        "headers": {
+          "Host": "abibas.nl.eu.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 09 - li007",
       "server": "94.183.234.245",
       "server_port": 443,
       "uuid": "5de0c218-0138-45d8-94d2-c2c3f37a1a6d",
@@ -117,7 +140,7 @@
         "server_name": "www.bing.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "qq"
         },
         "reality": {
           "enabled": true,
@@ -138,7 +161,8 @@
         "🇱🇺 卢森堡 (Luxembourg) 05 - li007",
         "🇱🇺 卢森堡 (Luxembourg) 06 - li007",
         "🇱🇺 卢森堡 (Luxembourg) 07 - li007",
-        "🇱🇺 卢森堡 (Luxembourg) 08 - li007"
+        "🇱🇺 卢森堡 (Luxembourg) 08 - li007",
+        "🇱🇺 卢森堡 (Luxembourg) 09 - li007"
       ]
     },
     {
@@ -152,7 +176,8 @@
         "🇱🇺 卢森堡 (Luxembourg) 05 - li007",
         "🇱🇺 卢森堡 (Luxembourg) 06 - li007",
         "🇱🇺 卢森堡 (Luxembourg) 07 - li007",
-        "🇱🇺 卢森堡 (Luxembourg) 08 - li007"
+        "🇱🇺 卢森堡 (Luxembourg) 08 - li007",
+        "🇱🇺 卢森堡 (Luxembourg) 09 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

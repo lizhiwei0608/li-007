@@ -23,19 +23,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇱🇺 卢森堡 (Luxembourg) 03 - li007
-  server: 158.173.198.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 04 - li007
   server: 158.173.198.6
   port: 11371
   udp: true
@@ -46,7 +35,29 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇱🇺 卢森堡 (Luxembourg) 04 - li007
+  server: 158.173.198.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇱🇺 卢森堡 (Luxembourg) 05 - li007
+  server: 158.173.198.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇺 卢森堡 (Luxembourg) 06 - li007
   server: 158.173.198.16
   port: 52014
   udp: true
@@ -59,17 +70,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇱🇺 卢森堡 (Luxembourg) 06 - li007
-  server: 158.173.198.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇱🇺 卢森堡 (Luxembourg) 07 - li007
   server: 158.173.198.17
   port: 1270
@@ -82,6 +82,21 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇺 卢森堡 (Luxembourg) 08 - li007
+  server: 188.114.99.137
+  port: 443
+  udp: true
+  type: vless
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  tls: true
+  servername: abibas.nl.eu.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /l33tLhx0SFASG4l9FERJ1g
+    headers:
+      Host: abibas.nl.eu.org
+- name: 🇱🇺 卢森堡 (Luxembourg) 09 - li007
   server: 94.183.234.245
   port: 443
   udp: true
@@ -93,7 +108,7 @@ proxies:
     public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
     short-id: 7f1e29593aa94ad1
   servername: www.bing.com
-  client-fingerprint: random
+  client-fingerprint: qq
 proxy-groups:
 - name: PROXIES
   type: select
@@ -107,6 +122,7 @@ proxy-groups:
   - 🇱🇺 卢森堡 (Luxembourg) 06 - li007
   - 🇱🇺 卢森堡 (Luxembourg) 07 - li007
   - 🇱🇺 卢森堡 (Luxembourg) 08 - li007
+  - 🇱🇺 卢森堡 (Luxembourg) 09 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -120,5 +136,6 @@ proxy-groups:
   - 🇱🇺 卢森堡 (Luxembourg) 06 - li007
   - 🇱🇺 卢森堡 (Luxembourg) 07 - li007
   - 🇱🇺 卢森堡 (Luxembourg) 08 - li007
+  - 🇱🇺 卢森堡 (Luxembourg) 09 - li007
 rules:
 - MATCH,PROXIES

@@ -5,22 +5,29 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - li007
-  server: 213.176.92.148
-  port: 40647
+  server: 107.149.35.9
+  port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇮 芬兰 (Finland) 02 - li007
+  server: 65.109.214.14
+  port: 3036
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oEIwqvy6WfbQ6Yze4IOb_16U-obRWY6w
+- name: 🇫🇮 芬兰 (Finland) 03 - li007
   server: 107.149.35.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇮 芬兰 (Finland) 03 - li007
-  server: 107.149.35.17
-  port: 1270
+- name: 🇫🇮 芬兰 (Finland) 04 - li007
+  server: 107.149.35.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -29,7 +36,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 04 - li007
+- name: 🇫🇮 芬兰 (Finland) 05 - li007
+  server: 107.149.35.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 (Finland) 06 - li007
   server: 107.149.35.16
   port: 52014
   udp: true
@@ -42,28 +60,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇫🇮 芬兰 (Finland) 05 - li007
-  server: 107.149.35.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 06 - li007
-  server: 107.149.35.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇫🇮 芬兰 (Finland) 07 - li007
   server: 77.83.247.149
   port: 443
@@ -76,8 +72,19 @@ proxies:
     public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
     short-id: 1b430b2d
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 08 - li007
+  server: 107.149.35.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 (Finland) 09 - li007
   server: 79.182.72.114
   port: 443
   udp: true
@@ -89,28 +96,14 @@ proxies:
     short-id: 145200d3c7a89bb8
   servername: 52ca57t.fi25.corvelin.icu
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 09 - li007
-  server: 89.22.224.146
-  port: 43788
-  udp: true
-  type: vless
-  uuid: acc10ba5-a222-44b3-8a1a-4f247ffc6466
-  tls: true
-  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
 - name: 🇫🇮 芬兰 (Finland) 10 - li007
   server: 6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir
   port: 4075
   udp: true
   type: trojan
   password: mI7wiFfe88IJluAcsjrTeA
-  sni: e2295065d9dfa0c4.valfena.ir
-  skip-cert-verify: false
+  sni: 6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select

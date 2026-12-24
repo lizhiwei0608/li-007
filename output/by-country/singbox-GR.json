@@ -4,21 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇬🇷 希腊 (Greece) 01 - li007",
-      "server": "82.47.179.24",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇬🇷 希腊 (Greece) 02 - li007",
+      "tag": "🇬🇷 希腊 (Greece) 01 - li007",
       "server": "85.90.197.220",
       "server_port": 443,
       "uuid": "8f704ed6-9a1a-4d04-94dd-1bff501716de",
@@ -39,9 +26,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇬🇷 希腊 (Greece) 03 - li007",
-      "server": "82.47.179.17",
-      "server_port": 1270,
+      "tag": "🇬🇷 希腊 (Greece) 02 - li007",
+      "server": "82.47.179.24",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -52,8 +39,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇬🇷 希腊 (Greece) 04 - li007",
-      "server": "82.47.179.25",
+      "tag": "🇬🇷 希腊 (Greece) 03 - li007",
+      "server": "82.47.179.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -73,8 +60,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇬🇷 希腊 (Greece) 05 - li007",
-      "server": "82.47.179.16",
+      "tag": "🇬🇷 希腊 (Greece) 04 - li007",
+      "server": "82.47.179.25",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -90,6 +77,19 @@
           "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "short_id": "d4b7e8c1a9f2b3e5"
         }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇬🇷 希腊 (Greece) 05 - li007",
+      "server": "82.47.179.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {

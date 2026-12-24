@@ -12,17 +12,39 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇪 爱尔兰 (Ireland) 02 - li007
-  server: 151.245.149.15
-  port: 11371
+  server: 151.245.149.9
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇪 爱尔兰 (Ireland) 03 - li007
+  server: 151.245.149.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇮🇪 爱尔兰 (Ireland) 04 - li007
+  server: 40.180.36.153
+  port: 443
+  udp: true
+  type: vless
+  uuid: b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4
+  tls: true
+  servername: aws32-6220.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol
+- name: 🇮🇪 爱尔兰 (Ireland) 05 - li007
   server: 149.34.243.244
   port: 1270
   udp: true
@@ -33,9 +55,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 (Ireland) 04 - li007
-  server: 151.245.149.17
-  port: 1270
+- name: 🇮🇪 爱尔兰 (Ireland) 06 - li007
+  server: 151.245.149.15
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -44,7 +66,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 (Ireland) 05 - li007
+- name: 🇮🇪 爱尔兰 (Ireland) 07 - li007
+  server: 3.248.159.87
+  port: 443
+  udp: true
+  type: vless
+  uuid: 50a6b5fc-c9f5-47f3-a419-d5f130afc5d9
+  tls: true
+  servername: aws14-9484.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=y9vfh21uzkfvkfxtlfcss1mluazir9oayifp75107obquqkjrtf9zgz3m4h97dji
+- name: 🇮🇪 爱尔兰 (Ireland) 08 - li007
   server: 151.245.149.7
   port: 52014
   udp: true
@@ -57,8 +92,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇮🇪 爱尔兰 (Ireland) 06 - li007
-  server: 151.245.149.8
+- name: 🇮🇪 爱尔兰 (Ireland) 09 - li007
+  server: 151.245.149.17
   port: 1270
   udp: true
   type: vmess
@@ -68,46 +103,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 (Ireland) 07 - li007
-  server: 99.80.253.204
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8fc5c745-cc94-42f1-b162-9e8c58701ec7
-  tls: true
-  servername: aws59-8a46.ir-learn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag
-- name: 🇮🇪 爱尔兰 (Ireland) 08 - li007
-  server: 18.171.108.153
-  port: 443
-  udp: true
-  type: vless
-  uuid: 80e679e1-36ba-4f0d-a0b6-6f14674e18ef
-  tls: true
-  servername: aws13-e282.ir-learn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
-- name: 🇮🇪 爱尔兰 (Ireland) 09 - li007
-  server: aws32-6220.ir-learn.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4
-  tls: true
-  servername: aws32-6220.ir-learn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol
 - name: 🇮🇪 爱尔兰 (Ireland) 10 - li007
+  server: 52.210.159.34
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9dd9257b-60a9-4f6d-82e8-a24674aa1f86
+  tls: true
+  servername: aws77-6ead.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=s6878jcbfkaf2q39dlkwta071mrl6pbbxw5hb2oaq6h7g804vabf3w64ztw4y8vg
+- name: 🇮🇪 爱尔兰 (Ireland) 11 - li007
   server: 13.43.127.179
   port: 443
   udp: true
@@ -120,6 +129,56 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=0u4tugjd01vutcd952229qqsf1wjg5silmgg1nkwt7mntb487h07lffgd9dflrbn
+- name: 🇮🇪 爱尔兰 (Ireland) 12 - li007
+  server: 51.24.71.12
+  port: 443
+  udp: true
+  type: vless
+  uuid: 576e7234-470e-4fef-b094-6d1ddad49d35
+  tls: true
+  servername: aws49-1d3e.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=a6v18wfw23q4e7e60juzjt2nhfqre1mh0ak05aw5egfkeezk1p598t4orqyylbyo
+- name: 🇮🇪 爱尔兰 (Ireland) 13 - li007
+  server: 51.24.252.205
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
+  tls: true
+  servername: aws94-bffb.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
+- name: 🇮🇪 爱尔兰 (Ireland) 14 - li007
+  server: 18.171.108.153
+  port: 443
+  udp: true
+  type: vless
+  uuid: 80e679e1-36ba-4f0d-a0b6-6f14674e18ef
+  tls: true
+  servername: aws13-e282.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
+- name: 🇮🇪 爱尔兰 (Ireland) 15 - li007
+  server: 151.245.149.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -135,6 +194,11 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 08 - li007
   - 🇮🇪 爱尔兰 (Ireland) 09 - li007
   - 🇮🇪 爱尔兰 (Ireland) 10 - li007
+  - 🇮🇪 爱尔兰 (Ireland) 11 - li007
+  - 🇮🇪 爱尔兰 (Ireland) 12 - li007
+  - 🇮🇪 爱尔兰 (Ireland) 13 - li007
+  - 🇮🇪 爱尔兰 (Ireland) 14 - li007
+  - 🇮🇪 爱尔兰 (Ireland) 15 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -150,5 +214,10 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 08 - li007
   - 🇮🇪 爱尔兰 (Ireland) 09 - li007
   - 🇮🇪 爱尔兰 (Ireland) 10 - li007
+  - 🇮🇪 爱尔兰 (Ireland) 11 - li007
+  - 🇮🇪 爱尔兰 (Ireland) 12 - li007
+  - 🇮🇪 爱尔兰 (Ireland) 13 - li007
+  - 🇮🇪 爱尔兰 (Ireland) 14 - li007
+  - 🇮🇪 爱尔兰 (Ireland) 15 - li007
 rules:
 - MATCH,PROXIES
