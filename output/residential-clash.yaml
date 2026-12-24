@@ -16,8 +16,21 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇻🇳 越南 (Vietnam) 02 (家宽) - li007
+  client-fingerprint: chrome
+- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - li007
+  server: 154.9.247.40
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
+    short-id: 67e88077ab331caa
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇻🇳 越南 (Vietnam) 03 (家宽) - li007
   server: 123.31.38.177
   port: 19999
   udp: true
@@ -30,13 +43,15 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - li007
-  - 🇻🇳 越南 (Vietnam) 02 (家宽) - li007
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - li007
+  - 🇻🇳 越南 (Vietnam) 03 (家宽) - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - li007
-  - 🇻🇳 越南 (Vietnam) 02 (家宽) - li007
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - li007
+  - 🇻🇳 越南 (Vietnam) 03 (家宽) - li007
 rules:
 - MATCH,PROXIES
