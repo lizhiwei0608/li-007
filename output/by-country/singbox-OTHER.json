@@ -6,86 +6,6 @@
     {
       "type": "vmess",
       "tag": "🌐 其他地区 (Other) 01 - li007",
-      "server": "188.114.99.137",
-      "server_port": 443,
-      "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "guanwang.awsno.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/hls/cctv5phd.m3u8",
-        "headers": {
-          "Host": "guanwang.awsno.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 02 - li007",
-      "server": "188.114.99.137",
-      "server_port": 443,
-      "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "guanwang.awsno.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/hls/cctv5phd.m3u8",
-        "headers": {
-          "Host": "guanwang.awsno.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 03 - li007",
-      "server": "172.67.190.164",
-      "server_port": 443,
-      "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "guanwang.awsno.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/hls/cctv5phd.m3u8",
-        "headers": {
-          "Host": "guanwang.awsno.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 04 - li007",
-      "server": "172.67.190.164",
-      "server_port": 443,
-      "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "guanwang.awsno.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/hls/cctv5phd.m3u8",
-        "headers": {
-          "Host": "guanwang.awsno.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 05 - li007",
       "server": "104.27.0.1",
       "server_port": 443,
       "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
@@ -104,49 +24,9 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 06 - li007",
-      "server": "guanwang.awsno.com",
-      "server_port": 443,
-      "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "guanwang.awsno.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/hls/cctv5phd.m3u8",
-        "headers": {
-          "Host": "guanwang.awsno.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 07 - li007",
-      "server": "172.67.152.183",
-      "server_port": 443,
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "vmess.lbw666.dpdns.org",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
-        }
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🌐 其他地区 (Other) 08 - li007",
-      "server": "104.19.9.47",
+      "tag": "🌐 其他地区 (Other) 02 - li007",
+      "server": "104.19.45.205",
       "server_port": 2052,
       "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
       "transport": {
@@ -159,8 +39,8 @@
     },
     {
       "type": "vless",
-      "tag": "🌐 其他地区 (Other) 09 - li007",
-      "server": "104.19.9.47",
+      "tag": "🌐 其他地区 (Other) 03 - li007",
+      "server": "172.67.156.116",
       "server_port": 2052,
       "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
       "transport": {
@@ -168,71 +48,6 @@
         "path": "/rain1226",
         "headers": {
           "Host": "eu02.123450908.xyz"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 10 - li007",
-      "server": "104.17.147.222",
-      "server_port": 80,
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 11 - li007",
-      "server": "104.17.147.222",
-      "server_port": 80,
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 12 - li007",
-      "server": "188.114.96.3",
-      "server_port": 443,
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "vmess.lbw666.dpdns.org",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 13 - li007",
-      "server": "104.18.0.1",
-      "server_port": 80,
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
         }
       }
     },
@@ -243,17 +58,7 @@
         "auto",
         "🌐 其他地区 (Other) 01 - li007",
         "🌐 其他地区 (Other) 02 - li007",
-        "🌐 其他地区 (Other) 03 - li007",
-        "🌐 其他地区 (Other) 04 - li007",
-        "🌐 其他地区 (Other) 05 - li007",
-        "🌐 其他地区 (Other) 06 - li007",
-        "🌐 其他地区 (Other) 07 - li007",
-        "🌐 其他地区 (Other) 08 - li007",
-        "🌐 其他地区 (Other) 09 - li007",
-        "🌐 其他地区 (Other) 10 - li007",
-        "🌐 其他地区 (Other) 11 - li007",
-        "🌐 其他地区 (Other) 12 - li007",
-        "🌐 其他地区 (Other) 13 - li007"
+        "🌐 其他地区 (Other) 03 - li007"
       ]
     },
     {
@@ -262,17 +67,7 @@
       "outbounds": [
         "🌐 其他地区 (Other) 01 - li007",
         "🌐 其他地区 (Other) 02 - li007",
-        "🌐 其他地区 (Other) 03 - li007",
-        "🌐 其他地区 (Other) 04 - li007",
-        "🌐 其他地区 (Other) 05 - li007",
-        "🌐 其他地区 (Other) 06 - li007",
-        "🌐 其他地区 (Other) 07 - li007",
-        "🌐 其他地区 (Other) 08 - li007",
-        "🌐 其他地区 (Other) 09 - li007",
-        "🌐 其他地区 (Other) 10 - li007",
-        "🌐 其他地区 (Other) 11 - li007",
-        "🌐 其他地区 (Other) 12 - li007",
-        "🌐 其他地区 (Other) 13 - li007"
+        "🌐 其他地区 (Other) 03 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
