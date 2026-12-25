@@ -16,7 +16,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇻🇳 越南 (Vietnam) 02 (家宽) - li007
   server: 123.31.38.177
   port: 19999
@@ -24,20 +24,7 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 (Japan) 03 (家宽) - li007
-  server: 216.144.233.50
-  port: 23103
-  udp: true
-  type: vless
-  uuid: 1b777abb-e104-408e-b2a0-db3a38f433e4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 8DXCULqdASe-VnpQUvrlqiHUg6O272H0Xj3NUxmk1Qw
-    short-id: 68fe8b46be07cec2
-  servername: www.bing.com
-  client-fingerprint: chrome
-- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - li007
+- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - li007
   server: iikk.j7qe.47mb.a.rros.cc
   port: 9444
   udp: true
@@ -52,8 +39,7 @@ proxy-groups:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - li007
   - 🇻🇳 越南 (Vietnam) 02 (家宽) - li007
-  - 🇯🇵 日本 (Japan) 03 (家宽) - li007
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - li007
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -61,7 +47,6 @@ proxy-groups:
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - li007
   - 🇻🇳 越南 (Vietnam) 02 (家宽) - li007
-  - 🇯🇵 日本 (Japan) 03 (家宽) - li007
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - li007
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - li007
 rules:
 - MATCH,PROXIES
