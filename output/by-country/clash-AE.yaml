@@ -18,31 +18,6 @@ proxies:
   servername: de1.seliora.ru
   client-fingerprint: chrome
 - name: 🇦🇪 阿联酋 (UAE) 02 - li007
-  server: 178.20.46.61
-  port: 2053
-  udp: true
-  type: vless
-  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ
-    short-id: be6f7f3b9e3a816c
-  servername: spbu.ru
-  client-fingerprint: qq
-- name: 🇦🇪 阿联酋 (UAE) 03 - li007
-  server: 31.58.191.140
-  port: 8443
-  udp: true
-  type: vless
-  uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
-  tls: true
-  reality-opts:
-    public-key: X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc
-    short-id: 75add29ad308a69f
-  servername: aws.amazon.com
-  client-fingerprint: firefox
-- name: 🇦🇪 阿联酋 (UAE) 04 - li007
   server: uae.unixzone.us
   port: 22573
   udp: true
@@ -58,8 +33,6 @@ proxy-groups:
   - AUTO
   - 🇦🇪 阿联酋 (UAE) 01 - li007
   - 🇦🇪 阿联酋 (UAE) 02 - li007
-  - 🇦🇪 阿联酋 (UAE) 03 - li007
-  - 🇦🇪 阿联酋 (UAE) 04 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -67,7 +40,5 @@ proxy-groups:
   proxies:
   - 🇦🇪 阿联酋 (UAE) 01 - li007
   - 🇦🇪 阿联酋 (UAE) 02 - li007
-  - 🇦🇪 阿联酋 (UAE) 03 - li007
-  - 🇦🇪 阿联酋 (UAE) 04 - li007
 rules:
 - MATCH,PROXIES

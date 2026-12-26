@@ -23,7 +23,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: ''
 - name: 🇱🇻 拉脱维亚 (Latvia) 03 - li007
   server: 87.82.206.8
   port: 1270
@@ -36,8 +36,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 04 - li007
-  server: 87.82.206.17
-  port: 1270
+  server: 87.82.206.15
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -47,7 +47,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 05 - li007
-  server: 87.82.206.15
+  server: 87.82.206.6
   port: 11371
   udp: true
   type: vmess
@@ -69,15 +69,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: random
 - name: 🇱🇻 拉脱维亚 (Latvia) 07 - li007
-  server: 185.135.86.175
-  port: 9068
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
-- name: 🇱🇻 拉脱维亚 (Latvia) 08 - li007
   server: 195.123.213.218
   port: 443
   udp: true
@@ -102,7 +95,6 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 05 - li007
   - 🇱🇻 拉脱维亚 (Latvia) 06 - li007
   - 🇱🇻 拉脱维亚 (Latvia) 07 - li007
-  - 🇱🇻 拉脱维亚 (Latvia) 08 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -115,6 +107,5 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 05 - li007
   - 🇱🇻 拉脱维亚 (Latvia) 06 - li007
   - 🇱🇻 拉脱维亚 (Latvia) 07 - li007
-  - 🇱🇻 拉脱维亚 (Latvia) 08 - li007
 rules:
 - MATCH,PROXIES

@@ -12,33 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇮 芬兰 (Finland) 02 - li007
-  server: 213.176.92.148
-  port: 40647
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-- name: 🇫🇮 芬兰 (Finland) 03 - li007
-  server: 107.149.35.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇮 芬兰 (Finland) 04 - li007
-  server: 107.149.35.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇫🇮 芬兰 (Finland) 05 - li007
   server: 107.149.35.7
   port: 52014
   udp: true
@@ -51,7 +24,20 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 06 - li007
+- name: 🇫🇮 芬兰 (Finland) 03 - li007
+  server: 107.149.35.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇫🇮 芬兰 (Finland) 04 - li007
   server: 107.149.35.15
   port: 11371
   udp: true
@@ -62,7 +48,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 07 - li007
+- name: 🇫🇮 芬兰 (Finland) 05 - li007
   server: 107.149.35.6
   port: 11371
   udp: true
@@ -73,18 +59,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 08 - li007
-  server: 107.149.35.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 09 - li007
+- name: 🇫🇮 芬兰 (Finland) 06 - li007
   server: 77.83.247.149
   port: 443
   udp: true
@@ -97,63 +72,18 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 10 - li007
-  server: 84.22.150.39
-  port: 7443
-  udp: true
-  type: vless
-  uuid: 9d5cbb90-876b-448d-9874-27ab35bae6e7
-  tls: true
-  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
-- name: 🇫🇮 芬兰 (Finland) 11 - li007
-  server: 82.41.162.246
+- name: 🇫🇮 芬兰 (Finland) 07 - li007
+  server: 65.109.185.243
   port: 443
   udp: true
   type: vless
-  uuid: 6ef0be70-f97a-449e-8172-3e7b81b65747
+  uuid: 27fb8d25-a21d-4e15-98b9-63d2ca718255
   tls: true
   reality-opts:
-    public-key: McJlRg7CqztfclP5SO-VabRSImxBhLl7SqY6IBmlIHk
-    short-id: 0962c67e1369530c
-  servername: de09b2g.fi-p2.safetunn.shop
-  client-fingerprint: ''
-  network: grpc
-  grpc-opts:
-    grpc-service-name: f2f5fad2c5c2
-- name: 🇫🇮 芬兰 (Finland) 12 - li007
-  server: 89.22.224.146
-  port: 43788
-  udp: true
-  type: vless
-  uuid: 49a6eeaf-7dbf-4aa5-ba21-b36cd47e724e
-  tls: true
-  servername: kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev
-- name: 🇫🇮 芬兰 (Finland) 13 - li007
-  server: 66.151.34.234
-  port: 443
-  udp: true
-  type: vless
-  uuid: c5499b59-f1f5-4245-83b7-dcc057ca4971
-  tls: true
-  reality-opts:
-    public-key: 4eQItUpygXb5-K6w56pQXpYshFZs8TPSsSZhT_AA3VY
-    short-id: '92'
-  servername: 5post-gate.x5.ru
-  client-fingerprint: chrome
+    public-key: s_L52Wkdpv-5Tig23qCF0_BMrpE5BGUA2k4MKljfBg8
+    short-id: fba8
+  servername: yahoo.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -166,12 +96,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 05 - li007
   - 🇫🇮 芬兰 (Finland) 06 - li007
   - 🇫🇮 芬兰 (Finland) 07 - li007
-  - 🇫🇮 芬兰 (Finland) 08 - li007
-  - 🇫🇮 芬兰 (Finland) 09 - li007
-  - 🇫🇮 芬兰 (Finland) 10 - li007
-  - 🇫🇮 芬兰 (Finland) 11 - li007
-  - 🇫🇮 芬兰 (Finland) 12 - li007
-  - 🇫🇮 芬兰 (Finland) 13 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -184,11 +108,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 05 - li007
   - 🇫🇮 芬兰 (Finland) 06 - li007
   - 🇫🇮 芬兰 (Finland) 07 - li007
-  - 🇫🇮 芬兰 (Finland) 08 - li007
-  - 🇫🇮 芬兰 (Finland) 09 - li007
-  - 🇫🇮 芬兰 (Finland) 10 - li007
-  - 🇫🇮 芬兰 (Finland) 11 - li007
-  - 🇫🇮 芬兰 (Finland) 12 - li007
-  - 🇫🇮 芬兰 (Finland) 13 - li007
 rules:
 - MATCH,PROXIES
