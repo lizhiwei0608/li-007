@@ -33,37 +33,16 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - li007",
-      "server": "92.246.136.77",
-      "server_port": 8449,
-      "uuid": "c3b671ab-3673-4ec9-9a98-e027401c8e08",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ger.crovani.com",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - li007",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - li007",
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk="
+      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - li007",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - li007",
       "server": "84.75.64.108",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -73,12 +52,28 @@
         "server_name": "bcd707t.es21.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
           "public_key": "WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY",
           "short_id": "44c5c40fa91e2b97"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - li007",
+      "server": "81.163.22.114",
+      "server_port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "tls": {
+        "enabled": true,
+        "server_name": "oecxdhvdfbmwptoldi.fcloudservices.lat",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
         }
       }
     },
@@ -99,26 +94,6 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 07 - li007",
-      "server": "168.113.187.116",
-      "server_port": 443,
-      "uuid": "ecf65acd-ea72-0002-be5f-cd23afb2722f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "files.vpvi.store",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 08 - li007",
       "server": "xinnusvpn.duckdns.org",
       "server_port": 8443,
       "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
@@ -141,7 +116,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 09 - li007",
+      "tag": "🇷🇺 俄罗斯 (Russia) 08 - li007",
       "server": "91.215.42.128",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -166,66 +141,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 10 - li007",
-      "server": "5.181.20.187",
-      "server_port": 433,
-      "uuid": "1c773bde-727d-4ee5-92ce-5b9928748ac9",
-      "tls": {
-        "enabled": true,
-        "server_name": "aws.amazon.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "hAo3I3cSI8xA1bmufirLBjOxLyST_lpMlELBFxy5bkI",
-          "short_id": "3e1644160a0affa5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 11 - li007",
-      "server": "89.169.52.15",
-      "server_port": 8444,
-      "uuid": "c3b671ab-3673-4ec9-9a98-e027401c8e08",
-      "tls": {
-        "enabled": true,
-        "server_name": "ger.crovani.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "00OTJZ6FoqHVoluWjZHLDrD_BOcV-RVJd_KWfW98lmo",
-          "short_id": "d49c146bda2b5eb1"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpcsvc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 12 - li007",
-      "server": "81.163.22.114",
-      "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "tls": {
-        "enabled": true,
-        "server_name": "oecxdhvdfbmwptoldi.fcloudservices.lat",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -237,11 +152,7 @@
         "🇷🇺 俄罗斯 (Russia) 05 - li007",
         "🇷🇺 俄罗斯 (Russia) 06 - li007",
         "🇷🇺 俄罗斯 (Russia) 07 - li007",
-        "🇷🇺 俄罗斯 (Russia) 08 - li007",
-        "🇷🇺 俄罗斯 (Russia) 09 - li007",
-        "🇷🇺 俄罗斯 (Russia) 10 - li007",
-        "🇷🇺 俄罗斯 (Russia) 11 - li007",
-        "🇷🇺 俄罗斯 (Russia) 12 - li007"
+        "🇷🇺 俄罗斯 (Russia) 08 - li007"
       ]
     },
     {
@@ -255,11 +166,7 @@
         "🇷🇺 俄罗斯 (Russia) 05 - li007",
         "🇷🇺 俄罗斯 (Russia) 06 - li007",
         "🇷🇺 俄罗斯 (Russia) 07 - li007",
-        "🇷🇺 俄罗斯 (Russia) 08 - li007",
-        "🇷🇺 俄罗斯 (Russia) 09 - li007",
-        "🇷🇺 俄罗斯 (Russia) 10 - li007",
-        "🇷🇺 俄罗斯 (Russia) 11 - li007",
-        "🇷🇺 俄罗斯 (Russia) 12 - li007"
+        "🇷🇺 俄罗斯 (Russia) 08 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

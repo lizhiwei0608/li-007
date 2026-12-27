@@ -5,55 +5,51 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - li007
-  server: 104.16.230.132
+  server: 104.18.94.107
   port: 443
   udp: true
   type: vless
-  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   tls: true
-  servername: lay-prairie-corporation-lines.trycloudflare.com
+  servername: xx.jimobenpao.com
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /AXiiovrXQp
+    path: /
     headers:
-      Host: lay-prairie-corporation-lines.trycloudflare.com
+      Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 02 - li007
-  server: 104.18.0.181
-  port: 2052
+  server: 104.17.136.198
+  port: 443
   udp: true
-  type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /ws
     headers:
-      Host: eu02.123450908.xyz
+      Host: vmess.lbw666.dpdns.org
 - name: 🌐 其他地区 (Other) 03 - li007
-  server: 104.18.0.181
-  port: 2052
+  server: 172.67.187.145
+  port: 80
   udp: true
-  type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /ws
     headers:
-      Host: eu02.123450908.xyz
+      Host: vmess.lbw666.dpdns.org
 - name: 🌐 其他地区 (Other) 04 - li007
-  server: 104.18.0.181
-  port: 2052
-  udp: true
-  type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  network: ws
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: 🌐 其他地区 (Other) 05 - li007
-  server: 172.66.203.67
+  server: cf.877771.xyz
   port: 443
   udp: true
   type: vmess
@@ -77,7 +73,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - li007
   - 🌐 其他地区 (Other) 03 - li007
   - 🌐 其他地区 (Other) 04 - li007
-  - 🌐 其他地区 (Other) 05 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -87,6 +82,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - li007
   - 🌐 其他地区 (Other) 03 - li007
   - 🌐 其他地区 (Other) 04 - li007
-  - 🌐 其他地区 (Other) 05 - li007
 rules:
 - MATCH,PROXIES
