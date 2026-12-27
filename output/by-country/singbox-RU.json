@@ -12,8 +12,16 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - li007",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs="
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - li007",
       "server": "136.176.124.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -23,7 +31,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -31,14 +39,6 @@
           "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - li007",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
     },
     {
       "type": "vless",
@@ -52,7 +52,7 @@
         "server_name": "bcd707t.es21.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": ""
         },
         "reality": {
           "enabled": true,
@@ -64,36 +64,17 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 05 - li007",
-      "server": "81.163.22.114",
-      "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "tls": {
-        "enabled": true,
-        "server_name": "oecxdhvdfbmwptoldi.fcloudservices.lat",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - li007",
       "server": "194.26.229.207",
       "server_port": 2200,
       "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
       "transport": {
         "type": "ws",
-        "path": "/v1",
-        "headers": {
-          "Host": "rzd.ru"
-        }
+        "path": "/v1"
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 07 - li007",
+      "tag": "🇷🇺 俄罗斯 (Russia) 06 - li007",
       "server": "xinnusvpn.duckdns.org",
       "server_port": 8443,
       "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
@@ -103,7 +84,7 @@
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "ios"
         }
       },
       "transport": {
@@ -116,7 +97,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 08 - li007",
+      "tag": "🇷🇺 俄罗斯 (Russia) 07 - li007",
       "server": "91.215.42.128",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -151,8 +132,7 @@
         "🇷🇺 俄罗斯 (Russia) 04 - li007",
         "🇷🇺 俄罗斯 (Russia) 05 - li007",
         "🇷🇺 俄罗斯 (Russia) 06 - li007",
-        "🇷🇺 俄罗斯 (Russia) 07 - li007",
-        "🇷🇺 俄罗斯 (Russia) 08 - li007"
+        "🇷🇺 俄罗斯 (Russia) 07 - li007"
       ]
     },
     {
@@ -165,8 +145,7 @@
         "🇷🇺 俄罗斯 (Russia) 04 - li007",
         "🇷🇺 俄罗斯 (Russia) 05 - li007",
         "🇷🇺 俄罗斯 (Russia) 06 - li007",
-        "🇷🇺 俄罗斯 (Russia) 07 - li007",
-        "🇷🇺 俄罗斯 (Russia) 08 - li007"
+        "🇷🇺 俄罗斯 (Russia) 07 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

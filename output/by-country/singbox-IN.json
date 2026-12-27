@@ -23,7 +23,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -59,21 +59,30 @@
       }
     },
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇮🇳 印度 (India) 05 - li007",
-      "server": "bgp2.abyssvpn.com",
-      "server_port": 31159,
-      "password": "0768f4c8-8aaa-4f69-aff7-dcc462b93320",
+      "server": "217.217.250.170",
+      "server_port": 443,
+      "uuid": "0fcaa241-ef61-41a2-89b8-55e8e668ead8",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "bgp2.abyssvpn.com",
-        "insecure": true
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro",
+          "short_id": "79ce32eef8138ae8"
+        }
       }
     },
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 06 - li007",
-      "server": "178.212.35.198",
+      "server": "in.smrtai.top",
       "server_port": 443,
       "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
       "tls": {

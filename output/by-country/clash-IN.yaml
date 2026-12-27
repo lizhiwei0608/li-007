@@ -23,7 +23,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇮🇳 印度 (India) 03 - li007
   server: 155.117.141.6
   port: 11371
@@ -47,15 +47,20 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇳 印度 (India) 05 - li007
-  server: bgp2.abyssvpn.com
-  port: 31159
+  server: 217.217.250.170
+  port: 443
   udp: true
-  type: hysteria2
-  password: 0768f4c8-8aaa-4f69-aff7-dcc462b93320
-  sni: bgp2.abyssvpn.com
-  skip-cert-verify: true
+  type: vless
+  uuid: 0fcaa241-ef61-41a2-89b8-55e8e668ead8
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro
+    short-id: 79ce32eef8138ae8
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 06 - li007
-  server: 178.212.35.198
+  server: in.smrtai.top
   port: 443
   udp: true
   type: vless

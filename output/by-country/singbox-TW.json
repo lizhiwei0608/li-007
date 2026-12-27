@@ -14,8 +14,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 02 - li007",
-      "server": "136.176.200.17",
-      "server_port": 1270,
+      "server": "136.176.200.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -25,14 +25,16 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 03 - li007",
-      "server": "156.245.236.104",
-      "server_port": 59317,
-      "uuid": "adac6223-170c-4f1c-8f52-88e5b4020673",
-      "transport": {
-        "type": "ws",
-        "path": "/adac6223"
+      "server": "136.176.200.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -48,6 +50,17 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 05 - li007",
+      "server": "156.245.236.104",
+      "server_port": 59317,
+      "uuid": "adac6223-170c-4f1c-8f52-88e5b4020673",
+      "transport": {
+        "type": "ws",
+        "path": "/adac6223"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -55,7 +68,8 @@
         "🇹🇼 中国台湾 (Taiwan) 01 - li007",
         "🇹🇼 中国台湾 (Taiwan) 02 - li007",
         "🇹🇼 中国台湾 (Taiwan) 03 - li007",
-        "🇹🇼 中国台湾 (Taiwan) 04 - li007"
+        "🇹🇼 中国台湾 (Taiwan) 04 - li007",
+        "🇹🇼 中国台湾 (Taiwan) 05 - li007"
       ]
     },
     {
@@ -65,7 +79,8 @@
         "🇹🇼 中国台湾 (Taiwan) 01 - li007",
         "🇹🇼 中国台湾 (Taiwan) 02 - li007",
         "🇹🇼 中国台湾 (Taiwan) 03 - li007",
-        "🇹🇼 中国台湾 (Taiwan) 04 - li007"
+        "🇹🇼 中国台湾 (Taiwan) 04 - li007",
+        "🇹🇼 中国台湾 (Taiwan) 05 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

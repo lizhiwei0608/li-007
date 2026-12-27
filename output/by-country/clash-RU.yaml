@@ -12,6 +12,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - li007
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=
+- name: 🇷🇺 俄罗斯 (Russia) 03 - li007
   server: 136.176.124.7
   port: 52014
   udp: true
@@ -23,14 +30,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: ''
-- name: 🇷🇺 俄罗斯 (Russia) 03 - li007
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+  client-fingerprint: chrome
 - name: 🇷🇺 俄罗斯 (Russia) 04 - li007
   server: 84.75.64.108
   port: 443
@@ -43,18 +43,8 @@ proxies:
     public-key: WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY
     short-id: 44c5c40fa91e2b97
   servername: bcd707t.es21.hopnode.icu
-  client-fingerprint: chrome
+  client-fingerprint: ''
 - name: 🇷🇺 俄罗斯 (Russia) 05 - li007
-  server: 81.163.22.114
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
-  skip-cert-verify: false
-  client-fingerprint: ios
-- name: 🇷🇺 俄罗斯 (Russia) 06 - li007
   server: 194.26.229.207
   port: 2200
   udp: true
@@ -63,9 +53,7 @@ proxies:
   network: ws
   ws-opts:
     path: /v1
-    headers:
-      Host: rzd.ru
-- name: 🇷🇺 俄罗斯 (Russia) 07 - li007
+- name: 🇷🇺 俄罗斯 (Russia) 06 - li007
   server: xinnusvpn.duckdns.org
   port: 8443
   udp: true
@@ -74,13 +62,13 @@ proxies:
   tls: true
   servername: xinnusvpn.duckdns.org
   skip-cert-verify: false
-  client-fingerprint: edge
+  client-fingerprint: ios
   network: ws
   ws-opts:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
-- name: 🇷🇺 俄罗斯 (Russia) 08 - li007
+- name: 🇷🇺 俄罗斯 (Russia) 07 - li007
   server: 91.215.42.128
   port: 443
   udp: true
@@ -107,7 +95,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 05 - li007
   - 🇷🇺 俄罗斯 (Russia) 06 - li007
   - 🇷🇺 俄罗斯 (Russia) 07 - li007
-  - 🇷🇺 俄罗斯 (Russia) 08 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -120,6 +107,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 05 - li007
   - 🇷🇺 俄罗斯 (Russia) 06 - li007
   - 🇷🇺 俄罗斯 (Russia) 07 - li007
-  - 🇷🇺 俄罗斯 (Russia) 08 - li007
 rules:
 - MATCH,PROXIES
