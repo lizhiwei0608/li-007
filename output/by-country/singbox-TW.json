@@ -38,38 +38,13 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 04 - li007",
-      "server": "151.242.189.247",
-      "server_port": 2443,
-      "password": "b652305a-0c63-4527-8cb3-0ea582076124",
-      "tls": {
-        "enabled": true,
-        "server_name": "tw2.freeguard.org",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 05 - li007",
-      "server": "156.245.236.104",
-      "server_port": 59317,
-      "uuid": "adac6223-170c-4f1c-8f52-88e5b4020673",
-      "transport": {
-        "type": "ws",
-        "path": "/adac6223"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇹🇼 中国台湾 (Taiwan) 01 - li007",
         "🇹🇼 中国台湾 (Taiwan) 02 - li007",
-        "🇹🇼 中国台湾 (Taiwan) 03 - li007",
-        "🇹🇼 中国台湾 (Taiwan) 04 - li007",
-        "🇹🇼 中国台湾 (Taiwan) 05 - li007"
+        "🇹🇼 中国台湾 (Taiwan) 03 - li007"
       ]
     },
     {
@@ -78,9 +53,7 @@
       "outbounds": [
         "🇹🇼 中国台湾 (Taiwan) 01 - li007",
         "🇹🇼 中国台湾 (Taiwan) 02 - li007",
-        "🇹🇼 中国台湾 (Taiwan) 03 - li007",
-        "🇹🇼 中国台湾 (Taiwan) 04 - li007",
-        "🇹🇼 中国台湾 (Taiwan) 05 - li007"
+        "🇹🇼 中国台湾 (Taiwan) 03 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

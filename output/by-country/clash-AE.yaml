@@ -16,7 +16,7 @@ proxies:
     public-key: 5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8
     short-id: 7f3a9c1e5b8d2460
   servername: de1.seliora.ru
-  client-fingerprint: chrome
+  client-fingerprint: ''
 - name: 🇦🇪 阿联酋 (UAE) 02 - li007
   server: 31.58.191.140
   port: 8443
@@ -39,13 +39,40 @@ proxies:
   ws-opts:
     path: /
 - name: 🇦🇪 阿联酋 (UAE) 04 - li007
+  server: 95.174.68.18
+  port: 443
+  udp: true
+  type: vless
+  uuid: 495b36e0-5743-4223-bf64-c910c5d41a45
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: xTLGeZ8bGEyKrtZayhufEZL3jnmmD6XQTkjL7A3TiGs
+    short-id: c074ddac9d44e25d
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇦🇪 阿联酋 (UAE) 05 - li007
+  server: 157.22.19.8
+  port: 8443
+  udp: true
+  type: vless
+  uuid: b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c
+  tls: true
+  reality-opts:
+    public-key: WtLZK1KyhSpI3K-R4M3sLAHWPOgGPMgkL6RneL0OfCY
+  servername: res.cdn.office.net
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: TunService
+- name: 🇦🇪 阿联酋 (UAE) 06 - li007
   server: sclass-01.catcat321.com
   port: 20123
   udp: true
   type: trojan
   password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957
-  sni: hk.catxstar.com
-  skip-cert-verify: false
+  sni: sclass-01.catcat321.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -55,6 +82,8 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 02 - li007
   - 🇦🇪 阿联酋 (UAE) 03 - li007
   - 🇦🇪 阿联酋 (UAE) 04 - li007
+  - 🇦🇪 阿联酋 (UAE) 05 - li007
+  - 🇦🇪 阿联酋 (UAE) 06 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -64,5 +93,7 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 02 - li007
   - 🇦🇪 阿联酋 (UAE) 03 - li007
   - 🇦🇪 阿联酋 (UAE) 04 - li007
+  - 🇦🇪 阿联酋 (UAE) 05 - li007
+  - 🇦🇪 阿联酋 (UAE) 06 - li007
 rules:
 - MATCH,PROXIES
