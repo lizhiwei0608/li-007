@@ -5,28 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇩 印尼 (Indonesia) 01 - li007
-  server: 104.21.9.150
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
-  tls: true
-  servername: kozel.cc.cd
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /118.151.222.66=17317fp=chrome
-    headers:
-      Host: kozel.cc.cd
-- name: 🇮🇩 印尼 (Indonesia) 02 - li007
   server: 87.229.48.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇩 印尼 (Indonesia) 03 - li007
+- name: 🇮🇩 印尼 (Indonesia) 02 - li007
   server: 87.229.48.7
   port: 52014
   udp: true
@@ -39,7 +24,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇮🇩 印尼 (Indonesia) 04 - li007
+- name: 🇮🇩 印尼 (Indonesia) 03 - li007
   server: 87.229.48.16
   port: 52014
   udp: true
@@ -51,7 +36,18 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: firefox
+- name: 🇮🇩 印尼 (Indonesia) 04 - li007
+  server: 87.229.48.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇮🇩 印尼 (Indonesia) 05 - li007
   server: 87.229.48.15
   port: 11371
@@ -64,39 +60,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇩 印尼 (Indonesia) 06 - li007
-  server: 87.229.48.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 07 - li007
-  server: 87.229.48.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 08 - li007
-  server: 168.110.215.172
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 168.110.215.172
-- name: 🇮🇩 印尼 (Indonesia) 09 - li007
   server: 87.229.48.8
   port: 1270
   udp: true
@@ -107,6 +70,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇮🇩 印尼 (Indonesia) 07 - li007
+  server: 168.110.215.172
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 168.110.215.172
 proxy-groups:
 - name: PROXIES
   type: select
@@ -119,8 +93,6 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 05 - li007
   - 🇮🇩 印尼 (Indonesia) 06 - li007
   - 🇮🇩 印尼 (Indonesia) 07 - li007
-  - 🇮🇩 印尼 (Indonesia) 08 - li007
-  - 🇮🇩 印尼 (Indonesia) 09 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -133,7 +105,5 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 05 - li007
   - 🇮🇩 印尼 (Indonesia) 06 - li007
   - 🇮🇩 印尼 (Indonesia) 07 - li007
-  - 🇮🇩 印尼 (Indonesia) 08 - li007
-  - 🇮🇩 印尼 (Indonesia) 09 - li007
 rules:
 - MATCH,PROXIES
