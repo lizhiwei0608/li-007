@@ -5,27 +5,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 01 (家宽) - li007",
-      "server": "ld.235231.xyz",
-      "server_port": 443,
-      "uuid": "65d3f9b3-d289-4a8e-9c87-90bba156de30",
-      "tls": {
-        "enabled": true,
-        "server_name": "ld.235231.xyz",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/fp=chrome"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 02 (家宽) - li007",
+      "tag": "🇬🇧 英国 (United Kingdom) 01 (家宽) - li007",
       "server": "87.82.61.106",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -45,29 +25,8 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 03 (家宽) - li007",
-      "server": "de2.lalibobi.online",
-      "server_port": 443,
-      "uuid": "7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "rheinmode.rtxownerez.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE",
-          "short_id": "569eb4ca6edbd45f"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 04 (家宽) - li007",
+      "tag": "🇯🇵 日本 (Japan) 02 (家宽) - li007",
       "server": "126.25.69.241",
       "server_port": 2082,
       "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
@@ -75,6 +34,33 @@
       "transport": {
         "type": "ws",
         "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - li007",
+      "server": "103.225.22.54",
+      "server_port": 56780,
+      "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
+        "headers": {
+          "Host": "www.bing.com"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - li007",
+      "server": "iikk.j7qe.47mb.a.rros.cc",
+      "server_port": 9444,
+      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+      "tls": {
+        "enabled": true,
+        "server_name": "iikk.j7qe.47mb.a.rros.cc",
+        "insecure": true
       }
     },
     {
@@ -99,67 +85,26 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 06 (家宽) - li007",
-      "server": "123.31.38.177",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 07 (家宽) - li007",
-      "server": "103.225.22.54",
-      "server_port": 56780,
-      "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
-        "headers": {
-          "Host": "www.bing.com"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 08 (家宽) - li007",
-      "server": "iikk.j7qe.47mb.a.rros.cc",
-      "server_port": 9444,
-      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
-      "tls": {
-        "enabled": true,
-        "server_name": "iikk.j7qe.47mb.a.rros.cc",
-        "insecure": true
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽) - li007",
-        "🇬🇧 英国 (United Kingdom) 02 (家宽) - li007",
-        "🇩🇪 德国 (Germany) 03 (家宽) - li007",
-        "🇯🇵 日本 (Japan) 04 (家宽) - li007",
-        "🇵🇱 波兰 (Poland) 05 (移动家宽) - li007",
-        "🇻🇳 越南 (Vietnam) 06 (家宽) - li007",
-        "🇭🇰 中国香港 (Hong Kong) 07 (家宽) - li007",
-        "🇹🇼 中国台湾 (Taiwan) 08 (家宽) - li007"
+        "🇬🇧 英国 (United Kingdom) 01 (家宽) - li007",
+        "🇯🇵 日本 (Japan) 02 (家宽) - li007",
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - li007",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - li007",
+        "🇵🇱 波兰 (Poland) 05 (移动家宽) - li007"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - li007",
-        "🇬🇧 英国 (United Kingdom) 02 (家宽) - li007",
-        "🇩🇪 德国 (Germany) 03 (家宽) - li007",
-        "🇯🇵 日本 (Japan) 04 (家宽) - li007",
-        "🇵🇱 波兰 (Poland) 05 (移动家宽) - li007",
-        "🇻🇳 越南 (Vietnam) 06 (家宽) - li007",
-        "🇭🇰 中国香港 (Hong Kong) 07 (家宽) - li007",
-        "🇹🇼 中国台湾 (Taiwan) 08 (家宽) - li007"
+        "🇬🇧 英国 (United Kingdom) 01 (家宽) - li007",
+        "🇯🇵 日本 (Japan) 02 (家宽) - li007",
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - li007",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - li007",
+        "🇵🇱 波兰 (Poland) 05 (移动家宽) - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

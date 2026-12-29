@@ -13,20 +13,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇰 斯洛伐克 (Slovakia) 02 - li007
   server: 217.79.119.67
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇰 斯洛伐克 (Slovakia) 03 - li007
-  server: 178.83.150.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇰 斯洛伐克 (Slovakia) 04 - li007
-  server: 178.83.150.8
   port: 1270
   udp: true
   type: vmess
@@ -36,7 +22,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇰 斯洛伐克 (Slovakia) 05 - li007
+- name: 🇸🇰 斯洛伐克 (Slovakia) 03 - li007
+  server: 217.79.119.67
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇰 斯洛伐克 (Slovakia) 04 - li007
   server: 178.83.150.6
   port: 11371
   udp: true
@@ -47,8 +40,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇰 斯洛伐克 (Slovakia) 06 - li007
-  server: 178.83.150.7
+- name: 🇸🇰 斯洛伐克 (Slovakia) 05 - li007
+  server: 178.83.150.16
   port: 52014
   udp: true
   type: vless
@@ -59,9 +52,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇰 斯洛伐克 (Slovakia) 07 - li007
-  server: 217.79.119.67
+  client-fingerprint: chrome
+- name: 🇸🇰 斯洛伐克 (Slovakia) 06 - li007
+  server: 178.83.150.8
   port: 1270
   udp: true
   type: vmess
@@ -71,8 +64,15 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇸🇰 斯洛伐克 (Slovakia) 07 - li007
+  server: 178.83.150.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇰 斯洛伐克 (Slovakia) 08 - li007
-  server: 178.83.150.16
+  server: 178.83.150.7
   port: 52014
   udp: true
   type: vless
