@@ -51,43 +51,27 @@
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
+      "password": "Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk="
     },
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 05 - li007",
-      "server": "84.75.64.108",
+      "server": "81.163.22.114",
       "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "flow": "xtls-rprx-vision",
+      "uuid": "00000000-0000-0001-0000-000000000000",
       "tls": {
         "enabled": true,
-        "server_name": "bcd707t.es21.hopnode.icu",
+        "server_name": "oecxdhvdfbmwptoldi.fcloudservices.lat",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": ""
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY",
-          "short_id": "44c5c40fa91e2b97"
+          "fingerprint": "ios"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 06 - li007",
-      "server": "194.26.229.207",
-      "server_port": 2200,
-      "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
-      "transport": {
-        "type": "ws",
-        "path": "/v1"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 07 - li007",
       "server": "xinnusvpn.duckdns.org",
       "server_port": 8443,
       "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
@@ -97,7 +81,7 @@
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "edge"
         }
       },
       "transport": {
@@ -110,13 +94,77 @@
     },
     {
       "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 07 - li007",
+      "server": "84.75.64.108",
+      "server_port": 443,
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "bcd707t.es21.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY",
+          "short_id": "44c5c40fa91e2b97"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 08 - li007",
-      "server": "95.129.236.176",
+      "server": "168.113.187.116",
+      "server_port": 443,
+      "uuid": "ecf65acd-ea72-0002-be5f-cd23afb2722f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "files.vpvi.store",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 09 - li007",
+      "server": "91.199.147.41",
+      "server_port": 443,
+      "uuid": "4d945644-69ab-47e0-98b3-d43a6313135d",
+      "tls": {
+        "enabled": true,
+        "server_name": "mhox6xz96zge3qv5hisufj9b.pages.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chrome",
+        "headers": {
+          "Host": "mhox6xz96zge3qv5hisufj9b.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 10 - li007",
+      "server": "cdn.dobrotogether.fun",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
       "tls": {
         "enabled": true,
-        "server_name": "cdn.playremote.stream",
+        "server_name": "cdn.dobrotogether.fun",
         "insecure": false,
         "alpn": [
           "http/1.1"
@@ -130,7 +178,7 @@
         "type": "ws",
         "path": "/session-ws",
         "headers": {
-          "Host": "cdn.playremote.stream"
+          "Host": "cdn.dobrotogether.fun"
         }
       }
     },
@@ -146,7 +194,9 @@
         "🇷🇺 俄罗斯 (Russia) 05 - li007",
         "🇷🇺 俄罗斯 (Russia) 06 - li007",
         "🇷🇺 俄罗斯 (Russia) 07 - li007",
-        "🇷🇺 俄罗斯 (Russia) 08 - li007"
+        "🇷🇺 俄罗斯 (Russia) 08 - li007",
+        "🇷🇺 俄罗斯 (Russia) 09 - li007",
+        "🇷🇺 俄罗斯 (Russia) 10 - li007"
       ]
     },
     {
@@ -160,7 +210,9 @@
         "🇷🇺 俄罗斯 (Russia) 05 - li007",
         "🇷🇺 俄罗斯 (Russia) 06 - li007",
         "🇷🇺 俄罗斯 (Russia) 07 - li007",
-        "🇷🇺 俄罗斯 (Russia) 08 - li007"
+        "🇷🇺 俄罗斯 (Russia) 08 - li007",
+        "🇷🇺 俄罗斯 (Russia) 09 - li007",
+        "🇷🇺 俄罗斯 (Russia) 10 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
