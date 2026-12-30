@@ -25,20 +25,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 02 (家宽) - li007",
-      "server": "126.25.69.241",
-      "server_port": 2082,
-      "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm"
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - li007",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - li007",
       "server": "42.200.230.114",
       "server_port": 443,
       "uuid": "6fd67056-b936-4e7c-bf43-fc4b69c965d8",
@@ -58,60 +46,12 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - li007",
-      "server": "103.225.22.54",
-      "server_port": 56780,
-      "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
-        "headers": {
-          "Host": "www.bing.com"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 05 (家宽) - li007",
-      "server": "123.31.38.177",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 06 (移动家宽) - li007",
-      "server": "trtn.fusetea.ir",
-      "server_port": 4050,
-      "method": "chacha20-ietf-poly1305",
-      "password": "0tOUnml_H3lHtCC4DUt6FQIt4V3aU452"
-    },
-    {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - li007",
-      "server": "iikk.j7qe.47mb.a.rros.cc",
-      "server_port": 9444,
-      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
-      "tls": {
-        "enabled": true,
-        "server_name": "iikk.j7qe.47mb.a.rros.cc",
-        "insecure": true
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇬🇧 英国 (United Kingdom) 01 (家宽) - li007",
-        "🇯🇵 日本 (Japan) 02 (家宽) - li007",
-        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - li007",
-        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - li007",
-        "🇻🇳 越南 (Vietnam) 05 (家宽) - li007",
-        "🇹🇷 土耳其 (Turkey) 06 (移动家宽) - li007",
-        "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - li007"
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - li007"
       ]
     },
     {
@@ -119,12 +59,7 @@
       "tag": "auto",
       "outbounds": [
         "🇬🇧 英国 (United Kingdom) 01 (家宽) - li007",
-        "🇯🇵 日本 (Japan) 02 (家宽) - li007",
-        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - li007",
-        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - li007",
-        "🇻🇳 越南 (Vietnam) 05 (家宽) - li007",
-        "🇹🇷 土耳其 (Turkey) 06 (移动家宽) - li007",
-        "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - li007"
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
