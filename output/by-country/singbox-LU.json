@@ -14,14 +14,48 @@
     {
       "type": "shadowsocks",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 02 - li007",
-      "server": "158.173.198.18",
+      "server": "92.223.88.176",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 03 - li007",
+      "server": "158.173.198.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 04 - li007",
+      "server": "158.173.198.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 05 - li007",
       "server": "158.173.198.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -42,8 +76,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 04 - li007",
-      "server": "158.173.198.6",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 06 - li007",
+      "server": "158.173.198.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -55,8 +89,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 05 - li007",
-      "server": "158.173.198.17",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 07 - li007",
+      "server": "158.173.198.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -65,35 +99,6 @@
         "server_name": "xmfhlpy.com",
         "insecure": false
       }
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 06 - li007",
-      "server": "158.173.198.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 07 - li007",
-      "server": "92.223.88.176",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
@@ -111,21 +116,8 @@
     {
       "type": "vmess",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 09 - li007",
-      "server": "158.173.198.8",
+      "server": "158.173.198.17",
       "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 10 - li007",
-      "server": "158.173.198.15",
-      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -147,8 +139,7 @@
         "🇱🇺 卢森堡 (Luxembourg) 06 - li007",
         "🇱🇺 卢森堡 (Luxembourg) 07 - li007",
         "🇱🇺 卢森堡 (Luxembourg) 08 - li007",
-        "🇱🇺 卢森堡 (Luxembourg) 09 - li007",
-        "🇱🇺 卢森堡 (Luxembourg) 10 - li007"
+        "🇱🇺 卢森堡 (Luxembourg) 09 - li007"
       ]
     },
     {
@@ -163,8 +154,7 @@
         "🇱🇺 卢森堡 (Luxembourg) 06 - li007",
         "🇱🇺 卢森堡 (Luxembourg) 07 - li007",
         "🇱🇺 卢森堡 (Luxembourg) 08 - li007",
-        "🇱🇺 卢森堡 (Luxembourg) 09 - li007",
-        "🇱🇺 卢森堡 (Luxembourg) 10 - li007"
+        "🇱🇺 卢森堡 (Luxembourg) 09 - li007"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
