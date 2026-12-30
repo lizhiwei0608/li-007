@@ -36,9 +36,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: firefox
 - name: 🇹🇭 泰国 (Thailand) 04 - li007
-  server: 82.110.49.15
+  server: 82.110.49.6
   port: 11371
   udp: true
   type: vmess
@@ -60,7 +60,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 06 - li007
-  server: 82.110.49.6
+  server: 82.110.49.15
   port: 11371
   udp: true
   type: vmess
@@ -83,19 +83,6 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 - name: 🇹🇭 泰国 (Thailand) 08 - li007
-  server: 103.27.202.82
-  port: 443
-  udp: true
-  type: vless
-  uuid: b44f9be6-c8e0-4cc9-8d5e-b63976d16e22
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: TIr-8ozyw0MyUFRLDa24E7suZGRpATO3wLyHcH-avEw
-    short-id: 4cb9141a44121f49
-  servername: www.ubuntu.com
-  client-fingerprint: random
-- name: 🇹🇭 泰国 (Thailand) 09 - li007
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -106,7 +93,7 @@ proxies:
     path: /pro
     headers:
       Host: d3m1rd0rqz4xie.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 10 - li007
+- name: 🇹🇭 泰国 (Thailand) 09 - li007
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -117,7 +104,7 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 11 - li007
+- name: 🇹🇭 泰国 (Thailand) 10 - li007
   server: 8.213.195.38
   port: 31674
   udp: true
@@ -143,7 +130,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 08 - li007
   - 🇹🇭 泰国 (Thailand) 09 - li007
   - 🇹🇭 泰国 (Thailand) 10 - li007
-  - 🇹🇭 泰国 (Thailand) 11 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -159,6 +145,5 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 08 - li007
   - 🇹🇭 泰国 (Thailand) 09 - li007
   - 🇹🇭 泰国 (Thailand) 10 - li007
-  - 🇹🇭 泰国 (Thailand) 11 - li007
 rules:
 - MATCH,PROXIES

@@ -5,22 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - li007
-  server: lay-prairie-corporation-lines.trycloudflare.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
-  tls: true
-  servername: lay-prairie-corporation-lines.trycloudflare.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /AXiiovrXQp
-    headers:
-      Host: lay-prairie-corporation-lines.trycloudflare.com
-- name: 🌐 其他地区 (Other) 02 - li007
-  server: eu02.123450908.xyz
+  server: 104.26.0.1
   port: 2052
   udp: true
   type: vless
@@ -36,13 +21,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🌐 其他地区 (Other) 01 - li007
-  - 🌐 其他地区 (Other) 02 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🌐 其他地区 (Other) 01 - li007
-  - 🌐 其他地区 (Other) 02 - li007
 rules:
 - MATCH,PROXIES
