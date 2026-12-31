@@ -12,13 +12,31 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇱🇺 卢森堡 (Luxembourg) 02 - li007
-  server: 92.223.88.176
+  server: 158.173.198.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇱🇺 卢森堡 (Luxembourg) 03 - li007
+  server: 92.223.88.176
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇱🇺 卢森堡 (Luxembourg) 04 - li007
+  server: 158.173.198.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇺 卢森堡 (Luxembourg) 05 - li007
   server: 158.173.198.6
   port: 11371
   udp: true
@@ -29,7 +47,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 04 - li007
+- name: 🇱🇺 卢森堡 (Luxembourg) 06 - li007
   server: 158.173.198.15
   port: 11371
   udp: true
@@ -40,8 +58,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 05 - li007
-  server: 158.173.198.16
+- name: 🇱🇺 卢森堡 (Luxembourg) 07 - li007
+  server: 158.173.198.7
   port: 52014
   udp: true
   type: vless
@@ -53,24 +71,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇱🇺 卢森堡 (Luxembourg) 06 - li007
-  server: 158.173.198.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇱🇺 卢森堡 (Luxembourg) 07 - li007
-  server: 158.173.198.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇱🇺 卢森堡 (Luxembourg) 08 - li007
   server: 158.173.198.8
   port: 1270
@@ -83,7 +83,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇺 卢森堡 (Luxembourg) 09 - li007
-  server: 158.173.198.7
+  server: 158.173.198.16
   port: 52014
   udp: true
   type: vless
