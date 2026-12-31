@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇶 AQ 01 - li007
-  server: 2.27.26.150
+- name: 🇸🇦 沙特 (Saudi Arabia) 01 - li007
+  server: 185.253.118.245
   port: 443
   udp: true
   type: vless
-  uuid: 708ac540-7d10-4476-9cda-8c09535b937a
+  uuid: a08a6704-b6c0-4893-bdf2-da13f935e58f
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8
-    short-id: 90f9d05bf95cb335
-  servername: aq-1.global-cdn.org
-  client-fingerprint: firefox
+    public-key: kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw
+    short-id: cd62f7ddf72a2dcc
+  servername: www.ubuntu.com
+  client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇦🇶 AQ 01 - li007
+  - 🇸🇦 沙特 (Saudi Arabia) 01 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇶 AQ 01 - li007
+  - 🇸🇦 沙特 (Saudi Arabia) 01 - li007
 rules:
 - MATCH,PROXIES
