@@ -14,6 +14,19 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 02 - li007",
+      "server": "136.176.200.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 03 - li007",
       "server": "136.176.200.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -26,7 +39,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 03 - li007",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 - li007",
       "server": "151.242.189.2",
       "server_port": 8443,
       "uuid": "e99235e6-0ee7-4594-a773-f81babf69c23",
@@ -39,7 +52,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - li007",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - li007",
       "server": "154.9.247.40",
       "server_port": 443,
       "uuid": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
@@ -56,19 +69,6 @@
           "public_key": "5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I",
           "short_id": "67e88077ab331caa"
         }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 05 - li007",
-      "server": "136.176.200.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
       }
     },
     {
@@ -100,7 +100,7 @@
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "whatsapp.com",
+        "server_name": "vpn-tw-002.fastervpn.world%25255cu0026insecure%25253d1%25255cu0026allowinsecure%25253d1",
         "insecure": true
       }
     },
@@ -133,8 +133,8 @@
         "🇹🇼 中国台湾 (Taiwan) 01 - li007",
         "🇹🇼 中国台湾 (Taiwan) 02 - li007",
         "🇹🇼 中国台湾 (Taiwan) 03 - li007",
-        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - li007",
-        "🇹🇼 中国台湾 (Taiwan) 05 - li007",
+        "🇹🇼 中国台湾 (Taiwan) 04 - li007",
+        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - li007",
         "🇹🇼 中国台湾 (Taiwan) 06 - li007",
         "🇹🇼 中国台湾 (Taiwan) 07 - li007",
         "🇹🇼 中国台湾 (Taiwan) 08 - li007"
@@ -147,8 +147,8 @@
         "🇹🇼 中国台湾 (Taiwan) 01 - li007",
         "🇹🇼 中国台湾 (Taiwan) 02 - li007",
         "🇹🇼 中国台湾 (Taiwan) 03 - li007",
-        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - li007",
-        "🇹🇼 中国台湾 (Taiwan) 05 - li007",
+        "🇹🇼 中国台湾 (Taiwan) 04 - li007",
+        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - li007",
         "🇹🇼 中国台湾 (Taiwan) 06 - li007",
         "🇹🇼 中国台湾 (Taiwan) 07 - li007",
         "🇹🇼 中国台湾 (Taiwan) 08 - li007"
