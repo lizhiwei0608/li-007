@@ -12,13 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇵🇹 葡萄牙 (Portugal) 02 - li007
-  server: 185.222.203.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇵🇹 葡萄牙 (Portugal) 03 - li007
   server: 188.241.16.211
   port: 443
   udp: true
@@ -31,9 +24,23 @@ proxies:
     short-id: 737ab3e088bc33c4
   servername: www.ubuntu.com
   client-fingerprint: chrome
+- name: 🇵🇹 葡萄牙 (Portugal) 03 - li007
+  server: 185.222.203.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇵🇹 葡萄牙 (Portugal) 04 - li007
-  server: 185.231.233.146
-  port: 1270
+  server: 185.222.203.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇹 葡萄牙 (Portugal) 05 - li007
+  server: 185.222.203.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -42,13 +49,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇹 葡萄牙 (Portugal) 05 - li007
-  server: 185.222.203.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇵🇹 葡萄牙 (Portugal) 06 - li007
   server: 185.222.203.16
   port: 52014
@@ -63,17 +63,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: firefox
 - name: 🇵🇹 葡萄牙 (Portugal) 07 - li007
-  server: 185.222.203.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇵🇹 葡萄牙 (Portugal) 08 - li007
   server: 185.222.203.7
   port: 52014
   udp: true
@@ -86,8 +75,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇵🇹 葡萄牙 (Portugal) 09 - li007
-  server: 185.222.203.17
+- name: 🇵🇹 葡萄牙 (Portugal) 08 - li007
+  server: 185.222.203.8
   port: 1270
   udp: true
   type: vmess
@@ -97,8 +86,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇹 葡萄牙 (Portugal) 10 - li007
-  server: 185.222.203.8
+- name: 🇵🇹 葡萄牙 (Portugal) 09 - li007
+  server: 185.222.203.17
   port: 1270
   udp: true
   type: vmess
@@ -122,7 +111,6 @@ proxy-groups:
   - 🇵🇹 葡萄牙 (Portugal) 07 - li007
   - 🇵🇹 葡萄牙 (Portugal) 08 - li007
   - 🇵🇹 葡萄牙 (Portugal) 09 - li007
-  - 🇵🇹 葡萄牙 (Portugal) 10 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -137,6 +125,5 @@ proxy-groups:
   - 🇵🇹 葡萄牙 (Portugal) 07 - li007
   - 🇵🇹 葡萄牙 (Portugal) 08 - li007
   - 🇵🇹 葡萄牙 (Portugal) 09 - li007
-  - 🇵🇹 葡萄牙 (Portugal) 10 - li007
 rules:
 - MATCH,PROXIES
