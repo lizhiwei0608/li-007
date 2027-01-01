@@ -5,17 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 乌克兰 (Ukraine) 01 - li007
-  server: 178.93.231.8
-  port: 1270
+  server: 178.93.231.9
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇦 乌克兰 (Ukraine) 02 - li007
+  server: 178.93.231.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇦 乌克兰 (Ukraine) 03 - li007
   server: 178.93.231.16
   port: 52014
   udp: true
@@ -28,7 +31,29 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇺🇦 乌克兰 (Ukraine) 03 - li007
+- name: 🇺🇦 乌克兰 (Ukraine) 04 - li007
+  server: 178.93.231.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇦 乌克兰 (Ukraine) 05 - li007
+  server: 178.93.231.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇦 乌克兰 (Ukraine) 06 - li007
   server: 178.93.231.7
   port: 52014
   udp: true
@@ -41,33 +66,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇺🇦 乌克兰 (Ukraine) 04 - li007
-  server: 178.93.231.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇺🇦 乌克兰 (Ukraine) 05 - li007
-  server: 178.93.231.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇦 乌克兰 (Ukraine) 06 - li007
-  server: 178.93.231.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇦 乌克兰 (Ukraine) 07 - li007
-  server: 178.94.237.18
+  server: 178.94.237.9
   port: 19999
   udp: true
   type: ss
@@ -81,26 +81,22 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇦 乌克兰 (Ukraine) 09 - li007
-  server: 178.94.237.9
+  server: 194.15.115.25
+  port: 8444
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: tunnel-ghugfds
+- name: 🇺🇦 乌克兰 (Ukraine) 10 - li007
+  server: 178.94.237.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇦 乌克兰 (Ukraine) 10 - li007
+- name: 🇺🇦 乌克兰 (Ukraine) 11 - li007
   server: 178.94.237.8
   port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇺🇦 乌克兰 (Ukraine) 11 - li007
-  server: 178.94.237.6
-  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -122,6 +118,17 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: firefox
+- name: 🇺🇦 乌克兰 (Ukraine) 13 - li007
+  server: 178.94.237.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -139,6 +146,7 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 10 - li007
   - 🇺🇦 乌克兰 (Ukraine) 11 - li007
   - 🇺🇦 乌克兰 (Ukraine) 12 - li007
+  - 🇺🇦 乌克兰 (Ukraine) 13 - li007
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -156,5 +164,6 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 10 - li007
   - 🇺🇦 乌克兰 (Ukraine) 11 - li007
   - 🇺🇦 乌克兰 (Ukraine) 12 - li007
+  - 🇺🇦 乌克兰 (Ukraine) 13 - li007
 rules:
 - MATCH,PROXIES

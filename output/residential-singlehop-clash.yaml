@@ -1,0 +1,35 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇺🇸 美国 (United States) 01 (家宽·单跳) - li007
+  server: saas.sin.fan
+  port: 443
+  udp: true
+  type: vless
+  uuid: 474562b1-efd0-48db-a751-fb34d034da5f
+  tls: true
+  servername: c882303c.fortitude.ccwu.cc
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: c882303c.fortitude.ccwu.cc
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇺🇸 美国 (United States) 01 (家宽·单跳) - li007
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇺🇸 美国 (United States) 01 (家宽·单跳) - li007
+rules:
+- MATCH,PROXIES
